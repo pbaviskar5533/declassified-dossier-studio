@@ -1,0 +1,160 @@
+{
+  "fps": 30,
+  "duration": 58.822,
+  "ev": {
+    "hook_role": {
+      "kind": "type",
+      "t": 0.0,
+      "text": "THE GUIDE",
+      "cps": 22,
+      "ding": false
+    },
+    "hook_five": {
+      "kind": "type",
+      "t": 4.82,
+      "text": "PAID BY 5 EMPIRES",
+      "cps": 22,
+      "ding": true
+    },
+    "date_day": {
+      "kind": "type",
+      "t": 7.16,
+      "text": "JANUARY // CALCUTTA",
+      "cps": 20,
+      "ding": false
+    },
+    "date_yr": {
+      "kind": "roll",
+      "t": 7.58,
+      "t2": 8.23,
+      "from": 1935,
+      "to": 1941
+    },
+    "bose_lbl": {
+      "kind": "type",
+      "t": 11.77,
+      "text": "SUBHAS CHANDRA BOSE",
+      "cps": 20,
+      "ding": false
+    },
+    "kabul_rt": {
+      "kind": "draw",
+      "t": 15.51,
+      "dur": 0.9
+    },
+    "tal_lbl": {
+      "kind": "type",
+      "t": 17.92,
+      "text": "BHAGAT RAM TALWAR",
+      "cps": 20,
+      "ding": true
+    },
+    "ag1": {
+      "kind": "type",
+      "t": 26.22,
+      "text": "1 / USSR // NKVD",
+      "cps": 24,
+      "ding": false
+    },
+    "ag2": {
+      "kind": "type",
+      "t": 28.56,
+      "text": "2 / GERMANY // GOLD",
+      "cps": 24,
+      "ding": false
+    },
+    "ag3": {
+      "kind": "type",
+      "t": 33.64,
+      "text": "3 / FASCIST ITALY",
+      "cps": 24,
+      "ding": false
+    },
+    "ag4": {
+      "kind": "type",
+      "t": 34.74,
+      "text": "4 / IMPERIAL JAPAN",
+      "cps": 24,
+      "ding": false
+    },
+    "ag5": {
+      "kind": "type",
+      "t": 35.96,
+      "text": "5 / BRITAIN // MI5",
+      "cps": 24,
+      "ding": true
+    },
+    "silver_lbl": {
+      "kind": "type",
+      "t": 41.1,
+      "text": "CODENAME: SILVER",
+      "cps": 22,
+      "ding": false
+    },
+    "pass_roll": {
+      "kind": "roll",
+      "t": 43.7,
+      "t2": 44.35,
+      "from": 1,
+      "to": 24
+    },
+    "stamp_end": {
+      "kind": "draw",
+      "t": 50.05,
+      "dur": 0.4
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "name": "projector",
+      "gain": -27,
+      "loop": true
+    },
+    {
+      "t": 0.0,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 7.1,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 11.73,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 15.45,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 17.88,
+      "name": "paper",
+      "gain": -14
+    },
+    {
+      "t": 26.17,
+      "name": "whip",
+      "gain": -16
+    },
+    {
+      "t": 28.56,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 41.06,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 50.05,
+      "name": "stamp",
+      "gain": -10
+    }
+  ]
+}

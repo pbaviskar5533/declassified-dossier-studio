@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01_sbi_delhi.jpg",
+    "kind": "archival",
+    "title": "File:Delhi Connaught Place.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Delhi_Connaught_Place.jpg",
+    "author": "Marcin Bia\u0142ek",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      2560,
+      1560
+    ]
+  },
+  {
+    "file": "02_indira_1971.jpg",
+    "kind": "archival",
+    "title": "File:Indira and Nixon (cropped).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Indira_and_Nixon_(cropped).jpg",
+    "author": "Robert LeRoy Knudsen",
+    "license": "Public domain",
+    "size": [
+      1841,
+      1841
+    ]
+  },
+  {
+    "file": "03_rupees_vintage.jpg",
+    "kind": "archival",
+    "title": "File:Reserve Bank Of India - RBI Mumbai.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+    "author": "Anurag Vijay 03",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1920,
+      1440
+    ]
+  },
+  {
+    "file": "04_parliament_delhi.jpg",
+    "kind": "archival",
+    "title": "File:The Secretariat Building in New Delhi, India.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Secretariat_Building_in_New_Delhi,_India.jpg",
+    "author": "Matthew T Rader",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1920,
+      1277
+    ]
+  },
+  {
+    "file": "05_rotary_phone.jpg",
+    "kind": "ai",
+    "title": "1971 rotary phone desk reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  },
+  {
+    "file": "06_cash_trunks.jpg",
+    "kind": "ai",
+    "title": "Bank vault cash trunks reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  }
+]

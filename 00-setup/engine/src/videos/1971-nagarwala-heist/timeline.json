@@ -1,0 +1,157 @@
+{
+  "fps": 30,
+  "duration": 56.032,
+  "ev": {
+    "hook_role": {
+      "kind": "type",
+      "t": 0.0,
+      "text": "THE VOICE CALL",
+      "cps": 22,
+      "ding": false
+    },
+    "hook_bank": {
+      "kind": "type",
+      "t": 3.15,
+      "text": "STATE BANK VAULT",
+      "cps": 20,
+      "ding": true
+    },
+    "date_day": {
+      "kind": "type",
+      "t": 7.01,
+      "text": "24 MAY // DELHI",
+      "cps": 20,
+      "ding": false
+    },
+    "date_yr": {
+      "kind": "roll",
+      "t": 8.02,
+      "t2": 8.67,
+      "from": 1962,
+      "to": 1971
+    },
+    "pm_label": {
+      "kind": "type",
+      "t": 16.94,
+      "text": "PM INDIRA GANDHI",
+      "cps": 20,
+      "ding": false
+    },
+    "pm_circ": {
+      "kind": "draw",
+      "t": 14.67,
+      "dur": 0.45
+    },
+    "map_show": {
+      "kind": "draw",
+      "t": 20.38,
+      "dur": 0.5
+    },
+    "lakh_roll": {
+      "kind": "roll",
+      "t": 21.3,
+      "t2": 22.05,
+      "from": 1,
+      "to": 60
+    },
+    "nag_label": {
+      "kind": "type",
+      "t": 27.5,
+      "text": "RUSTOM NAGARWALA",
+      "cps": 20,
+      "ding": false
+    },
+    "cash_label": {
+      "kind": "type",
+      "t": 31.25,
+      "text": "60 LAKH IN TRUNKS",
+      "cps": 22,
+      "ding": true
+    },
+    "strike_fake": {
+      "kind": "draw",
+      "t": 38.05,
+      "dur": 0.35
+    },
+    "no_call": {
+      "kind": "type",
+      "t": 38.79,
+      "text": "ACTUAL: NO CALL MADE",
+      "cps": 22,
+      "ding": false
+    },
+    "stamp_conv": {
+      "kind": "draw",
+      "t": 43.56,
+      "dur": 0.4
+    },
+    "end_str": {
+      "kind": "draw",
+      "t": 45.83,
+      "dur": 0.45
+    },
+    "stamp_unans": {
+      "kind": "draw",
+      "t": 52.76,
+      "dur": 0.4
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "name": "projector",
+      "gain": -27,
+      "loop": true
+    },
+    {
+      "t": 0.0,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 6.95,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 14.67,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 16.9,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 20.32,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 27.46,
+      "name": "paper",
+      "gain": -14
+    },
+    {
+      "t": 38.05,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 43.56,
+      "name": "stamp",
+      "gain": -10
+    },
+    {
+      "t": 45.83,
+      "name": "string",
+      "gain": -15
+    },
+    {
+      "t": 52.76,
+      "name": "stamp",
+      "gain": -9
+    }
+  ]
+}

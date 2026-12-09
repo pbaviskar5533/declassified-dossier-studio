@@ -1,0 +1,125 @@
+{
+  "fps": 30,
+  "duration": 53.79,
+  "ev": {
+    "hook_role": {
+      "kind": "type",
+      "t": 0.0,
+      "text": "ROGUE AIRDROP",
+      "cps": 22,
+      "ding": false
+    },
+    "hook_van": {
+      "kind": "type",
+      "t": 5.09,
+      "text": "AIRPORT ESCAPE",
+      "cps": 22,
+      "ding": true
+    },
+    "date_day": {
+      "kind": "type",
+      "t": 8.21,
+      "text": "17 DEC // PURULIA",
+      "cps": 22,
+      "ding": false
+    },
+    "date_yr": {
+      "kind": "roll",
+      "t": 8.64,
+      "t2": 9.29,
+      "from": 1990,
+      "to": 1995
+    },
+    "crate_lbl": {
+      "kind": "type",
+      "t": 16.32,
+      "text": "AK-47s & ROCKETS",
+      "cps": 22,
+      "ding": false
+    },
+    "crate_circ": {
+      "kind": "draw",
+      "t": 18.71,
+      "dur": 0.45
+    },
+    "mig_lbl": {
+      "kind": "type",
+      "t": 27.88,
+      "text": "IAF MIG-21 INTERCEPT",
+      "cps": 22,
+      "ding": true
+    },
+    "bleach_lbl": {
+      "kind": "type",
+      "t": 33.34,
+      "text": "CREW ARRESTED",
+      "cps": 22,
+      "ding": false
+    },
+    "davy_lbl": {
+      "kind": "type",
+      "t": 38.87,
+      "text": "KIM DAVY: VANISHED",
+      "cps": 22,
+      "ding": false
+    },
+    "stamp_ref": {
+      "kind": "draw",
+      "t": 45.53,
+      "dur": 0.4
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "name": "projector",
+      "gain": -27,
+      "loop": true
+    },
+    {
+      "t": 0.0,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 8.15,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 12.78,
+      "name": "plane",
+      "gain": -17
+    },
+    {
+      "t": 16.28,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 18.71,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 21.7,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 26.55,
+      "name": "plane",
+      "gain": -17
+    },
+    {
+      "t": 33.3,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 45.53,
+      "name": "stamp",
+      "gain": -9
+    }
+  ]
+}

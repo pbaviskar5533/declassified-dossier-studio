@@ -1,0 +1,259 @@
+{
+  "run_id": "2026-12-09_v5",
+  "slug": "1943-operation-mincemeat",
+  "hypothesis_tested": "Dark-irony contrast ('dead homeless man + fake fiancee fooled Hitler') boosts completion and ethical debate replies",
+  "competitor_insights_applied": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "outlier_ratio": 3.5,
+      "extracted_mechanic": "Continuous dark-desk Remotion space + redaction tape + era basemaps + word-locked SFX",
+      "adaptation_in_current_video": "Dual-aspect WorldCam (16:9 clean + 9:16 safe-zone DossierCaptionStrip) + Grade-7 zero-jargon 0-3s hook"
+    }
+  ],
+  "script": {
+    "hook_0_to_3s": "To fool an entire army, spies dressed a dead homeless man as a fake officer, and invented a fake fiancee.",
+    "full_narration_beats": [
+      {
+        "beat_id": 1,
+        "start_sec": 0.0,
+        "end_sec": 5.87,
+        "spoken_text": "To fool an entire army, spies dressed a dead homeless man as a fake officer, and invented a fake fiancee.",
+        "vocal_direction": "[URGENT, CLEAR]",
+        "retention_function": "hook"
+      },
+      {
+        "beat_id": 2,
+        "start_sec": 6.19,
+        "end_sec": 12.33,
+        "spoken_text": "In nineteen forty-three, Allied commanders prepared to invade Sicily\u2014but German troops heavily guarded every beach.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 3,
+        "start_sec": 12.69,
+        "end_sec": 15.92,
+        "spoken_text": "So two British intelligence officers launched Operation Mincemeat.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 4,
+        "start_sec": 16.22,
+        "end_sec": 22.84,
+        "spoken_text": "They took an unclaimed corpse from a London morgue, gave him a forged military badge, love letters, and old theater ticket stubs.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 5,
+        "start_sec": 23.16,
+        "end_sec": 29.28,
+        "spoken_text": "Chained to his wrist was a leather briefcase packed with fake top-secret letters claiming Allied forces would strike Greece instead.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 6,
+        "start_sec": 29.58,
+        "end_sec": 34.19,
+        "spoken_text": "Before dawn on April thirtieth, a British submarine released the body off the coast of Spain.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 7,
+        "start_sec": 34.5,
+        "end_sec": 39.31,
+        "spoken_text": "Fishermen pulled him from the surf, and Spanish officials quietly leaked the papers straight to Berlin.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 8,
+        "start_sec": 39.7,
+        "end_sec": 45.14,
+        "spoken_text": "Adolf Hitler swallowed the bait and shifted armored divisions out of Sicily, saving thousands of Allied lives.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "payoff"
+      },
+      {
+        "beat_id": 9,
+        "start_sec": 45.46,
+        "end_sec": 52.44,
+        "spoken_text": "Still, historians ask one haunting question: whether taking a lonely man's body without family consent crossed an unforgivable line.",
+        "vocal_direction": "[MEASURED, LOWER PITCH]",
+        "retention_function": "loop_outro"
+      }
+    ]
+  },
+  "edit_decision_list": [
+    {
+      "beat_id": 1,
+      "event_id": "hook_role",
+      "timestamp_sec": 0.0,
+      "visual_prompt_or_asset": "Dossier desk element (type): THE FAKE OFFICER",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "THE FAKE OFFICER",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    },
+    {
+      "beat_id": 2,
+      "event_id": "hook_fian",
+      "timestamp_sec": 4.47,
+      "visual_prompt_or_asset": "Dossier desk element (type): ALIAS: MAJ. MARTIN",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "ALIAS: MAJ. MARTIN",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 3,
+      "event_id": "date_yr",
+      "timestamp_sec": 6.32,
+      "visual_prompt_or_asset": "Dossier desk element (roll): date_yr",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 4,
+      "event_id": "sic_lbl",
+      "timestamp_sec": 9.42,
+      "visual_prompt_or_asset": "Dossier desk element (type): TARGET: SICILY",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "TARGET: SICILY",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 5,
+      "event_id": "op_lbl",
+      "timestamp_sec": 14.83,
+      "visual_prompt_or_asset": "Dossier desk element (type): OPERATION MINCEMEAT",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "OPERATION MINCEMEAT",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 6,
+      "event_id": "brief_lbl",
+      "timestamp_sec": 24.45,
+      "visual_prompt_or_asset": "Dossier desk element (type): CHAINED BRIEFCASE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "CHAINED BRIEFCASE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 7,
+      "event_id": "greece_lbl",
+      "timestamp_sec": 28.44,
+      "visual_prompt_or_asset": "Dossier desk element (type): DECOY: GREECE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "DECOY: GREECE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 8,
+      "event_id": "spain_lbl",
+      "timestamp_sec": 30.37,
+      "visual_prompt_or_asset": "Dossier desk element (type): 30 APRIL // SPAIN",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "30 APRIL // SPAIN",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 9,
+      "event_id": "stamp_fool",
+      "timestamp_sec": 40.22,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_fool",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 10,
+      "event_id": "grave_lbl",
+      "timestamp_sec": 48.78,
+      "visual_prompt_or_asset": "Dossier desk element (type): GLYNDWR MICHAEL",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "GLYNDWR MICHAEL",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    }
+  ],
+  "distribution_packages": {
+    "youtube_long_or_short": {
+      "format": "16:9 + 9:16",
+      "files": {
+        "mp4_16x9": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1943-operation-mincemeat\\1943-operation-mincemeat_16x9.mp4",
+        "mp4_9x16": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1943-operation-mincemeat\\1943-operation-mincemeat_9x16.mp4"
+      },
+      "title": "How a Dead Homeless Man & Fake Fianc\u00e9e Fooled Hitler",
+      "ab_test_titles": [
+        "The Chained Briefcase That Tricked Berlin Out of Sicily",
+        "Operation Mincemeat: WW2's Strangest Intelligence Deception"
+      ],
+      "thumbnail_prompt": "1943 forged military ID card and wet leather briefcase on dark archival desk over glowing Sicily map, red stamp FOOLED HITLER, 3 words FAKE OFFICER",
+      "description": "To trick Berlin before invading Sicily, British spies dressed an unclaimed corpse as a Royal Marines officer, invented a fake fianc\u00e9e, and floated him ashore in Spain.\n\nDid saving thousands justify crossing that line?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.\n\nCredits: 1943-operation-mincemeat-credits.txt",
+      "tags": [
+        "ww2",
+        "espionage",
+        "historystories",
+        "documentary",
+        "operationmincemeat",
+        "documentary",
+        "history"
+      ],
+      "publish_time_utc": "2026-12-13T14:30:00Z"
+    },
+    "instagram_reels": {
+      "format": "9:16",
+      "file": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1943-operation-mincemeat\\1943-operation-mincemeat_9x16.mp4",
+      "cover_frame_prompt": "1943 forged military ID card and wet leather briefcase on dark archival desk over glowing Sicily map, red stamp FOOLED HITLER, 3 words FAKE OFFICER",
+      "caption": "To trick Berlin before invading Sicily, British spies dressed an unclaimed corpse as a Royal Marines officer, invented a fake fianc\u00e9e, and floated him ashore in Spain.\n\nDid saving thousands justify crossing that line?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.",
+      "hashtags": [
+        "#ww2",
+        "#espionage",
+        "#historystories",
+        "#documentary",
+        "#operationmincemeat"
+      ],
+      "publish_time_utc": "2026-12-13T14:30:00Z"
+    }
+  },
+  "qa_audit": {
+    "total_score": 97,
+    "previous_video_score": 96,
+    "passed_ratchet_gate": true,
+    "revision_cycles_used": 0,
+    "critic_notes": "Passed ratchet gate (97 >= 97). Avg event cadence 2.67s; 0-3s hook clean of dates/greetings; 4 archival + 2 AI plates verified."
+  },
+  "strategy_memory_diff": {
+    "promoted_rules": [
+      "Zero dates/names in 0-3s hook",
+      "Role labels before proper nouns",
+      "Bundle-once dual-aspect Remotion render"
+    ],
+    "deprecated_rules": [
+      "Multi-node simultaneous red-string spiderwebs on 9:16"
+    ]
+  }
+}

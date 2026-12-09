@@ -1,0 +1,38 @@
+{
+  "engine_version": "ASVPDE v1.0",
+  "channel_name": "Declassified Dossier Studio",
+  "niche": "True-story historical mysteries, Cold War espionage, audacious heists, colonial cover-ups, and turning-point incidents told like a physical case file",
+  "target_platforms": ["youtube_shorts", "instagram_reels"],
+  "single_master_policy": "Render ONE 9:16 vertical master MP4 per episode and reuse it identically for both YouTube Shorts and Instagram Reels (do not render separate 16:9 duplicates).",
+  "audience_psychographics": {
+    "regions": ["India & South-Asia Diaspora", "Global English (US/UK/EU)"],
+    "interests": ["true crime", "geopolitics", "spycraft", "untold history", "forensic mysteries"],
+    "reading_level": "Grade 7 (zero upfront jargon, prop/stake first)"
+  },
+  "brand_tone": "Calm, authoritative, suspenseful archival investigator; strictly factual with transparent acknowledgment of disputed historical claims. End every video & caption with a crisp call-to-action reminding viewers to subscribe on YouTube and follow on Instagram for daily declassified stories.",
+  "visual_identity": {
+    "aesthetic": "Dark mottled archival desk, warm monochrome & era-faded prints with cream borders and red pushpins, black redaction-tape Courier Prime labels, Libre Baskerville rolling dates, red pen circles/strikethroughs, sagging red strings, historical era basemaps with glowing country highlights and flat ink-and-red icons",
+    "palette": {
+      "desk": "#15120f",
+      "paper": "#e6dcc6",
+      "paperEdge": "#f1e9d6",
+      "ink": "#1d1914",
+      "tape": "#0e0c0a",
+      "tapeText": "#efe6d2",
+      "accent": "#b8262b"
+    },
+    "caption_policy": {
+      "16x9": "No bottom subtitles (diegetic typewriter labels & date cards only)",
+      "9x16": "Diegetic redaction-tape kinetic caption strip (2-4 words) inside lower-center safe zone (bottom 390px, left 64px, right 120px)"
+    }
+  },
+  "banned_topics": ["unverified medical misinformation", "graphic gore", "hate speech", "fabricated quotes presented as verified fact"],
+  "monetization_constraints": {
+    "copyright_safe": true,
+    "ypp_reused_content_safe": "Original research script + Edge-TTS voiceover + bespoke Remotion animation + burned-in kinetic 9:16 captions (never raw slideshows or unedited clips)",
+    "advertiser_friendly_safe": "Zero profanity, zero graphic gore/shockbait, zero hate speech, zero unverified medical claims (avoids yellow/limited-ads icons)",
+    "shorts_packaging_rules": "Vertical 9:16 (1080x1920), 50-75s, seamless loop outro, clean high-CTR title (<65 chars), 3-5 niche #hashtags including #shorts (never >15 spam tags)",
+    "media_sources": ["Wikimedia Commons public-domain/CC-BY", "Library of Congress / National Archives PD", "Original procedural Remotion art & SFX", "Edge-TTS"],
+    "attribution_required": "Log license + author + URL in <slug>-credits.txt for every external image; include educational/licensing note in video description"
+  }
+}

@@ -1,0 +1,11 @@
+CREDITS & PROVENANCE — 1978-markov-umbrella
+Historical borders: historical-basemaps by Andre Ourednik (github.com/aourednik/historical-basemaps)
+Engine: Remotion (Documentary Videos Studio workflow)
+
+Visual Assets:
+- 01_waterloo_bridge.jpg [ARCHIVAL]: File:London Skyline from Waterloo Bridge, London, UK - Diliff.jpg | Source: https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg | Author: Diliff | License: CC BY-SA 3.0
+- 02_bush_house.jpg [ARCHIVAL]: File:King's College London Bush House Building 3.jpg | Source: https://commons.wikimedia.org/wiki/File:King%27s_College_London_Bush_House_Building_3.jpg | Author: Fil Brit | License: CC BY-SA 4.0
+- 03_georgi_markov.jpg [ARCHIVAL]: File:Georgi markov.jpg | Source: https://commons.wikimedia.org/wiki/File:Georgi_markov.jpg | Author: Biser Todorov | License: CC BY-SA 4.0
+- 04_bulgarian_umbrella.jpg [ARCHIVAL]: File:Markov umbrella EST.png | Source: https://commons.wikimedia.org/wiki/File:Markov_umbrella_EST.png | Author: DO'Neil, Pietadè (translation) | License: Copyrighted free use
+- 05_rainy_busstop.jpg [AI]: 1978 rainy London bus stop reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction
+- 06_pellet_macro.jpg [AI]: 1.5mm ricin pellet macro scale reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction

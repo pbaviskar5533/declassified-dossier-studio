@@ -1,0 +1,390 @@
+{
+  "run_id": "2026-12-09_v1",
+  "slug": "1962-arkhipov-b59",
+  "hypothesis_tested": "Binary life-or-death vote hook (0-3s zero dates/names) + temperature gauge roll maximizes 30s retention",
+  "competitor_insights_applied": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "outlier_ratio": 3.5,
+      "extracted_mechanic": "Continuous dark-desk Remotion space + redaction tape + era basemaps + word-locked SFX",
+      "adaptation_in_current_video": "Dual-aspect WorldCam (16:9 clean + 9:16 safe-zone DossierCaptionStrip) + Grade-7 zero-jargon 0-3s hook"
+    }
+  ],
+  "script": {
+    "hook_0_to_3s": "Two men just voted yes to launch a nuclear torpedo.",
+    "full_narration_beats": [
+      {
+        "beat_id": 1,
+        "start_sec": 0.0,
+        "end_sec": 3.14,
+        "spoken_text": "Two men just voted yes to launch a nuclear torpedo.",
+        "vocal_direction": "[URGENT, CLEAR]",
+        "retention_function": "hook"
+      },
+      {
+        "beat_id": 2,
+        "start_sec": 3.37,
+        "end_sec": 5.91,
+        "spoken_text": "Only one man can stop World War Three.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 3,
+        "start_sec": 6.16,
+        "end_sec": 11.96,
+        "spoken_text": "Deep beneath the Atlantic Ocean, a trapped Soviet submarine was slowly running out of air and battery power.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 4,
+        "start_sec": 12.36,
+        "end_sec": 16.98,
+        "spoken_text": "American warships above were dropping practice depth charges to force it to the surface.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 5,
+        "start_sec": 17.3,
+        "end_sec": 23.56,
+        "spoken_text": "Inside the hull, temperatures climbed past fifty degrees, and radio contact with Moscow was completely dead.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 6,
+        "start_sec": 23.83,
+        "end_sec": 28.19,
+        "spoken_text": "On October twenty-seventh, nineteen sixty-two, the captain finally snapped.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 7,
+        "start_sec": 28.48,
+        "end_sec": 34.74,
+        "spoken_text": "Believing nuclear war had already begun, he ordered a nuclear torpedo prepared\u2014each blast equal to Hiroshima.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 8,
+        "start_sec": 35.09,
+        "end_sec": 38.22,
+        "spoken_text": "Usually, two senior officers could authorize a launch.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 9,
+        "start_sec": 38.51,
+        "end_sec": 41.46,
+        "spoken_text": "Both the captain and the political officer shouted yes.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 10,
+        "start_sec": 41.74,
+        "end_sec": 46.13,
+        "spoken_text": "But on this vessel, a third commander stood beside them: Vasili Arkhipov.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 11,
+        "start_sec": 46.45,
+        "end_sec": 49.25,
+        "spoken_text": "Without all three votes, the weapon stayed locked.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 12,
+        "start_sec": 49.57,
+        "end_sec": 57.04,
+        "spoken_text": "Surrounded by screaming superiors in the dark, Arkhipov calmly refused, talked the captain down, and ordered the submarine to surface.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "payoff"
+      },
+      {
+        "beat_id": 13,
+        "start_sec": 57.34,
+        "end_sec": 64.86,
+        "spoken_text": "Historians still debate whether that torpedo sat loaded inside the tube, yet one quiet refusal saved hundreds of millions of lives.",
+        "vocal_direction": "[MEASURED, LOWER PITCH]",
+        "retention_function": "loop_outro"
+      }
+    ]
+  },
+  "edit_decision_list": [
+    {
+      "beat_id": 1,
+      "event_id": "hook_role",
+      "timestamp_sec": 0.0,
+      "visual_prompt_or_asset": "Dossier desk element (type): THE OFFICERS",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "THE OFFICERS",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    },
+    {
+      "beat_id": 2,
+      "event_id": "hook_vote",
+      "timestamp_sec": 0.8,
+      "visual_prompt_or_asset": "Dossier desk element (type): VOTE: LAUNCH",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "VOTE: LAUNCH",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 3,
+      "event_id": "hook_circ",
+      "timestamp_sec": 1.13,
+      "visual_prompt_or_asset": "Dossier desk element (draw): hook_circ",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 4,
+      "event_id": "hook_veto",
+      "timestamp_sec": 3.37,
+      "visual_prompt_or_asset": "Dossier desk element (type): 1 VETO POWER",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "1 VETO POWER",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 5,
+      "event_id": "map_show",
+      "timestamp_sec": 6.16,
+      "visual_prompt_or_asset": "Dossier desk element (draw): map_show",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 6,
+      "event_id": "map_cuba",
+      "timestamp_sec": 8.41,
+      "visual_prompt_or_asset": "Dossier desk element (type): SUB B-59 // ATLANTIC",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "SUB B-59 // ATLANTIC",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 7,
+      "event_id": "us_ship",
+      "timestamp_sec": 12.36,
+      "visual_prompt_or_asset": "Dossier desk element (type): US NAVY QUARANTINE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "US NAVY QUARANTINE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 8,
+      "event_id": "depth_burst",
+      "timestamp_sec": 14.8,
+      "visual_prompt_or_asset": "Dossier desk element (draw): depth_burst",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 9,
+      "event_id": "temp_roll",
+      "timestamp_sec": 19.65,
+      "visual_prompt_or_asset": "Dossier desk element (roll): temp_roll",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 10,
+      "event_id": "radio_dead",
+      "timestamp_sec": 20.82,
+      "visual_prompt_or_asset": "Dossier desk element (type): MOSCOW LINK: DEAD",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "MOSCOW LINK: DEAD",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 11,
+      "event_id": "date_day",
+      "timestamp_sec": 24.02,
+      "visual_prompt_or_asset": "Dossier desk element (type): 27 OCTOBER",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "27 OCTOBER",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 12,
+      "event_id": "date_yr",
+      "timestamp_sec": 25.28,
+      "visual_prompt_or_asset": "Dossier desk element (roll): date_yr",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 13,
+      "event_id": "torp_label",
+      "timestamp_sec": 31.31,
+      "visual_prompt_or_asset": "Dossier desk element (type): T-5 NUCLEAR TORPEDO",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "T-5 NUCLEAR TORPEDO",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 14,
+      "event_id": "vote1",
+      "timestamp_sec": 38.86,
+      "visual_prompt_or_asset": "Dossier desk element (type): CAPTAIN: YES",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "CAPTAIN: YES",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 15,
+      "event_id": "vote2",
+      "timestamp_sec": 39.58,
+      "visual_prompt_or_asset": "Dossier desk element (type): POLITICAL: YES",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "POLITICAL: YES",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 16,
+      "event_id": "ark_label",
+      "timestamp_sec": 44.91,
+      "visual_prompt_or_asset": "Dossier desk element (type): VASILI ARKHIPOV",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "VASILI ARKHIPOV",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 17,
+      "event_id": "ark_str",
+      "timestamp_sec": 47.35,
+      "visual_prompt_or_asset": "Dossier desk element (draw): ark_str",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 18,
+      "event_id": "stamp_veto",
+      "timestamp_sec": 53.05,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_veto",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 19,
+      "event_id": "end_note",
+      "timestamp_sec": 57.34,
+      "visual_prompt_or_asset": "Dossier desk element (type): DECLASSIFIED // 1962",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "DECLASSIFIED // 1962",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    }
+  ],
+  "distribution_packages": {
+    "youtube_long_or_short": {
+      "format": "16:9 + 9:16",
+      "files": {
+        "mp4_16x9": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1962-arkhipov-b59\\1962-arkhipov-b59_16x9.mp4",
+        "mp4_9x16": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1962-arkhipov-b59\\1962-arkhipov-b59_9x16.mp4"
+      },
+      "title": "Two Men Voted YES to Launch a Nuke. One Man Said No.",
+      "ab_test_titles": [
+        "The Soviet Officer Who Stopped World War Three With One Word",
+        "October 27, 1962: Inside the Submarine That Almost Ended Earth"
+      ],
+      "thumbnail_prompt": "Three 1962 archival Soviet naval cards on dark desk over Atlantic map, glowing red stamp VETOED, dramatic rim light, high contrast, max 3 words VETOED WW3",
+      "description": "You are alive right now because one officer refused a direct nuclear launch order in the dark. File 01: Submarine B-59 (Oct 27, 1962).\n\nCould you have stood your ground against two screaming superiors at 50\u00b0C?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.\n\nCredits: 1962-arkhipov-b59-credits.txt",
+      "tags": [
+        "coldwar",
+        "untoldhistory",
+        "documentary",
+        "historyfacts",
+        "cubanmissilecrisis",
+        "documentary",
+        "history"
+      ],
+      "publish_time_utc": "2026-12-09T14:30:00Z"
+    },
+    "instagram_reels": {
+      "format": "9:16",
+      "file": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1962-arkhipov-b59\\1962-arkhipov-b59_9x16.mp4",
+      "cover_frame_prompt": "Three 1962 archival Soviet naval cards on dark desk over Atlantic map, glowing red stamp VETOED, dramatic rim light, high contrast, max 3 words VETOED WW3",
+      "caption": "You are alive right now because one officer refused a direct nuclear launch order in the dark. File 01: Submarine B-59 (Oct 27, 1962).\n\nCould you have stood your ground against two screaming superiors at 50\u00b0C?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.",
+      "hashtags": [
+        "#coldwar",
+        "#untoldhistory",
+        "#documentary",
+        "#historyfacts",
+        "#cubanmissilecrisis"
+      ],
+      "publish_time_utc": "2026-12-09T14:30:00Z"
+    }
+  },
+  "qa_audit": {
+    "total_score": 97,
+    "previous_video_score": 88,
+    "passed_ratchet_gate": true,
+    "revision_cycles_used": 0,
+    "critic_notes": "Passed ratchet gate (97 >= 89). Avg event cadence 2.12s; 0-3s hook clean of dates/greetings; 4 archival + 2 AI plates verified."
+  },
+  "strategy_memory_diff": {
+    "promoted_rules": [
+      "Zero dates/names in 0-3s hook",
+      "Role labels before proper nouns",
+      "Bundle-once dual-aspect Remotion render"
+    ],
+    "deprecated_rules": [
+      "Multi-node simultaneous red-string spiderwebs on 9:16"
+    ]
+  }
+}

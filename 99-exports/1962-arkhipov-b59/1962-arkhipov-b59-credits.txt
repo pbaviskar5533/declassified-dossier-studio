@@ -1,0 +1,11 @@
+CREDITS & PROVENANCE — 1962-arkhipov-b59
+Historical borders: historical-basemaps by Andre Ourednik (github.com/aourednik/historical-basemaps)
+Engine: Remotion (Documentary Videos Studio workflow)
+
+Visual Assets:
+- 01_b59_sub.jpg [ARCHIVAL]: File:Soviet b-59 submarine.jpg | Source: https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg | Author: U.S. Navy photographer | License: Public domain
+- 03_arkhipov.jpg [ARCHIVAL]: File:Vasili Arkhipov.jpg | Source: https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov.jpg | Author: Image courtesy by Olga Arkhipova | License: CC BY-SA 4.0
+- 04_cuba_recon.jpg [ARCHIVAL]: File:Cuban missiles.jpg | Source: https://commons.wikimedia.org/wiki/File:Cuban_missiles.jpg | Author: see above | License: Public domain
+- 02_randolph_destroyer.jpg [ARCHIVAL]: File:USS Randolph (CVS-15) underway on 25 October 1959 (USN 1059601).jpg | Source: https://commons.wikimedia.org/wiki/File:USS_Randolph_(CVS-15)_underway_on_25_October_1959_(USN_1059601).jpg | Author: Unknown authorUnknown author | License: Public domain
+- 05_sub_control.jpg [AI]: Soviet submarine control room reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction
+- 06_torpedo_bay.jpg [AI]: Submarine torpedo bay reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction

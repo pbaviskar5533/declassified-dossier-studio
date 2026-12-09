@@ -1,0 +1,752 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "undercover",
+  "start": 0.27,
+  "end": 0.75
+ },
+ {
+  "word": "guide",
+  "start": 0.75,
+  "end": 1.09
+ },
+ {
+  "word": "smuggled",
+  "start": 1.09,
+  "end": 1.55
+ },
+ {
+  "word": "a",
+  "start": 1.55,
+  "end": 1.59
+ },
+ {
+  "word": "rebel",
+  "start": 1.59,
+  "end": 1.92
+ },
+ {
+  "word": "leader",
+  "start": 1.92,
+  "end": 2.32
+ },
+ {
+  "word": "out",
+  "start": 2.32,
+  "end": 2.5
+ },
+ {
+  "word": "of",
+  "start": 2.5,
+  "end": 2.59
+ },
+ {
+  "word": "his",
+  "start": 2.59,
+  "end": 2.75
+ },
+ {
+  "word": "country",
+  "start": 2.75,
+  "end": 3.21
+ },
+ {
+  "word": "while",
+  "start": 3.21,
+  "end": 3.44
+ },
+ {
+  "word": "secretly",
+  "start": 3.44,
+  "end": 3.93
+ },
+ {
+  "word": "taking",
+  "start": 3.93,
+  "end": 4.31
+ },
+ {
+  "word": "cash",
+  "start": 4.31,
+  "end": 4.63
+ },
+ {
+  "word": "from",
+  "start": 4.63,
+  "end": 4.82
+ },
+ {
+  "word": "five",
+  "start": 4.82,
+  "end": 5.23
+ },
+ {
+  "word": "rival",
+  "start": 5.23,
+  "end": 5.57
+ },
+ {
+  "word": "spy",
+  "start": 5.57,
+  "end": 5.92
+ },
+ {
+  "word": "agencies",
+  "start": 5.92,
+  "end": 6.67
+ },
+ {
+  "word": "In",
+  "start": 6.99,
+  "end": 7.16
+ },
+ {
+  "word": "January",
+  "start": 7.16,
+  "end": 7.58
+ },
+ {
+  "word": "nineteen",
+  "start": 7.58,
+  "end": 8.05
+ },
+ {
+  "word": "forty-one",
+  "start": 8.05,
+  "end": 8.7
+ },
+ {
+  "word": "British",
+  "start": 8.89,
+  "end": 9.25
+ },
+ {
+  "word": "officers",
+  "start": 9.25,
+  "end": 9.7
+ },
+ {
+  "word": "hunted",
+  "start": 9.7,
+  "end": 10.03
+ },
+ {
+  "word": "everywhere",
+  "start": 10.03,
+  "end": 10.46
+ },
+ {
+  "word": "for",
+  "start": 10.46,
+  "end": 10.59
+ },
+ {
+  "word": "Indian",
+  "start": 10.59,
+  "end": 11.05
+ },
+ {
+  "word": "freedom",
+  "start": 11.05,
+  "end": 11.47
+ },
+ {
+  "word": "leader",
+  "start": 11.47,
+  "end": 11.77
+ },
+ {
+  "word": "Subhas",
+  "start": 11.77,
+  "end": 12.24
+ },
+ {
+  "word": "Chandra",
+  "start": 12.24,
+  "end": 12.63
+ },
+ {
+  "word": "Bose",
+  "start": 12.63,
+  "end": 13.11
+ },
+ {
+  "word": "Guiding",
+  "start": 13.44,
+  "end": 13.79
+ },
+ {
+  "word": "him",
+  "start": 13.79,
+  "end": 13.94
+ },
+ {
+  "word": "across",
+  "start": 13.94,
+  "end": 14.28
+ },
+ {
+  "word": "snowy",
+  "start": 14.28,
+  "end": 14.61
+ },
+ {
+  "word": "mountain",
+  "start": 14.61,
+  "end": 15.02
+ },
+ {
+  "word": "trails",
+  "start": 15.02,
+  "end": 15.42
+ },
+ {
+  "word": "to",
+  "start": 15.42,
+  "end": 15.51
+ },
+ {
+  "word": "Kabul",
+  "start": 15.51,
+  "end": 15.92
+ },
+ {
+  "word": "was",
+  "start": 15.92,
+  "end": 16.07
+ },
+ {
+  "word": "a",
+  "start": 16.07,
+  "end": 16.12
+ },
+ {
+  "word": "quiet",
+  "start": 16.12,
+  "end": 16.55
+ },
+ {
+  "word": "frontier",
+  "start": 16.55,
+  "end": 17.06
+ },
+ {
+  "word": "operative",
+  "start": 17.06,
+  "end": 17.54
+ },
+ {
+  "word": "named",
+  "start": 17.54,
+  "end": 17.92
+ },
+ {
+  "word": "Bhagat",
+  "start": 17.92,
+  "end": 18.21
+ },
+ {
+  "word": "Ram",
+  "start": 18.21,
+  "end": 18.5
+ },
+ {
+  "word": "Talwar",
+  "start": 18.5,
+  "end": 18.93
+ },
+ {
+  "word": "Once",
+  "start": 19.34,
+  "end": 19.63
+ },
+ {
+  "word": "inside",
+  "start": 19.63,
+  "end": 20.04
+ },
+ {
+  "word": "Afghanistan",
+  "start": 20.04,
+  "end": 20.83
+ },
+ {
+  "word": "Talwar",
+  "start": 20.93,
+  "end": 21.31
+ },
+ {
+  "word": "didn't",
+  "start": 21.31,
+  "end": 21.55
+ },
+ {
+  "word": "serve",
+  "start": 21.55,
+  "end": 21.93
+ },
+ {
+  "word": "just",
+  "start": 21.93,
+  "end": 22.16
+ },
+ {
+  "word": "one",
+  "start": 22.16,
+  "end": 22.44
+ },
+ {
+  "word": "master",
+  "start": 22.44,
+  "end": 22.9
+ },
+ {
+  "word": "He",
+  "start": 23.25,
+  "end": 23.36
+ },
+ {
+  "word": "walked",
+  "start": 23.36,
+  "end": 23.7
+ },
+ {
+  "word": "into",
+  "start": 23.7,
+  "end": 23.97
+ },
+ {
+  "word": "embassy",
+  "start": 23.97,
+  "end": 24.43
+ },
+ {
+  "word": "after",
+  "start": 24.43,
+  "end": 24.76
+ },
+ {
+  "word": "embassy",
+  "start": 24.76,
+  "end": 25.28
+ },
+ {
+  "word": "First",
+  "start": 25.56,
+  "end": 26.22
+ },
+ {
+  "word": "Soviet",
+  "start": 26.22,
+  "end": 26.72
+ },
+ {
+  "word": "intelligence",
+  "start": 26.72,
+  "end": 27.29
+ },
+ {
+  "word": "recruited",
+  "start": 27.29,
+  "end": 27.8
+ },
+ {
+  "word": "him",
+  "start": 27.8,
+  "end": 28.05
+ },
+ {
+  "word": "Then",
+  "start": 28.39,
+  "end": 28.56
+ },
+ {
+  "word": "Nazi",
+  "start": 28.56,
+  "end": 28.91
+ },
+ {
+  "word": "Germany's",
+  "start": 28.91,
+  "end": 29.39
+ },
+ {
+  "word": "spies",
+  "start": 29.39,
+  "end": 29.82
+ },
+ {
+  "word": "paid",
+  "start": 29.82,
+  "end": 30.09
+ },
+ {
+  "word": "him",
+  "start": 30.09,
+  "end": 30.22
+ },
+ {
+  "word": "in",
+  "start": 30.22,
+  "end": 30.39
+ },
+ {
+  "word": "gold",
+  "start": 30.39,
+  "end": 30.77
+ },
+ {
+  "word": "and",
+  "start": 30.77,
+  "end": 30.86
+ },
+ {
+  "word": "awarded",
+  "start": 30.86,
+  "end": 31.28
+ },
+ {
+  "word": "him",
+  "start": 31.28,
+  "end": 31.46
+ },
+ {
+  "word": "an",
+  "start": 31.46,
+  "end": 31.55
+ },
+ {
+  "word": "Iron",
+  "start": 31.55,
+  "end": 31.87
+ },
+ {
+  "word": "Cross",
+  "start": 31.87,
+  "end": 32.33
+ },
+ {
+  "word": "Next",
+  "start": 32.66,
+  "end": 32.95
+ },
+ {
+  "word": "came",
+  "start": 32.95,
+  "end": 33.2
+ },
+ {
+  "word": "Fascist",
+  "start": 33.2,
+  "end": 33.64
+ },
+ {
+  "word": "Italy",
+  "start": 33.64,
+  "end": 34.06
+ },
+ {
+  "word": "then",
+  "start": 34.06,
+  "end": 34.23
+ },
+ {
+  "word": "Imperial",
+  "start": 34.23,
+  "end": 34.74
+ },
+ {
+  "word": "Japan",
+  "start": 34.74,
+  "end": 35.24
+ },
+ {
+  "word": "and",
+  "start": 35.36,
+  "end": 35.48
+ },
+ {
+  "word": "finally",
+  "start": 35.48,
+  "end": 35.96
+ },
+ {
+  "word": "British",
+  "start": 35.96,
+  "end": 36.31
+ },
+ {
+  "word": "intelligence",
+  "start": 36.31,
+  "end": 37.15
+ },
+ {
+  "word": "managed",
+  "start": 37.15,
+  "end": 37.51
+ },
+ {
+  "word": "by",
+  "start": 37.51,
+  "end": 37.67
+ },
+ {
+  "word": "James",
+  "start": 37.67,
+  "end": 38.11
+ },
+ {
+  "word": "Bond",
+  "start": 38.11,
+  "end": 38.38
+ },
+ {
+  "word": "creator",
+  "start": 38.38,
+  "end": 38.86
+ },
+ {
+  "word": "Ian",
+  "start": 38.86,
+  "end": 39.14
+ },
+ {
+  "word": "Fleming's",
+  "start": 39.14,
+  "end": 39.65
+ },
+ {
+  "word": "own",
+  "start": 39.65,
+  "end": 39.91
+ },
+ {
+  "word": "brother",
+  "start": 39.91,
+  "end": 40.21
+ },
+ {
+  "word": "Codename",
+  "start": 40.59,
+  "end": 41.1
+ },
+ {
+  "word": "Agent",
+  "start": 41.1,
+  "end": 41.46
+ },
+ {
+  "word": "Silver",
+  "start": 41.46,
+  "end": 41.77
+ },
+ {
+  "word": "crossed",
+  "start": 41.77,
+  "end": 42.13
+ },
+ {
+  "word": "those",
+  "start": 42.13,
+  "end": 42.38
+ },
+ {
+  "word": "perilous",
+  "start": 42.38,
+  "end": 42.82
+ },
+ {
+  "word": "mountain",
+  "start": 42.82,
+  "end": 43.24
+ },
+ {
+  "word": "passes",
+  "start": 43.24,
+  "end": 43.7
+ },
+ {
+  "word": "twenty-four",
+  "start": 43.7,
+  "end": 44.27
+ },
+ {
+  "word": "times",
+  "start": 44.27,
+  "end": 44.88
+ },
+ {
+  "word": "feeding",
+  "start": 44.88,
+  "end": 45.22
+ },
+ {
+  "word": "carefully",
+  "start": 45.22,
+  "end": 45.68
+ },
+ {
+  "word": "crafted",
+  "start": 45.68,
+  "end": 46.11
+ },
+ {
+  "word": "lies",
+  "start": 46.11,
+  "end": 46.4
+ },
+ {
+  "word": "straight",
+  "start": 46.4,
+  "end": 46.75
+ },
+ {
+  "word": "to",
+  "start": 46.75,
+  "end": 46.86
+ },
+ {
+  "word": "Berlin",
+  "start": 46.86,
+  "end": 47.36
+ },
+ {
+  "word": "Decades",
+  "start": 47.66,
+  "end": 48.09
+ },
+ {
+  "word": "later",
+  "start": 48.09,
+  "end": 48.63
+ },
+ {
+  "word": "historians",
+  "start": 48.63,
+  "end": 49.26
+ },
+ {
+  "word": "remain",
+  "start": 49.26,
+  "end": 49.6
+ },
+ {
+  "word": "sharply",
+  "start": 49.6,
+  "end": 50.05
+ },
+ {
+  "word": "split",
+  "start": 50.05,
+  "end": 50.57
+ },
+ {
+  "word": "was",
+  "start": 50.57,
+  "end": 50.74
+ },
+ {
+  "word": "Talwar",
+  "start": 50.74,
+  "end": 51.25
+ },
+ {
+  "word": "a",
+  "start": 51.25,
+  "end": 51.3
+ },
+ {
+  "word": "fearless",
+  "start": 51.3,
+  "end": 51.74
+ },
+ {
+  "word": "patriot",
+  "start": 51.74,
+  "end": 52.26
+ },
+ {
+  "word": "who",
+  "start": 52.26,
+  "end": 52.39
+ },
+ {
+  "word": "played",
+  "start": 52.39,
+  "end": 52.72
+ },
+ {
+  "word": "five",
+  "start": 52.72,
+  "end": 53.08
+ },
+ {
+  "word": "empires",
+  "start": 53.08,
+  "end": 53.73
+ },
+ {
+  "word": "or",
+  "start": 53.73,
+  "end": 53.97
+ },
+ {
+  "word": "a",
+  "start": 53.97,
+  "end": 54.01
+ },
+ {
+  "word": "ruthless",
+  "start": 54.01,
+  "end": 54.54
+ },
+ {
+  "word": "double",
+  "start": 54.54,
+  "end": 54.87
+ },
+ {
+  "word": "agent",
+  "start": 54.87,
+  "end": 55.22
+ },
+ {
+  "word": "who",
+  "start": 55.22,
+  "end": 55.34
+ },
+ {
+  "word": "traded",
+  "start": 55.34,
+  "end": 55.74
+ },
+ {
+  "word": "secret",
+  "start": 55.74,
+  "end": 56.15
+ },
+ {
+  "word": "underground",
+  "start": 56.15,
+  "end": 56.66
+ },
+ {
+  "word": "networks",
+  "start": 56.66,
+  "end": 57.18
+ },
+ {
+  "word": "for",
+  "start": 57.18,
+  "end": 57.29
+ },
+ {
+  "word": "gold",
+  "start": 57.29,
+  "end": 57.82
+ }
+]

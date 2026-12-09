@@ -1,0 +1,852 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "men",
+  "start": 0.23,
+  "end": 0.53
+ },
+ {
+  "word": "just",
+  "start": 0.53,
+  "end": 0.8
+ },
+ {
+  "word": "voted",
+  "start": 0.8,
+  "end": 1.13
+ },
+ {
+  "word": "yes",
+  "start": 1.13,
+  "end": 1.48
+ },
+ {
+  "word": "to",
+  "start": 1.48,
+  "end": 1.61
+ },
+ {
+  "word": "launch",
+  "start": 1.61,
+  "end": 1.94
+ },
+ {
+  "word": "a",
+  "start": 1.94,
+  "end": 1.98
+ },
+ {
+  "word": "nuclear",
+  "start": 1.98,
+  "end": 2.45
+ },
+ {
+  "word": "torpedo",
+  "start": 2.45,
+  "end": 3.14
+ },
+ {
+  "word": "Only",
+  "start": 3.37,
+  "end": 3.69
+ },
+ {
+  "word": "one",
+  "start": 3.69,
+  "end": 3.97
+ },
+ {
+  "word": "man",
+  "start": 3.97,
+  "end": 4.32
+ },
+ {
+  "word": "can",
+  "start": 4.32,
+  "end": 4.5
+ },
+ {
+  "word": "stop",
+  "start": 4.5,
+  "end": 4.91
+ },
+ {
+  "word": "World",
+  "start": 4.91,
+  "end": 5.19
+ },
+ {
+  "word": "War",
+  "start": 5.19,
+  "end": 5.42
+ },
+ {
+  "word": "Three",
+  "start": 5.42,
+  "end": 5.91
+ },
+ {
+  "word": "Deep",
+  "start": 6.16,
+  "end": 6.41
+ },
+ {
+  "word": "beneath",
+  "start": 6.41,
+  "end": 6.78
+ },
+ {
+  "word": "the",
+  "start": 6.78,
+  "end": 6.92
+ },
+ {
+  "word": "Atlantic",
+  "start": 6.92,
+  "end": 7.39
+ },
+ {
+  "word": "Ocean",
+  "start": 7.39,
+  "end": 7.92
+ },
+ {
+  "word": "a",
+  "start": 7.92,
+  "end": 8.03
+ },
+ {
+  "word": "trapped",
+  "start": 8.03,
+  "end": 8.41
+ },
+ {
+  "word": "Soviet",
+  "start": 8.41,
+  "end": 8.9
+ },
+ {
+  "word": "submarine",
+  "start": 8.9,
+  "end": 9.52
+ },
+ {
+  "word": "was",
+  "start": 9.52,
+  "end": 9.67
+ },
+ {
+  "word": "slowly",
+  "start": 9.67,
+  "end": 10.15
+ },
+ {
+  "word": "running",
+  "start": 10.15,
+  "end": 10.5
+ },
+ {
+  "word": "out",
+  "start": 10.5,
+  "end": 10.64
+ },
+ {
+  "word": "of",
+  "start": 10.64,
+  "end": 10.76
+ },
+ {
+  "word": "air",
+  "start": 10.76,
+  "end": 11.06
+ },
+ {
+  "word": "and",
+  "start": 11.06,
+  "end": 11.22
+ },
+ {
+  "word": "battery",
+  "start": 11.22,
+  "end": 11.59
+ },
+ {
+  "word": "power",
+  "start": 11.59,
+  "end": 11.96
+ },
+ {
+  "word": "American",
+  "start": 12.36,
+  "end": 12.88
+ },
+ {
+  "word": "warships",
+  "start": 12.88,
+  "end": 13.39
+ },
+ {
+  "word": "above",
+  "start": 13.39,
+  "end": 13.77
+ },
+ {
+  "word": "were",
+  "start": 13.77,
+  "end": 13.88
+ },
+ {
+  "word": "dropping",
+  "start": 13.88,
+  "end": 14.3
+ },
+ {
+  "word": "practice",
+  "start": 14.3,
+  "end": 14.8
+ },
+ {
+  "word": "depth",
+  "start": 14.8,
+  "end": 15.1
+ },
+ {
+  "word": "charges",
+  "start": 15.1,
+  "end": 15.57
+ },
+ {
+  "word": "to",
+  "start": 15.57,
+  "end": 15.69
+ },
+ {
+  "word": "force",
+  "start": 15.69,
+  "end": 16.03
+ },
+ {
+  "word": "it",
+  "start": 16.03,
+  "end": 16.14
+ },
+ {
+  "word": "to",
+  "start": 16.14,
+  "end": 16.25
+ },
+ {
+  "word": "the",
+  "start": 16.25,
+  "end": 16.36
+ },
+ {
+  "word": "surface",
+  "start": 16.36,
+  "end": 16.98
+ },
+ {
+  "word": "Inside",
+  "start": 17.3,
+  "end": 17.79
+ },
+ {
+  "word": "the",
+  "start": 17.79,
+  "end": 17.87
+ },
+ {
+  "word": "hull",
+  "start": 17.87,
+  "end": 18.37
+ },
+ {
+  "word": "temperatures",
+  "start": 18.37,
+  "end": 18.9
+ },
+ {
+  "word": "climbed",
+  "start": 18.9,
+  "end": 19.29
+ },
+ {
+  "word": "past",
+  "start": 19.29,
+  "end": 19.65
+ },
+ {
+  "word": "fifty",
+  "start": 19.65,
+  "end": 19.95
+ },
+ {
+  "word": "degrees",
+  "start": 19.95,
+  "end": 20.6
+ },
+ {
+  "word": "and",
+  "start": 20.6,
+  "end": 20.82
+ },
+ {
+  "word": "radio",
+  "start": 20.82,
+  "end": 21.2
+ },
+ {
+  "word": "contact",
+  "start": 21.2,
+  "end": 21.77
+ },
+ {
+  "word": "with",
+  "start": 21.77,
+  "end": 21.92
+ },
+ {
+  "word": "Moscow",
+  "start": 21.92,
+  "end": 22.45
+ },
+ {
+  "word": "was",
+  "start": 22.45,
+  "end": 22.63
+ },
+ {
+  "word": "completely",
+  "start": 22.63,
+  "end": 23.16
+ },
+ {
+  "word": "dead",
+  "start": 23.16,
+  "end": 23.56
+ },
+ {
+  "word": "On",
+  "start": 23.83,
+  "end": 24.02
+ },
+ {
+  "word": "October",
+  "start": 24.02,
+  "end": 24.47
+ },
+ {
+  "word": "twenty-seventh",
+  "start": 24.47,
+  "end": 25.28
+ },
+ {
+  "word": "nineteen",
+  "start": 25.28,
+  "end": 25.81
+ },
+ {
+  "word": "sixty-two",
+  "start": 25.81,
+  "end": 26.6
+ },
+ {
+  "word": "the",
+  "start": 26.6,
+  "end": 26.73
+ },
+ {
+  "word": "captain",
+  "start": 26.73,
+  "end": 27.15
+ },
+ {
+  "word": "finally",
+  "start": 27.15,
+  "end": 27.61
+ },
+ {
+  "word": "snapped",
+  "start": 27.61,
+  "end": 28.19
+ },
+ {
+  "word": "Believing",
+  "start": 28.48,
+  "end": 28.95
+ },
+ {
+  "word": "nuclear",
+  "start": 28.95,
+  "end": 29.36
+ },
+ {
+  "word": "war",
+  "start": 29.36,
+  "end": 29.67
+ },
+ {
+  "word": "had",
+  "start": 29.67,
+  "end": 29.82
+ },
+ {
+  "word": "already",
+  "start": 29.82,
+  "end": 30.23
+ },
+ {
+  "word": "begun",
+  "start": 30.23,
+  "end": 30.82
+ },
+ {
+  "word": "he",
+  "start": 30.82,
+  "end": 30.97
+ },
+ {
+  "word": "ordered",
+  "start": 30.97,
+  "end": 31.26
+ },
+ {
+  "word": "a",
+  "start": 31.26,
+  "end": 31.31
+ },
+ {
+  "word": "nuclear",
+  "start": 31.31,
+  "end": 31.79
+ },
+ {
+  "word": "torpedo",
+  "start": 31.79,
+  "end": 32.31
+ },
+ {
+  "word": "prepared",
+  "start": 32.31,
+  "end": 32.94
+ },
+ {
+  "word": "each",
+  "start": 32.94,
+  "end": 33.21
+ },
+ {
+  "word": "blast",
+  "start": 33.21,
+  "end": 33.58
+ },
+ {
+  "word": "equal",
+  "start": 33.58,
+  "end": 33.91
+ },
+ {
+  "word": "to",
+  "start": 33.91,
+  "end": 34.06
+ },
+ {
+  "word": "Hiroshima",
+  "start": 34.06,
+  "end": 34.74
+ },
+ {
+  "word": "Usually",
+  "start": 35.09,
+  "end": 35.63
+ },
+ {
+  "word": "two",
+  "start": 35.63,
+  "end": 35.94
+ },
+ {
+  "word": "senior",
+  "start": 35.94,
+  "end": 36.34
+ },
+ {
+  "word": "officers",
+  "start": 36.34,
+  "end": 36.89
+ },
+ {
+  "word": "could",
+  "start": 36.89,
+  "end": 37.05
+ },
+ {
+  "word": "authorize",
+  "start": 37.05,
+  "end": 37.62
+ },
+ {
+  "word": "a",
+  "start": 37.62,
+  "end": 37.66
+ },
+ {
+  "word": "launch",
+  "start": 37.66,
+  "end": 38.22
+ },
+ {
+  "word": "Both",
+  "start": 38.51,
+  "end": 38.74
+ },
+ {
+  "word": "the",
+  "start": 38.74,
+  "end": 38.86
+ },
+ {
+  "word": "captain",
+  "start": 38.86,
+  "end": 39.41
+ },
+ {
+  "word": "and",
+  "start": 39.41,
+  "end": 39.51
+ },
+ {
+  "word": "the",
+  "start": 39.51,
+  "end": 39.58
+ },
+ {
+  "word": "political",
+  "start": 39.58,
+  "end": 40.09
+ },
+ {
+  "word": "officer",
+  "start": 40.09,
+  "end": 40.52
+ },
+ {
+  "word": "shouted",
+  "start": 40.52,
+  "end": 40.97
+ },
+ {
+  "word": "yes",
+  "start": 40.97,
+  "end": 41.46
+ },
+ {
+  "word": "But",
+  "start": 41.74,
+  "end": 41.92
+ },
+ {
+  "word": "on",
+  "start": 41.92,
+  "end": 42.07
+ },
+ {
+  "word": "this",
+  "start": 42.07,
+  "end": 42.29
+ },
+ {
+  "word": "vessel",
+  "start": 42.29,
+  "end": 42.8
+ },
+ {
+  "word": "a",
+  "start": 42.8,
+  "end": 42.94
+ },
+ {
+  "word": "third",
+  "start": 42.94,
+  "end": 43.32
+ },
+ {
+  "word": "commander",
+  "start": 43.32,
+  "end": 43.8
+ },
+ {
+  "word": "stood",
+  "start": 43.8,
+  "end": 44.12
+ },
+ {
+  "word": "beside",
+  "start": 44.12,
+  "end": 44.58
+ },
+ {
+  "word": "them",
+  "start": 44.58,
+  "end": 44.91
+ },
+ {
+  "word": "Vasili",
+  "start": 44.91,
+  "end": 45.42
+ },
+ {
+  "word": "Arkhipov",
+  "start": 45.42,
+  "end": 46.13
+ },
+ {
+  "word": "Without",
+  "start": 46.45,
+  "end": 46.84
+ },
+ {
+  "word": "all",
+  "start": 46.84,
+  "end": 47.06
+ },
+ {
+  "word": "three",
+  "start": 47.06,
+  "end": 47.35
+ },
+ {
+  "word": "votes",
+  "start": 47.35,
+  "end": 47.89
+ },
+ {
+  "word": "the",
+  "start": 47.89,
+  "end": 48.05
+ },
+ {
+  "word": "weapon",
+  "start": 48.05,
+  "end": 48.44
+ },
+ {
+  "word": "stayed",
+  "start": 48.44,
+  "end": 48.78
+ },
+ {
+  "word": "locked",
+  "start": 48.78,
+  "end": 49.25
+ },
+ {
+  "word": "Surrounded",
+  "start": 49.57,
+  "end": 50.11
+ },
+ {
+  "word": "by",
+  "start": 50.11,
+  "end": 50.26
+ },
+ {
+  "word": "screaming",
+  "start": 50.26,
+  "end": 50.76
+ },
+ {
+  "word": "superiors",
+  "start": 50.76,
+  "end": 51.44
+ },
+ {
+  "word": "in",
+  "start": 51.44,
+  "end": 51.52
+ },
+ {
+  "word": "the",
+  "start": 51.52,
+  "end": 51.6
+ },
+ {
+  "word": "dark",
+  "start": 51.6,
+  "end": 52.09
+ },
+ {
+  "word": "Arkhipov",
+  "start": 52.09,
+  "end": 52.66
+ },
+ {
+  "word": "calmly",
+  "start": 52.66,
+  "end": 53.05
+ },
+ {
+  "word": "refused",
+  "start": 53.05,
+  "end": 53.81
+ },
+ {
+  "word": "talked",
+  "start": 53.81,
+  "end": 54.08
+ },
+ {
+  "word": "the",
+  "start": 54.08,
+  "end": 54.17
+ },
+ {
+  "word": "captain",
+  "start": 54.17,
+  "end": 54.61
+ },
+ {
+  "word": "down",
+  "start": 54.61,
+  "end": 55.02
+ },
+ {
+  "word": "and",
+  "start": 55.02,
+  "end": 55.24
+ },
+ {
+  "word": "ordered",
+  "start": 55.24,
+  "end": 55.55
+ },
+ {
+  "word": "the",
+  "start": 55.55,
+  "end": 55.64
+ },
+ {
+  "word": "submarine",
+  "start": 55.64,
+  "end": 56.25
+ },
+ {
+  "word": "to",
+  "start": 56.25,
+  "end": 56.37
+ },
+ {
+  "word": "surface",
+  "start": 56.37,
+  "end": 57.04
+ },
+ {
+  "word": "Historians",
+  "start": 57.34,
+  "end": 58.0
+ },
+ {
+  "word": "still",
+  "start": 58.0,
+  "end": 58.31
+ },
+ {
+  "word": "debate",
+  "start": 58.31,
+  "end": 58.72
+ },
+ {
+  "word": "whether",
+  "start": 58.72,
+  "end": 58.98
+ },
+ {
+  "word": "that",
+  "start": 58.98,
+  "end": 59.16
+ },
+ {
+  "word": "torpedo",
+  "start": 59.16,
+  "end": 59.7
+ },
+ {
+  "word": "sat",
+  "start": 59.7,
+  "end": 60.03
+ },
+ {
+  "word": "loaded",
+  "start": 60.03,
+  "end": 60.34
+ },
+ {
+  "word": "inside",
+  "start": 60.34,
+  "end": 60.82
+ },
+ {
+  "word": "the",
+  "start": 60.82,
+  "end": 60.92
+ },
+ {
+  "word": "tube",
+  "start": 60.92,
+  "end": 61.47
+ },
+ {
+  "word": "yet",
+  "start": 61.47,
+  "end": 61.62
+ },
+ {
+  "word": "one",
+  "start": 61.62,
+  "end": 61.92
+ },
+ {
+  "word": "quiet",
+  "start": 61.92,
+  "end": 62.34
+ },
+ {
+  "word": "refusal",
+  "start": 62.34,
+  "end": 62.85
+ },
+ {
+  "word": "saved",
+  "start": 62.85,
+  "end": 63.2
+ },
+ {
+  "word": "hundreds",
+  "start": 63.2,
+  "end": 63.61
+ },
+ {
+  "word": "of",
+  "start": 63.61,
+  "end": 63.7
+ },
+ {
+  "word": "millions",
+  "start": 63.7,
+  "end": 64.16
+ },
+ {
+  "word": "of",
+  "start": 64.16,
+  "end": 64.26
+ },
+ {
+  "word": "lives",
+  "start": 64.26,
+  "end": 64.86
+ }
+]

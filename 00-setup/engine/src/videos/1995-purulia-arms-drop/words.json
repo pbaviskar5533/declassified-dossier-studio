@@ -1,0 +1,742 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "rogue",
+  "start": 0.13,
+  "end": 0.45
+ },
+ {
+  "word": "cargo",
+  "start": 0.45,
+  "end": 0.83
+ },
+ {
+  "word": "plane",
+  "start": 0.83,
+  "end": 1.23
+ },
+ {
+  "word": "rained",
+  "start": 1.23,
+  "end": 1.52
+ },
+ {
+  "word": "hundreds",
+  "start": 1.52,
+  "end": 1.9
+ },
+ {
+  "word": "of",
+  "start": 1.9,
+  "end": 1.98
+ },
+ {
+  "word": "assault",
+  "start": 1.98,
+  "end": 2.39
+ },
+ {
+  "word": "rifles",
+  "start": 2.39,
+  "end": 2.86
+ },
+ {
+  "word": "over",
+  "start": 2.86,
+  "end": 3.05
+ },
+ {
+  "word": "sleeping",
+  "start": 3.05,
+  "end": 3.51
+ },
+ {
+  "word": "villages",
+  "start": 3.51,
+  "end": 4.16
+ },
+ {
+  "word": "and",
+  "start": 4.16,
+  "end": 4.34
+ },
+ {
+  "word": "its",
+  "start": 4.34,
+  "end": 4.48
+ },
+ {
+  "word": "mastermind",
+  "start": 4.48,
+  "end": 5.09
+ },
+ {
+  "word": "vanished",
+  "start": 5.09,
+  "end": 5.55
+ },
+ {
+  "word": "from",
+  "start": 5.55,
+  "end": 5.73
+ },
+ {
+  "word": "a",
+  "start": 5.73,
+  "end": 5.77
+ },
+ {
+  "word": "guarded",
+  "start": 5.77,
+  "end": 6.14
+ },
+ {
+  "word": "airport",
+  "start": 6.14,
+  "end": 6.67
+ },
+ {
+  "word": "Late",
+  "start": 6.98,
+  "end": 7.27
+ },
+ {
+  "word": "on",
+  "start": 7.27,
+  "end": 7.38
+ },
+ {
+  "word": "a",
+  "start": 7.38,
+  "end": 7.43
+ },
+ {
+  "word": "cold",
+  "start": 7.43,
+  "end": 7.82
+ },
+ {
+  "word": "night",
+  "start": 7.82,
+  "end": 8.11
+ },
+ {
+  "word": "in",
+  "start": 8.11,
+  "end": 8.21
+ },
+ {
+  "word": "December",
+  "start": 8.21,
+  "end": 8.64
+ },
+ {
+  "word": "nineteen",
+  "start": 8.64,
+  "end": 9.07
+ },
+ {
+  "word": "ninety-five",
+  "start": 9.07,
+  "end": 9.94
+ },
+ {
+  "word": "villagers",
+  "start": 9.94,
+  "end": 10.45
+ },
+ {
+  "word": "in",
+  "start": 10.45,
+  "end": 10.58
+ },
+ {
+  "word": "Purulia",
+  "start": 10.58,
+  "end": 11.32
+ },
+ {
+  "word": "West",
+  "start": 11.32,
+  "end": 11.62
+ },
+ {
+  "word": "Bengal",
+  "start": 11.62,
+  "end": 12.11
+ },
+ {
+  "word": "heard",
+  "start": 12.11,
+  "end": 12.34
+ },
+ {
+  "word": "a",
+  "start": 12.34,
+  "end": 12.38
+ },
+ {
+  "word": "low",
+  "start": 12.38,
+  "end": 12.78
+ },
+ {
+  "word": "roar",
+  "start": 12.78,
+  "end": 13.0
+ },
+ {
+  "word": "overhead",
+  "start": 13.0,
+  "end": 13.54
+ },
+ {
+  "word": "Out",
+  "start": 13.87,
+  "end": 14.05
+ },
+ {
+  "word": "of",
+  "start": 14.05,
+  "end": 14.15
+ },
+ {
+  "word": "a",
+  "start": 14.15,
+  "end": 14.2
+ },
+ {
+  "word": "Soviet-built",
+  "start": 14.2,
+  "end": 14.95
+ },
+ {
+  "word": "cargo",
+  "start": 14.95,
+  "end": 15.35
+ },
+ {
+  "word": "plane",
+  "start": 15.35,
+  "end": 15.7
+ },
+ {
+  "word": "fell",
+  "start": 15.7,
+  "end": 16.02
+ },
+ {
+  "word": "wooden",
+  "start": 16.02,
+  "end": 16.32
+ },
+ {
+  "word": "crates",
+  "start": 16.32,
+  "end": 16.71
+ },
+ {
+  "word": "under",
+  "start": 16.71,
+  "end": 16.93
+ },
+ {
+  "word": "parachutes",
+  "start": 16.93,
+  "end": 17.68
+ },
+ {
+  "word": "packed",
+  "start": 17.68,
+  "end": 18.11
+ },
+ {
+  "word": "with",
+  "start": 18.11,
+  "end": 18.26
+ },
+ {
+  "word": "A",
+  "start": 18.26,
+  "end": 18.47
+ },
+ {
+  "word": "K",
+  "start": 18.47,
+  "end": 18.71
+ },
+ {
+  "word": "forty-sevens",
+  "start": 18.71,
+  "end": 19.64
+ },
+ {
+  "word": "pistols",
+  "start": 19.64,
+  "end": 20.24
+ },
+ {
+  "word": "and",
+  "start": 20.24,
+  "end": 20.47
+ },
+ {
+  "word": "rocket",
+  "start": 20.47,
+  "end": 20.83
+ },
+ {
+  "word": "launchers",
+  "start": 20.83,
+  "end": 21.5
+ },
+ {
+  "word": "Five",
+  "start": 21.76,
+  "end": 22.13
+ },
+ {
+  "word": "days",
+  "start": 22.13,
+  "end": 22.41
+ },
+ {
+  "word": "later",
+  "start": 22.41,
+  "end": 22.84
+ },
+ {
+  "word": "the",
+  "start": 22.84,
+  "end": 23.01
+ },
+ {
+  "word": "exact",
+  "start": 23.01,
+  "end": 23.49
+ },
+ {
+  "word": "same",
+  "start": 23.49,
+  "end": 23.79
+ },
+ {
+  "word": "plane",
+  "start": 23.79,
+  "end": 24.12
+ },
+ {
+  "word": "flew",
+  "start": 24.12,
+  "end": 24.4
+ },
+ {
+  "word": "back",
+  "start": 24.4,
+  "end": 24.69
+ },
+ {
+  "word": "into",
+  "start": 24.69,
+  "end": 24.9
+ },
+ {
+  "word": "Indian",
+  "start": 24.9,
+  "end": 25.28
+ },
+ {
+  "word": "skies",
+  "start": 25.28,
+  "end": 25.96
+ },
+ {
+  "word": "only",
+  "start": 25.96,
+  "end": 26.27
+ },
+ {
+  "word": "to",
+  "start": 26.27,
+  "end": 26.38
+ },
+ {
+  "word": "be",
+  "start": 26.38,
+  "end": 26.55
+ },
+ {
+  "word": "intercepted",
+  "start": 26.55,
+  "end": 27.13
+ },
+ {
+  "word": "by",
+  "start": 27.13,
+  "end": 27.32
+ },
+ {
+  "word": "Air",
+  "start": 27.32,
+  "end": 27.52
+ },
+ {
+  "word": "Force",
+  "start": 27.52,
+  "end": 27.88
+ },
+ {
+  "word": "fighter",
+  "start": 27.88,
+  "end": 28.2
+ },
+ {
+  "word": "jets",
+  "start": 28.2,
+  "end": 28.6
+ },
+ {
+  "word": "and",
+  "start": 28.6,
+  "end": 28.73
+ },
+ {
+  "word": "forced",
+  "start": 28.73,
+  "end": 29.09
+ },
+ {
+  "word": "down",
+  "start": 29.09,
+  "end": 29.39
+ },
+ {
+  "word": "in",
+  "start": 29.39,
+  "end": 29.47
+ },
+ {
+  "word": "Mumbai",
+  "start": 29.47,
+  "end": 30.02
+ },
+ {
+  "word": "Inside",
+  "start": 30.32,
+  "end": 30.77
+ },
+ {
+  "word": "the",
+  "start": 30.77,
+  "end": 30.85
+ },
+ {
+  "word": "cabin",
+  "start": 30.85,
+  "end": 31.3
+ },
+ {
+  "word": "police",
+  "start": 31.3,
+  "end": 31.83
+ },
+ {
+  "word": "arrested",
+  "start": 31.83,
+  "end": 32.27
+ },
+ {
+  "word": "British",
+  "start": 32.27,
+  "end": 32.65
+ },
+ {
+  "word": "arms",
+  "start": 32.65,
+  "end": 33.02
+ },
+ {
+  "word": "dealer",
+  "start": 33.02,
+  "end": 33.34
+ },
+ {
+  "word": "Peter",
+  "start": 33.34,
+  "end": 33.66
+ },
+ {
+  "word": "Bleach",
+  "start": 33.66,
+  "end": 34.08
+ },
+ {
+  "word": "and",
+  "start": 34.08,
+  "end": 34.22
+ },
+ {
+  "word": "five",
+  "start": 34.22,
+  "end": 34.63
+ },
+ {
+  "word": "Latvian",
+  "start": 34.63,
+  "end": 35.1
+ },
+ {
+  "word": "crew",
+  "start": 35.1,
+  "end": 35.35
+ },
+ {
+  "word": "members",
+  "start": 35.35,
+  "end": 35.91
+ },
+ {
+  "word": "Yet",
+  "start": 36.19,
+  "end": 36.41
+ },
+ {
+  "word": "the",
+  "start": 36.41,
+  "end": 36.56
+ },
+ {
+  "word": "operation's",
+  "start": 36.56,
+  "end": 37.27
+ },
+ {
+  "word": "mastermind",
+  "start": 37.27,
+  "end": 38.08
+ },
+ {
+  "word": "Danish",
+  "start": 38.08,
+  "end": 38.47
+ },
+ {
+  "word": "smuggler",
+  "start": 38.47,
+  "end": 38.87
+ },
+ {
+  "word": "Kim",
+  "start": 38.87,
+  "end": 39.16
+ },
+ {
+  "word": "Davy",
+  "start": 39.16,
+  "end": 39.72
+ },
+ {
+  "word": "slipped",
+  "start": 39.72,
+  "end": 40.14
+ },
+ {
+  "word": "past",
+  "start": 40.14,
+  "end": 40.43
+ },
+ {
+  "word": "security",
+  "start": 40.43,
+  "end": 40.92
+ },
+ {
+  "word": "guards",
+  "start": 40.92,
+  "end": 41.33
+ },
+ {
+  "word": "and",
+  "start": 41.33,
+  "end": 41.47
+ },
+ {
+  "word": "walked",
+  "start": 41.47,
+  "end": 41.74
+ },
+ {
+  "word": "straight",
+  "start": 41.74,
+  "end": 42.11
+ },
+ {
+  "word": "out",
+  "start": 42.11,
+  "end": 42.25
+ },
+ {
+  "word": "of",
+  "start": 42.25,
+  "end": 42.32
+ },
+ {
+  "word": "the",
+  "start": 42.32,
+  "end": 42.48
+ },
+ {
+  "word": "airport",
+  "start": 42.48,
+  "end": 42.97
+ },
+ {
+  "word": "Nearly",
+  "start": 43.24,
+  "end": 43.62
+ },
+ {
+  "word": "thirty",
+  "start": 43.62,
+  "end": 43.99
+ },
+ {
+  "word": "years",
+  "start": 43.99,
+  "end": 44.26
+ },
+ {
+  "word": "later",
+  "start": 44.26,
+  "end": 44.73
+ },
+ {
+  "word": "Denmark",
+  "start": 44.73,
+  "end": 45.22
+ },
+ {
+  "word": "still",
+  "start": 45.22,
+  "end": 45.53
+ },
+ {
+  "word": "refuses",
+  "start": 45.53,
+  "end": 46.11
+ },
+ {
+  "word": "to",
+  "start": 46.11,
+  "end": 46.23
+ },
+ {
+  "word": "send",
+  "start": 46.23,
+  "end": 46.5
+ },
+ {
+  "word": "him",
+  "start": 46.5,
+  "end": 46.61
+ },
+ {
+  "word": "back",
+  "start": 46.61,
+  "end": 46.85
+ },
+ {
+  "word": "to",
+  "start": 46.85,
+  "end": 46.98
+ },
+ {
+  "word": "India",
+  "start": 46.98,
+  "end": 47.46
+ },
+ {
+  "word": "and",
+  "start": 47.46,
+  "end": 47.69
+ },
+ {
+  "word": "explosive",
+  "start": 47.69,
+  "end": 48.31
+ },
+ {
+  "word": "claims",
+  "start": 48.31,
+  "end": 48.73
+ },
+ {
+  "word": "linger",
+  "start": 48.73,
+  "end": 49.08
+ },
+ {
+  "word": "over",
+  "start": 49.08,
+  "end": 49.3
+ },
+ {
+  "word": "whether",
+  "start": 49.3,
+  "end": 49.57
+ },
+ {
+  "word": "foreign",
+  "start": 49.57,
+  "end": 49.94
+ },
+ {
+  "word": "spies",
+  "start": 49.94,
+  "end": 50.36
+ },
+ {
+  "word": "secretly",
+  "start": 50.36,
+  "end": 50.84
+ },
+ {
+  "word": "knew",
+  "start": 50.84,
+  "end": 51.06
+ },
+ {
+  "word": "the",
+  "start": 51.06,
+  "end": 51.13
+ },
+ {
+  "word": "weapons",
+  "start": 51.13,
+  "end": 51.58
+ },
+ {
+  "word": "were",
+  "start": 51.58,
+  "end": 51.68
+ },
+ {
+  "word": "falling",
+  "start": 51.68,
+  "end": 52.12
+ },
+ {
+  "word": "all",
+  "start": 52.12,
+  "end": 52.33
+ },
+ {
+  "word": "along",
+  "start": 52.33,
+  "end": 52.79
+ }
+]

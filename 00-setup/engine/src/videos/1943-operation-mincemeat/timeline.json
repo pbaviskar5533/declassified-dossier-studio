@@ -1,0 +1,127 @@
+{
+  "fps": 30,
+  "duration": 53.437,
+  "ev": {
+    "hook_role": {
+      "kind": "type",
+      "t": 0.0,
+      "text": "THE FAKE OFFICER",
+      "cps": 22,
+      "ding": false
+    },
+    "hook_fian": {
+      "kind": "type",
+      "t": 4.47,
+      "text": "ALIAS: MAJ. MARTIN",
+      "cps": 22,
+      "ding": true
+    },
+    "date_yr": {
+      "kind": "roll",
+      "t": 6.32,
+      "t2": 6.97,
+      "from": 1939,
+      "to": 1943
+    },
+    "sic_lbl": {
+      "kind": "type",
+      "t": 9.42,
+      "text": "TARGET: SICILY",
+      "cps": 22,
+      "ding": false
+    },
+    "op_lbl": {
+      "kind": "type",
+      "t": 14.83,
+      "text": "OPERATION MINCEMEAT",
+      "cps": 20,
+      "ding": true
+    },
+    "brief_lbl": {
+      "kind": "type",
+      "t": 24.45,
+      "text": "CHAINED BRIEFCASE",
+      "cps": 22,
+      "ding": false
+    },
+    "greece_lbl": {
+      "kind": "type",
+      "t": 28.44,
+      "text": "DECOY: GREECE",
+      "cps": 22,
+      "ding": false
+    },
+    "spain_lbl": {
+      "kind": "type",
+      "t": 30.37,
+      "text": "30 APRIL // SPAIN",
+      "cps": 22,
+      "ding": false
+    },
+    "stamp_fool": {
+      "kind": "draw",
+      "t": 40.22,
+      "dur": 0.4
+    },
+    "grave_lbl": {
+      "kind": "type",
+      "t": 48.78,
+      "text": "GLYNDWR MICHAEL",
+      "cps": 20,
+      "ding": true
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "name": "projector",
+      "gain": -27,
+      "loop": true
+    },
+    {
+      "t": 0.0,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 6.26,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 14.79,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 24.41,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 28.44,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 30.31,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 38.79,
+      "name": "string",
+      "gain": -15
+    },
+    {
+      "t": 40.22,
+      "name": "stamp",
+      "gain": -9
+    },
+    {
+      "t": 48.74,
+      "name": "paper",
+      "gain": -15
+    }
+  ]
+}

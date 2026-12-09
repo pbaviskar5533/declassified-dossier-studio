@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "objective_weights": {
+    "ctr": 0.25,
+    "apv": 0.25,
+    "retention_30s": 0.20,
+    "share_save_velocity": 0.20,
+    "sub_follow_conversion": 0.10
+  },
+  "proven_hooks": [
+    {
+      "id": "hook_impossible_binary",
+      "pattern": "Two men voted YES to launch X — only one man can stop Y",
+      "weight": 0.95,
+      "constraint": "Zero dates, zero proper names, zero acronyms in first 3.0 seconds"
+    },
+    {
+      "id": "hook_absurd_prop_crime",
+      "pattern": "One ordinary prop (phone call / umbrella / fake fiancee) triggers extraordinary geopolitical consequence",
+      "weight": 0.93,
+      "constraint": "Open directly on the prop and immediate stake"
+    },
+    {
+      "id": "hook_contradiction_betrayal",
+      "pattern": "Single operative secretly paid by N rival empires simultaneously",
+      "weight": 0.90,
+      "constraint": "Reveal factions sequentially, never all on screen at once"
+    }
+  ],
+  "pacing_rules": {
+    "short_form_9x16": {
+      "target_duration_sec": [52, 75],
+      "pattern_interrupt_sec": [2.0, 3.5],
+      "camera_move_sec": [4.0, 7.0],
+      "safe_zone": {"exclude_top_pct": 15, "exclude_bottom_pct": 25, "exclude_right_pct": 18}
+    },
+    "long_form_16x9": {
+      "pattern_interrupt_sec": [4.0, 8.0],
+      "structural_reset_sec": [45.0, 60.0],
+      "audio_lufs_target": -16.5,
+      "true_peak_max_dbtp": -1.0
+    }
+  },
+  "editing_motifs": [
+    "Continuous 1-world desk glide (no hard slideshow cuts)",
+    "Shrink-aside previous print 0.8s before next print lands",
+    "Map arc glide (pull-back z=0.55..0.8, roll +/-1.8deg) -> push-in on glowing border",
+    "Sequential agency/suspect dim-down instead of crowded multi-node webs",
+    "Wobbly red pen circle + rubber stamp slam with 0.45s gate shake"
+  ],
+  "banned_anti_patterns": [
+    "Opening with 'Hey guys' or channel intro",
+    "Starting first 3 seconds with unfamiliar dates/acronyms/foreign names",
+    "Multi-photo spiderweb clutter on mobile 9:16 screens",
+    "Hard-cut slideshow without continuous spatial camera anchor",
+    "Bottom-25% or right-18% caption overlap in 9:16 Reels/Shorts",
+    "Stating disputed historical claims as absolute fact"
+  ]
+}

@@ -1,0 +1,822 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "phone",
+  "start": 0.31,
+  "end": 0.66
+ },
+ {
+  "word": "call",
+  "start": 0.66,
+  "end": 0.96
+ },
+ {
+  "word": "faked",
+  "start": 0.96,
+  "end": 1.29
+ },
+ {
+  "word": "a",
+  "start": 1.29,
+  "end": 1.33
+ },
+ {
+  "word": "leader's",
+  "start": 1.33,
+  "end": 1.81
+ },
+ {
+  "word": "voice",
+  "start": 1.81,
+  "end": 2.27
+ },
+ {
+  "word": "and",
+  "start": 2.27,
+  "end": 2.53
+ },
+ {
+  "word": "walked",
+  "start": 2.53,
+  "end": 2.88
+ },
+ {
+  "word": "out",
+  "start": 2.88,
+  "end": 3.03
+ },
+ {
+  "word": "of",
+  "start": 3.03,
+  "end": 3.15
+ },
+ {
+  "word": "India's",
+  "start": 3.15,
+  "end": 3.62
+ },
+ {
+  "word": "biggest",
+  "start": 3.62,
+  "end": 3.98
+ },
+ {
+  "word": "government",
+  "start": 3.98,
+  "end": 4.37
+ },
+ {
+  "word": "bank",
+  "start": 4.37,
+  "end": 4.71
+ },
+ {
+  "word": "with",
+  "start": 4.71,
+  "end": 4.83
+ },
+ {
+  "word": "a",
+  "start": 4.83,
+  "end": 4.87
+ },
+ {
+  "word": "fortune",
+  "start": 4.87,
+  "end": 5.34
+ },
+ {
+  "word": "in",
+  "start": 5.34,
+  "end": 5.46
+ },
+ {
+  "word": "cash",
+  "start": 5.46,
+  "end": 6.02
+ },
+ {
+  "word": "At",
+  "start": 6.35,
+  "end": 6.54
+ },
+ {
+  "word": "noon",
+  "start": 6.54,
+  "end": 6.87
+ },
+ {
+  "word": "on",
+  "start": 6.87,
+  "end": 7.01
+ },
+ {
+  "word": "May",
+  "start": 7.01,
+  "end": 7.23
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 7.23,
+  "end": 8.02
+ },
+ {
+  "word": "nineteen",
+  "start": 8.02,
+  "end": 8.55
+ },
+ {
+  "word": "seventy-one",
+  "start": 8.55,
+  "end": 9.25
+ },
+ {
+  "word": "the",
+  "start": 9.25,
+  "end": 9.47
+ },
+ {
+  "word": "chief",
+  "start": 9.47,
+  "end": 9.79
+ },
+ {
+  "word": "cashier",
+  "start": 9.79,
+  "end": 10.35
+ },
+ {
+  "word": "in",
+  "start": 10.35,
+  "end": 10.47
+ },
+ {
+  "word": "New",
+  "start": 10.47,
+  "end": 10.64
+ },
+ {
+  "word": "Delhi",
+  "start": 10.64,
+  "end": 11.01
+ },
+ {
+  "word": "answered",
+  "start": 11.01,
+  "end": 11.36
+ },
+ {
+  "word": "his",
+  "start": 11.36,
+  "end": 11.54
+ },
+ {
+  "word": "desk",
+  "start": 11.54,
+  "end": 11.84
+ },
+ {
+  "word": "telephone",
+  "start": 11.84,
+  "end": 12.46
+ },
+ {
+  "word": "First",
+  "start": 12.76,
+  "end": 13.1
+ },
+ {
+  "word": "came",
+  "start": 13.1,
+  "end": 13.32
+ },
+ {
+  "word": "a",
+  "start": 13.32,
+  "end": 13.37
+ },
+ {
+  "word": "top",
+  "start": 13.37,
+  "end": 13.71
+ },
+ {
+  "word": "aide",
+  "start": 13.71,
+  "end": 14.13
+ },
+ {
+  "word": "followed",
+  "start": 14.13,
+  "end": 14.46
+ },
+ {
+  "word": "by",
+  "start": 14.46,
+  "end": 14.63
+ },
+ {
+  "word": "a",
+  "start": 14.63,
+  "end": 14.67
+ },
+ {
+  "word": "voice",
+  "start": 14.67,
+  "end": 15.01
+ },
+ {
+  "word": "sounding",
+  "start": 15.01,
+  "end": 15.44
+ },
+ {
+  "word": "remarkably",
+  "start": 15.44,
+  "end": 15.99
+ },
+ {
+  "word": "like",
+  "start": 15.99,
+  "end": 16.22
+ },
+ {
+  "word": "Prime",
+  "start": 16.22,
+  "end": 16.51
+ },
+ {
+  "word": "Minister",
+  "start": 16.51,
+  "end": 16.94
+ },
+ {
+  "word": "Indira",
+  "start": 16.94,
+  "end": 17.37
+ },
+ {
+  "word": "Gandhi",
+  "start": 17.37,
+  "end": 17.86
+ },
+ {
+  "word": "The",
+  "start": 18.16,
+  "end": 18.24
+ },
+ {
+  "word": "caller",
+  "start": 18.24,
+  "end": 18.65
+ },
+ {
+  "word": "claimed",
+  "start": 18.65,
+  "end": 19.02
+ },
+ {
+  "word": "an",
+  "start": 19.02,
+  "end": 19.15
+ },
+ {
+  "word": "urgent",
+  "start": 19.15,
+  "end": 19.51
+ },
+ {
+  "word": "secret",
+  "start": 19.51,
+  "end": 19.9
+ },
+ {
+  "word": "mission",
+  "start": 19.9,
+  "end": 20.24
+ },
+ {
+  "word": "in",
+  "start": 20.24,
+  "end": 20.38
+ },
+ {
+  "word": "Bangladesh",
+  "start": 20.38,
+  "end": 20.99
+ },
+ {
+  "word": "needed",
+  "start": 20.99,
+  "end": 21.3
+ },
+ {
+  "word": "sixty",
+  "start": 21.3,
+  "end": 21.71
+ },
+ {
+  "word": "lakh",
+  "start": 21.71,
+  "end": 22.02
+ },
+ {
+  "word": "rupees",
+  "start": 22.02,
+  "end": 22.51
+ },
+ {
+  "word": "in",
+  "start": 22.51,
+  "end": 22.63
+ },
+ {
+  "word": "cash",
+  "start": 22.63,
+  "end": 23.14
+ },
+ {
+  "word": "worth",
+  "start": 23.29,
+  "end": 23.57
+ },
+ {
+  "word": "tens",
+  "start": 23.57,
+  "end": 23.92
+ },
+ {
+  "word": "of",
+  "start": 23.92,
+  "end": 24.01
+ },
+ {
+  "word": "crores",
+  "start": 24.01,
+  "end": 24.39
+ },
+ {
+  "word": "today",
+  "start": 24.39,
+  "end": 24.72
+ },
+ {
+  "word": "Within",
+  "start": 25.08,
+  "end": 25.47
+ },
+ {
+  "word": "two",
+  "start": 25.47,
+  "end": 25.77
+ },
+ {
+  "word": "hours",
+  "start": 25.77,
+  "end": 26.34
+ },
+ {
+  "word": "former",
+  "start": 26.34,
+  "end": 26.73
+ },
+ {
+  "word": "army",
+  "start": 26.73,
+  "end": 27.04
+ },
+ {
+  "word": "captain",
+  "start": 27.04,
+  "end": 27.5
+ },
+ {
+  "word": "Rustom",
+  "start": 27.5,
+  "end": 27.89
+ },
+ {
+  "word": "Nagarwala",
+  "start": 27.89,
+  "end": 28.47
+ },
+ {
+  "word": "met",
+  "start": 28.47,
+  "end": 28.68
+ },
+ {
+  "word": "the",
+  "start": 28.68,
+  "end": 28.75
+ },
+ {
+  "word": "cashier",
+  "start": 28.75,
+  "end": 29.36
+ },
+ {
+  "word": "on",
+  "start": 29.36,
+  "end": 29.47
+ },
+ {
+  "word": "a",
+  "start": 29.47,
+  "end": 29.52
+ },
+ {
+  "word": "quiet",
+  "start": 29.52,
+  "end": 29.95
+ },
+ {
+  "word": "street",
+  "start": 29.95,
+  "end": 30.41
+ },
+ {
+  "word": "collected",
+  "start": 30.41,
+  "end": 30.89
+ },
+ {
+  "word": "the",
+  "start": 30.89,
+  "end": 30.96
+ },
+ {
+  "word": "heavy",
+  "start": 30.96,
+  "end": 31.25
+ },
+ {
+  "word": "cash",
+  "start": 31.25,
+  "end": 31.6
+ },
+ {
+  "word": "trunks",
+  "start": 31.6,
+  "end": 32.08
+ },
+ {
+  "word": "and",
+  "start": 32.08,
+  "end": 32.34
+ },
+ {
+  "word": "vanished",
+  "start": 32.34,
+  "end": 32.79
+ },
+ {
+  "word": "in",
+  "start": 32.79,
+  "end": 32.89
+ },
+ {
+  "word": "a",
+  "start": 32.89,
+  "end": 32.95
+ },
+ {
+  "word": "taxi",
+  "start": 32.95,
+  "end": 33.53
+ },
+ {
+  "word": "When",
+  "start": 33.81,
+  "end": 33.96
+ },
+ {
+  "word": "the",
+  "start": 33.96,
+  "end": 34.03
+ },
+ {
+  "word": "cashier",
+  "start": 34.03,
+  "end": 34.56
+ },
+ {
+  "word": "walked",
+  "start": 34.56,
+  "end": 34.89
+ },
+ {
+  "word": "to",
+  "start": 34.89,
+  "end": 35.01
+ },
+ {
+  "word": "the",
+  "start": 35.01,
+  "end": 35.1
+ },
+ {
+  "word": "Prime",
+  "start": 35.1,
+  "end": 35.41
+ },
+ {
+  "word": "Minister's",
+  "start": 35.41,
+  "end": 35.9
+ },
+ {
+  "word": "residence",
+  "start": 35.9,
+  "end": 36.39
+ },
+ {
+  "word": "for",
+  "start": 36.39,
+  "end": 36.55
+ },
+ {
+  "word": "a",
+  "start": 36.55,
+  "end": 36.58
+ },
+ {
+  "word": "receipt",
+  "start": 36.58,
+  "end": 37.16
+ },
+ {
+  "word": "the",
+  "start": 37.16,
+  "end": 37.3
+ },
+ {
+  "word": "truth",
+  "start": 37.3,
+  "end": 37.66
+ },
+ {
+  "word": "hit",
+  "start": 37.66,
+  "end": 38.05
+ },
+ {
+  "word": "no",
+  "start": 38.05,
+  "end": 38.31
+ },
+ {
+  "word": "call",
+  "start": 38.31,
+  "end": 38.63
+ },
+ {
+  "word": "had",
+  "start": 38.63,
+  "end": 38.79
+ },
+ {
+  "word": "ever",
+  "start": 38.79,
+  "end": 39.0
+ },
+ {
+  "word": "been",
+  "start": 39.0,
+  "end": 39.15
+ },
+ {
+  "word": "made",
+  "start": 39.15,
+  "end": 39.61
+ },
+ {
+  "word": "Police",
+  "start": 39.85,
+  "end": 40.24
+ },
+ {
+  "word": "caught",
+  "start": 40.24,
+  "end": 40.51
+ },
+ {
+  "word": "Nagarwala",
+  "start": 40.51,
+  "end": 41.16
+ },
+ {
+  "word": "that",
+  "start": 41.16,
+  "end": 41.32
+ },
+ {
+  "word": "same",
+  "start": 41.32,
+  "end": 41.65
+ },
+ {
+  "word": "night",
+  "start": 41.65,
+  "end": 41.94
+ },
+ {
+  "word": "and",
+  "start": 41.94,
+  "end": 42.07
+ },
+ {
+  "word": "convicted",
+  "start": 42.07,
+  "end": 42.53
+ },
+ {
+  "word": "him",
+  "start": 42.53,
+  "end": 42.73
+ },
+ {
+  "word": "in",
+  "start": 42.73,
+  "end": 42.84
+ },
+ {
+  "word": "an",
+  "start": 42.84,
+  "end": 42.93
+ },
+ {
+  "word": "astonishing",
+  "start": 42.93,
+  "end": 43.56
+ },
+ {
+  "word": "three",
+  "start": 43.56,
+  "end": 43.85
+ },
+ {
+  "word": "days",
+  "start": 43.85,
+  "end": 44.37
+ },
+ {
+  "word": "Then",
+  "start": 44.64,
+  "end": 44.95
+ },
+ {
+  "word": "came",
+  "start": 44.95,
+  "end": 45.24
+ },
+ {
+  "word": "the",
+  "start": 45.24,
+  "end": 45.33
+ },
+ {
+  "word": "darkest",
+  "start": 45.33,
+  "end": 45.83
+ },
+ {
+  "word": "mystery",
+  "start": 45.83,
+  "end": 46.34
+ },
+ {
+  "word": "Both",
+  "start": 46.66,
+  "end": 46.94
+ },
+ {
+  "word": "Nagarwala",
+  "start": 46.94,
+  "end": 47.58
+ },
+ {
+  "word": "and",
+  "start": 47.58,
+  "end": 47.73
+ },
+ {
+  "word": "the",
+  "start": 47.73,
+  "end": 47.79
+ },
+ {
+  "word": "lead",
+  "start": 47.79,
+  "end": 48.04
+ },
+ {
+  "word": "police",
+  "start": 48.04,
+  "end": 48.44
+ },
+ {
+  "word": "investigator",
+  "start": 48.44,
+  "end": 49.15
+ },
+ {
+  "word": "died",
+  "start": 49.15,
+  "end": 49.52
+ },
+ {
+  "word": "shortly",
+  "start": 49.52,
+  "end": 49.97
+ },
+ {
+  "word": "afterward",
+  "start": 49.97,
+  "end": 50.55
+ },
+ {
+  "word": "and",
+  "start": 50.55,
+  "end": 50.79
+ },
+ {
+  "word": "a",
+  "start": 50.79,
+  "end": 50.82
+ },
+ {
+  "word": "later",
+  "start": 50.82,
+  "end": 51.15
+ },
+ {
+  "word": "inquiry",
+  "start": 51.15,
+  "end": 51.59
+ },
+ {
+  "word": "admitted",
+  "start": 51.59,
+  "end": 51.94
+ },
+ {
+  "word": "it",
+  "start": 51.94,
+  "end": 52.06
+ },
+ {
+  "word": "still",
+  "start": 52.06,
+  "end": 52.37
+ },
+ {
+  "word": "could",
+  "start": 52.37,
+  "end": 52.53
+ },
+ {
+  "word": "not",
+  "start": 52.53,
+  "end": 52.76
+ },
+ {
+  "word": "prove",
+  "start": 52.76,
+  "end": 53.1
+ },
+ {
+  "word": "whose",
+  "start": 53.1,
+  "end": 53.37
+ },
+ {
+  "word": "money",
+  "start": 53.37,
+  "end": 53.66
+ },
+ {
+  "word": "sat",
+  "start": 53.66,
+  "end": 53.97
+ },
+ {
+  "word": "inside",
+  "start": 53.97,
+  "end": 54.42
+ },
+ {
+  "word": "that",
+  "start": 54.42,
+  "end": 54.59
+ },
+ {
+  "word": "vault",
+  "start": 54.59,
+  "end": 55.03
+ }
+]

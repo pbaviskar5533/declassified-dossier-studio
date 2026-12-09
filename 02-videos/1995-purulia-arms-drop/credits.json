@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01_an26.jpg",
+    "kind": "archival",
+    "title": "File:Antonov An-26, Russia - Air Force AN1473032.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Antonov_An-26,_Russia_-_Air_Force_AN1473032.jpg",
+    "author": "Igor Dvurekov",
+    "license": "CC BY-SA 3.0",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  {
+    "file": "02_mig21.jpg",
+    "kind": "archival",
+    "title": "File:Mikoyan-Gurevich MiG-21 Fishbed, India - Air Force JP7484407.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-21_Fishbed,_India_-_Air_Force_JP7484407.jpg",
+    "author": "Sean D Silva",
+    "license": "GFDL 1.2",
+    "size": [
+      1200,
+      800
+    ]
+  },
+  {
+    "file": "03_jyoti_basu.jpg",
+    "kind": "archival",
+    "title": "File:Jyoti Basu 006.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Jyoti_Basu_006.jpg",
+    "author": "Biswarup Ganguly",
+    "license": "CC BY-SA 3.0",
+    "size": [
+      1920,
+      1362
+    ]
+  },
+  {
+    "file": "04_narasimha_rao.jpg",
+    "kind": "archival",
+    "title": "File:P. V. Narasimha Rao.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:P._V._Narasimha_Rao.JPG",
+    "author": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "size": [
+      1049,
+      1131
+    ]
+  },
+  {
+    "file": "05_night_drop.jpg",
+    "kind": "ai",
+    "title": "1995 night turboprop parachute drop reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  },
+  {
+    "file": "06_split_crate.jpg",
+    "kind": "ai",
+    "title": "1995 police evidence split rifle crate reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  }
+]

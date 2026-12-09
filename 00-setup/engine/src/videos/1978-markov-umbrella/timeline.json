@@ -1,0 +1,145 @@
+{
+  "fps": 30,
+  "duration": 54.793,
+  "ev": {
+    "hook_role": {
+      "kind": "type",
+      "t": 0.0,
+      "text": "LONDON BUS STOP",
+      "cps": 22,
+      "ding": false
+    },
+    "hook_pel": {
+      "kind": "type",
+      "t": 4.87,
+      "text": "MICROSCOPIC POISON",
+      "cps": 22,
+      "ding": true
+    },
+    "date_day": {
+      "kind": "type",
+      "t": 7.02,
+      "text": "7 SEPTEMBER // LONDON",
+      "cps": 20,
+      "ding": false
+    },
+    "date_yr": {
+      "kind": "roll",
+      "t": 8.07,
+      "t2": 8.72,
+      "from": 1970,
+      "to": 1978
+    },
+    "bbc_lbl": {
+      "kind": "type",
+      "t": 14.07,
+      "text": "BBC WORLD SERVICE",
+      "cps": 22,
+      "ding": false
+    },
+    "sofia_map": {
+      "kind": "draw",
+      "t": 18.5,
+      "dur": 0.6
+    },
+    "umb_lbl": {
+      "kind": "type",
+      "t": 24.58,
+      "text": "WEAPONIZED UMBRELLA",
+      "cps": 22,
+      "ding": false
+    },
+    "markov_lbl": {
+      "kind": "type",
+      "t": 31.58,
+      "text": "GEORGI MARKOV",
+      "cps": 20,
+      "ding": true
+    },
+    "pel_lbl": {
+      "kind": "type",
+      "t": 37.52,
+      "text": "1.5MM RICIN PELLET",
+      "cps": 22,
+      "ding": false
+    },
+    "pel_circ": {
+      "kind": "draw",
+      "t": 38.9,
+      "dur": 0.45
+    },
+    "str_sofia": {
+      "kind": "draw",
+      "t": 45.75,
+      "dur": 0.45
+    },
+    "stamp_unsolv": {
+      "kind": "draw",
+      "t": 51.29,
+      "dur": 0.4
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "name": "projector",
+      "gain": -27,
+      "loop": true
+    },
+    {
+      "t": 0.0,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 6.96,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 14.03,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 18.44,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 20.48,
+      "name": "burst",
+      "gain": -14
+    },
+    {
+      "t": 24.54,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 31.54,
+      "name": "paper",
+      "gain": -14
+    },
+    {
+      "t": 37.46,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 38.9,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 45.75,
+      "name": "string",
+      "gain": -15
+    },
+    {
+      "t": 51.29,
+      "name": "stamp",
+      "gain": -9
+    }
+  ]
+}

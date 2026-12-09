@@ -1,0 +1,50 @@
+# Large media renders & generated audio (keep repo fast & under GitHub size limits)
+99-exports/**/*.mp4
+99-exports/**/*.mov
+99-exports/**/*.mkv
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.flac
+
+# Dependencies & virtual environments
+node_modules/
+**/node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Remotion / build caches
+.remotion/
+00-setup/engine/bundle_prod/
+00-setup/engine/dist/
+00-setup/engine/build/
+00-setup/engine/.cache/
+bundle/
+
+# Local dashboard runtime & caches
+dashboard/.drive_cache.json
+dashboard/*.log
+*.log
+
+# Secrets, tokens & credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*client_secret*.json
+*token*.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,243 @@
+{
+  "run_id": "2026-12-09_v6",
+  "slug": "1995-purulia-arms-drop",
+  "hypothesis_tested": "Recent 1995 aviation radar thriller ('AK-47s rained over Bengal') exploits low content saturation for cold-feed velocity",
+  "competitor_insights_applied": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "outlier_ratio": 3.5,
+      "extracted_mechanic": "Continuous dark-desk Remotion space + redaction tape + era basemaps + word-locked SFX",
+      "adaptation_in_current_video": "Dual-aspect WorldCam (16:9 clean + 9:16 safe-zone DossierCaptionStrip) + Grade-7 zero-jargon 0-3s hook"
+    }
+  ],
+  "script": {
+    "hook_0_to_3s": "A rogue cargo plane rained hundreds of assault rifles over sleeping villages, and its mastermind vanished from a guarded airport.",
+    "full_narration_beats": [
+      {
+        "beat_id": 1,
+        "start_sec": 0.0,
+        "end_sec": 6.67,
+        "spoken_text": "A rogue cargo plane rained hundreds of assault rifles over sleeping villages, and its mastermind vanished from a guarded airport.",
+        "vocal_direction": "[URGENT, CLEAR]",
+        "retention_function": "hook"
+      },
+      {
+        "beat_id": 2,
+        "start_sec": 6.98,
+        "end_sec": 13.54,
+        "spoken_text": "Late on a cold night in December nineteen ninety-five, villagers in Purulia, West Bengal heard a low roar overhead.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 3,
+        "start_sec": 13.87,
+        "end_sec": 21.5,
+        "spoken_text": "Out of a Soviet-built cargo plane fell wooden crates under parachutes, packed with A K forty-sevens, pistols, and rocket launchers.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 4,
+        "start_sec": 21.76,
+        "end_sec": 30.02,
+        "spoken_text": "Five days later, the exact same plane flew back into Indian skies\u2014only to be intercepted by Air Force fighter jets and forced down in Mumbai.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 5,
+        "start_sec": 30.32,
+        "end_sec": 35.91,
+        "spoken_text": "Inside the cabin, police arrested British arms dealer Peter Bleach and five Latvian crew members.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 6,
+        "start_sec": 36.19,
+        "end_sec": 42.97,
+        "spoken_text": "Yet the operation's mastermind, Danish smuggler Kim Davy, slipped past security guards and walked straight out of the airport.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "payoff"
+      },
+      {
+        "beat_id": 7,
+        "start_sec": 43.24,
+        "end_sec": 52.79,
+        "spoken_text": "Nearly thirty years later, Denmark still refuses to send him back to India, and explosive claims linger over whether foreign spies secretly knew the weapons were falling all along.",
+        "vocal_direction": "[MEASURED, LOWER PITCH]",
+        "retention_function": "loop_outro"
+      }
+    ]
+  },
+  "edit_decision_list": [
+    {
+      "beat_id": 1,
+      "event_id": "hook_role",
+      "timestamp_sec": 0.0,
+      "visual_prompt_or_asset": "Dossier desk element (type): ROGUE AIRDROP",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "ROGUE AIRDROP",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    },
+    {
+      "beat_id": 2,
+      "event_id": "hook_van",
+      "timestamp_sec": 5.09,
+      "visual_prompt_or_asset": "Dossier desk element (type): AIRPORT ESCAPE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "AIRPORT ESCAPE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 3,
+      "event_id": "date_day",
+      "timestamp_sec": 8.21,
+      "visual_prompt_or_asset": "Dossier desk element (type): 17 DEC // PURULIA",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "17 DEC // PURULIA",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 4,
+      "event_id": "date_yr",
+      "timestamp_sec": 8.64,
+      "visual_prompt_or_asset": "Dossier desk element (roll): date_yr",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 5,
+      "event_id": "crate_lbl",
+      "timestamp_sec": 16.32,
+      "visual_prompt_or_asset": "Dossier desk element (type): AK-47s & ROCKETS",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "AK-47s & ROCKETS",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 6,
+      "event_id": "crate_circ",
+      "timestamp_sec": 18.71,
+      "visual_prompt_or_asset": "Dossier desk element (draw): crate_circ",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 7,
+      "event_id": "mig_lbl",
+      "timestamp_sec": 27.88,
+      "visual_prompt_or_asset": "Dossier desk element (type): IAF MIG-21 INTERCEPT",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "IAF MIG-21 INTERCEPT",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 8,
+      "event_id": "bleach_lbl",
+      "timestamp_sec": 33.34,
+      "visual_prompt_or_asset": "Dossier desk element (type): CREW ARRESTED",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "CREW ARRESTED",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 9,
+      "event_id": "davy_lbl",
+      "timestamp_sec": 38.87,
+      "visual_prompt_or_asset": "Dossier desk element (type): KIM DAVY: VANISHED",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "KIM DAVY: VANISHED",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 10,
+      "event_id": "stamp_ref",
+      "timestamp_sec": 45.53,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_ref",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 8
+    }
+  ],
+  "distribution_packages": {
+    "youtube_long_or_short": {
+      "format": "16:9 + 9:16",
+      "files": {
+        "mp4_16x9": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1995-purulia-arms-drop\\1995-purulia-arms-drop_16x9.mp4",
+        "mp4_9x16": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1995-purulia-arms-drop\\1995-purulia-arms-drop_9x16.mp4"
+      },
+      "title": "The Night Rifles Rained Over Bengal \u2014 And He Walked Free",
+      "ab_test_titles": [
+        "Why Did an An-26 Drop Hundreds of AK-47s Over India (1995)?",
+        "Forced Down by MiG-21s, Yet the Mastermind Vanished at Mumbai"
+      ],
+      "thumbnail_prompt": "Grainy 1995 night cargo plane dropping parachute crates over India radar map, red stamp VANISHED, high contrast, 3 words RAINED AK-47s",
+      "description": "December 1995: A rogue plane dropped crates of AK-47s and rocket launchers over Purulia. IAF MiG-21s forced it down in Mumbai\u2014yet Kim Davy walked straight out of the airport.\n\nHow did he escape, and who really knew?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.\n\nCredits: 1995-purulia-arms-drop-credits.txt",
+      "tags": [
+        "purulia",
+        "indianhistory",
+        "1990s",
+        "aviationmystery",
+        "documentary",
+        "documentary",
+        "history"
+      ],
+      "publish_time_utc": "2026-12-14T14:30:00Z"
+    },
+    "instagram_reels": {
+      "format": "9:16",
+      "file": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1995-purulia-arms-drop\\1995-purulia-arms-drop_9x16.mp4",
+      "cover_frame_prompt": "Grainy 1995 night cargo plane dropping parachute crates over India radar map, red stamp VANISHED, high contrast, 3 words RAINED AK-47s",
+      "caption": "December 1995: A rogue plane dropped crates of AK-47s and rocket launchers over Purulia. IAF MiG-21s forced it down in Mumbai\u2014yet Kim Davy walked straight out of the airport.\n\nHow did he escape, and who really knew?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.",
+      "hashtags": [
+        "#purulia",
+        "#indianhistory",
+        "#1990s",
+        "#aviationmystery",
+        "#documentary"
+      ],
+      "publish_time_utc": "2026-12-14T14:30:00Z"
+    }
+  },
+  "qa_audit": {
+    "total_score": 97,
+    "previous_video_score": 96,
+    "passed_ratchet_gate": true,
+    "revision_cycles_used": 0,
+    "critic_notes": "Passed ratchet gate (97 >= 97). Avg event cadence 2.69s; 0-3s hook clean of dates/greetings; 4 archival + 2 AI plates verified."
+  },
+  "strategy_memory_diff": {
+    "promoted_rules": [
+      "Zero dates/names in 0-3s hook",
+      "Role labels before proper nouns",
+      "Bundle-once dual-aspect Remotion render"
+    ],
+    "deprecated_rules": [
+      "Multi-node simultaneous red-string spiderwebs on 9:16"
+    ]
+  }
+}

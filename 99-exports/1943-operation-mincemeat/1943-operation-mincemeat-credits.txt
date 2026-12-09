@@ -1,0 +1,11 @@
+CREDITS & PROVENANCE — 1943-operation-mincemeat
+Historical borders: historical-basemaps by Andre Ourednik (github.com/aourednik/historical-basemaps)
+Engine: Remotion (Documentary Videos Studio workflow)
+
+Visual Assets:
+- 01_william_martin_id.jpg [ARCHIVAL]: File:Major Martin.jpg | Source: https://commons.wikimedia.org/wiki/File:Major_Martin.jpg | Author: Ewen Montagu Team | License: Public domain
+- 02_hms_seraph.jpg [ARCHIVAL]: File:HMS Seraph (9902992724).jpg | Source: https://commons.wikimedia.org/wiki/File:HMS_Seraph_(9902992724).jpg | Author: Hugh Llewelyn from Keynsham, UK | License: CC BY-SA 2.0
+- 03_huelva_grave.jpg [ARCHIVAL]: File:William Martin.jpg | Source: https://commons.wikimedia.org/wiki/File:William_Martin.jpg | Author: Benutzer:smasheng | License: GFDL
+- 04_sicily_1943.jpg [ARCHIVAL]: File:Typesetting newspaper during Operation Husky, Sicily, Italy, 1943 (24479538501).jpg | Source: https://commons.wikimedia.org/wiki/File:Typesetting_newspaper_during_Operation_Husky,_Sicily,_Italy,_1943_(24479538501).jpg | Author: Nick Parrino | License: Public domain
+- 05_briefcase_surf.jpg [AI]: 1943 briefcase on Spanish shore reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction
+- 06_fake_letters.jpg [AI]: 1943 intelligence desk pocket litter reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction

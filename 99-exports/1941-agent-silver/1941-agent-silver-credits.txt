@@ -1,0 +1,11 @@
+CREDITS & PROVENANCE — 1941-agent-silver
+Historical borders: historical-basemaps by Andre Ourednik (github.com/aourednik/historical-basemaps)
+Engine: Remotion (Documentary Videos Studio workflow)
+
+Visual Assets:
+- 01_bose.jpg [ARCHIVAL]: File:Subhas-chandra-bose 0.jpg | Source: https://commons.wikimedia.org/wiki/File:Subhas-chandra-bose_0.jpg | Author: Rajni | License: CC BY 4.0
+- 02_talwar.jpg [ARCHIVAL]: File:Bhagat Ram Talwar in old age.jpg | Source: https://commons.wikimedia.org/wiki/File:Bhagat_Ram_Talwar_in_old_age.jpg | Author: Punjab Archives | License: CC BY-SA 2.5
+- 03_khyber_pass.jpg [ARCHIVAL]: File:Khyber Pass photograph by Ewing Galloway.jpg | Source: https://commons.wikimedia.org/wiki/File:Khyber_Pass_photograph_by_Ewing_Galloway.jpg | Author: Ewing Galloway | License: Public domain
+- 04_kabul_historic.jpg [ARCHIVAL]: File:General Turabaz Khan portrait Kabul circa 1940s.jpg | Source: https://commons.wikimedia.org/wiki/File:General_Turabaz_Khan_portrait_Kabul_circa_1940s.jpg | Author: Shikhatu | License: CC BY 4.0
+- 05_mountain_escape.jpg [AI]: 1941 Khyber mountain pass travelers reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction
+- 06_spy_desk.jpg [AI]: 1940s covert radio & coins desk reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction

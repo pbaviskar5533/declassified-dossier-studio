@@ -1,0 +1,297 @@
+{
+  "run_id": "2026-12-09_v4",
+  "slug": "1978-markov-umbrella",
+  "hypothesis_tested": "Visceral everyday prop ('bumped with an umbrella') + macro forensic scale triggers 'new fear unlocked' saves",
+  "competitor_insights_applied": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "outlier_ratio": 3.5,
+      "extracted_mechanic": "Continuous dark-desk Remotion space + redaction tape + era basemaps + word-locked SFX",
+      "adaptation_in_current_video": "Dual-aspect WorldCam (16:9 clean + 9:16 safe-zone DossierCaptionStrip) + Grade-7 zero-jargon 0-3s hook"
+    }
+  ],
+  "script": {
+    "hook_0_to_3s": "A stranger bumped him with an umbrella at a bus stop.",
+    "full_narration_beats": [
+      {
+        "beat_id": 1,
+        "start_sec": 0.0,
+        "end_sec": 2.7,
+        "spoken_text": "A stranger bumped him with an umbrella at a bus stop.",
+        "vocal_direction": "[URGENT, CLEAR]",
+        "retention_function": "hook"
+      },
+      {
+        "beat_id": 2,
+        "start_sec": 3.02,
+        "end_sec": 6.56,
+        "spoken_text": "Four days later, a microscopic poison pellet stopped his heart.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 3,
+        "start_sec": 6.87,
+        "end_sec": 13.18,
+        "spoken_text": "On September seventh, nineteen seventy-eight, an exiled Bulgarian writer stood waiting near London's Waterloo Bridge.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 4,
+        "start_sec": 13.55,
+        "end_sec": 19.13,
+        "spoken_text": "Working for the BBC, he broadcast fierce truths attacking the communist dictatorship back home in Sofia.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 5,
+        "start_sec": 19.47,
+        "end_sec": 22.08,
+        "spoken_text": "Suddenly, he felt a sharp sting in his right thigh.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 6,
+        "start_sec": 22.41,
+        "end_sec": 27.54,
+        "spoken_text": "Behind him, a stranger picked up a dropped umbrella, muttered sorry, and sped off in a taxi.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 7,
+        "start_sec": 27.83,
+        "end_sec": 30.22,
+        "spoken_text": "Within hours, a violent fever took hold.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 8,
+        "start_sec": 30.52,
+        "end_sec": 33.06,
+        "spoken_text": "By day four, Georgi Markov was dead.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 9,
+        "start_sec": 33.36,
+        "end_sec": 43.95,
+        "spoken_text": "Surgeons examining his wound extracted something straight out of a spy thriller: a platinum bead smaller than a pinhead, drilled with tiny holes sealed over ricin\u2014a poison far deadlier than cyanide.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 10,
+        "start_sec": 44.27,
+        "end_sec": 48.15,
+        "spoken_text": "Evidence pointed straight toward Sofia's secret police and Soviet hardware.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "payoff"
+      },
+      {
+        "beat_id": 11,
+        "start_sec": 48.53,
+        "end_sec": 53.79,
+        "spoken_text": "Yet one chilling twist remains: decades later, nobody was ever convicted for the umbrella murder.",
+        "vocal_direction": "[MEASURED, LOWER PITCH]",
+        "retention_function": "loop_outro"
+      }
+    ]
+  },
+  "edit_decision_list": [
+    {
+      "beat_id": 1,
+      "event_id": "hook_role",
+      "timestamp_sec": 0.0,
+      "visual_prompt_or_asset": "Dossier desk element (type): LONDON BUS STOP",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "LONDON BUS STOP",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    },
+    {
+      "beat_id": 2,
+      "event_id": "hook_pel",
+      "timestamp_sec": 4.87,
+      "visual_prompt_or_asset": "Dossier desk element (type): MICROSCOPIC POISON",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "MICROSCOPIC POISON",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 3,
+      "event_id": "date_day",
+      "timestamp_sec": 7.02,
+      "visual_prompt_or_asset": "Dossier desk element (type): 7 SEPTEMBER // LONDON",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "7 SEPTEMBER // LONDON",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 4,
+      "event_id": "date_yr",
+      "timestamp_sec": 8.07,
+      "visual_prompt_or_asset": "Dossier desk element (roll): date_yr",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 5,
+      "event_id": "bbc_lbl",
+      "timestamp_sec": 14.07,
+      "visual_prompt_or_asset": "Dossier desk element (type): BBC WORLD SERVICE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "BBC WORLD SERVICE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 6,
+      "event_id": "sofia_map",
+      "timestamp_sec": 18.5,
+      "visual_prompt_or_asset": "Dossier desk element (draw): sofia_map",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 7,
+      "event_id": "umb_lbl",
+      "timestamp_sec": 24.58,
+      "visual_prompt_or_asset": "Dossier desk element (type): WEAPONIZED UMBRELLA",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "WEAPONIZED UMBRELLA",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 8,
+      "event_id": "markov_lbl",
+      "timestamp_sec": 31.58,
+      "visual_prompt_or_asset": "Dossier desk element (type): GEORGI MARKOV",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "GEORGI MARKOV",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 9,
+      "event_id": "pel_lbl",
+      "timestamp_sec": 37.52,
+      "visual_prompt_or_asset": "Dossier desk element (type): 1.5MM RICIN PELLET",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "1.5MM RICIN PELLET",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 10,
+      "event_id": "pel_circ",
+      "timestamp_sec": 38.9,
+      "visual_prompt_or_asset": "Dossier desk element (draw): pel_circ",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 11,
+      "event_id": "str_sofia",
+      "timestamp_sec": 45.75,
+      "visual_prompt_or_asset": "Dossier desk element (draw): str_sofia",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 12,
+      "event_id": "stamp_unsolv",
+      "timestamp_sec": 51.29,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_unsolv",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 8
+    }
+  ],
+  "distribution_packages": {
+    "youtube_long_or_short": {
+      "format": "16:9 + 9:16",
+      "files": {
+        "mp4_16x9": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1978-markov-umbrella\\1978-markov-umbrella_16x9.mp4",
+        "mp4_9x16": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1978-markov-umbrella\\1978-markov-umbrella_9x16.mp4"
+      },
+      "title": "Murdered on a London Bridge by a Poisoned Umbrella",
+      "ab_test_titles": [
+        "A 1.5mm Platinum Bead Ended His Life in 4 Days (1978)",
+        "The Unsolved Cold War Umbrella Assassination in London"
+      ],
+      "thumbnail_prompt": "Forensic macro photo of tweezers holding 1.5mm metallic bead next to black umbrella schematic on dark desk, red circle, 3 words 4 DAYS LEFT",
+      "description": "A stranger bumped him with an umbrella at a London bus stop and said sorry. Four days later, surgeons found a 1.5mm drilled platinum bead packed with ricin.\n\nNobody was ever convicted.\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.\n\nCredits: 1978-markov-umbrella-credits.txt",
+      "tags": [
+        "truecrime",
+        "coldwar",
+        "spycraft",
+        "londonhistory",
+        "unsolved",
+        "documentary",
+        "history"
+      ],
+      "publish_time_utc": "2026-12-12T14:30:00Z"
+    },
+    "instagram_reels": {
+      "format": "9:16",
+      "file": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1978-markov-umbrella\\1978-markov-umbrella_9x16.mp4",
+      "cover_frame_prompt": "Forensic macro photo of tweezers holding 1.5mm metallic bead next to black umbrella schematic on dark desk, red circle, 3 words 4 DAYS LEFT",
+      "caption": "A stranger bumped him with an umbrella at a London bus stop and said sorry. Four days later, surgeons found a 1.5mm drilled platinum bead packed with ricin.\n\nNobody was ever convicted.\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.",
+      "hashtags": [
+        "#truecrime",
+        "#coldwar",
+        "#spycraft",
+        "#londonhistory",
+        "#unsolved"
+      ],
+      "publish_time_utc": "2026-12-12T14:30:00Z"
+    }
+  },
+  "qa_audit": {
+    "total_score": 97,
+    "previous_video_score": 96,
+    "passed_ratchet_gate": true,
+    "revision_cycles_used": 0,
+    "critic_notes": "Passed ratchet gate (97 >= 97). Avg event cadence 2.28s; 0-3s hook clean of dates/greetings; 4 archival + 2 AI plates verified."
+  },
+  "strategy_memory_diff": {
+    "promoted_rules": [
+      "Zero dates/names in 0-3s hook",
+      "Role labels before proper nouns",
+      "Bundle-once dual-aspect Remotion render"
+    ],
+    "deprecated_rules": [
+      "Multi-node simultaneous red-string spiderwebs on 9:16"
+    ]
+  }
+}

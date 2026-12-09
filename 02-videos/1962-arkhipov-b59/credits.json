@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01_b59_sub.jpg",
+    "kind": "archival",
+    "title": "File:Soviet b-59 submarine.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
+    "author": "U.S. Navy photographer",
+    "license": "Public domain",
+    "size": [
+      948,
+      734
+    ]
+  },
+  {
+    "file": "03_arkhipov.jpg",
+    "kind": "archival",
+    "title": "File:Vasili Arkhipov.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Vasili_Arkhipov.jpg",
+    "author": "Image courtesy by Olga Arkhipova",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      840,
+      1024
+    ]
+  },
+  {
+    "file": "04_cuba_recon.jpg",
+    "kind": "archival",
+    "title": "File:Cuban missiles.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuban_missiles.jpg",
+    "author": "see above",
+    "license": "Public domain",
+    "size": [
+      1160,
+      1121
+    ]
+  },
+  {
+    "file": "02_randolph_destroyer.jpg",
+    "kind": "archival",
+    "title": "File:USS Randolph (CVS-15) underway on 25 October 1959 (USN 1059601).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:USS_Randolph_(CVS-15)_underway_on_25_October_1959_(USN_1059601).jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "size": [
+      1920,
+      1421
+    ]
+  },
+  {
+    "file": "05_sub_control.jpg",
+    "kind": "ai",
+    "title": "Soviet submarine control room reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  },
+  {
+    "file": "06_torpedo_bay.jpg",
+    "kind": "ai",
+    "title": "Submarine torpedo bay reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  }
+]

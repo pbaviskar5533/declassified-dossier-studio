@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "plan": "Pro Membership (Daily & Weekly Quota Governor)",
+  "weekly_schedule": {
+    "target_videos_per_week": 6,
+    "publish_cadence": "1 single 9:16 master video/day (Mon-Sat) reused across BOTH YouTube Shorts and Instagram Reels (never render same episode twice)",
+    "batch_production_window": "Single 9:16 render only per episode to save 50% render time & Pro quota; batch Wikimedia + Edge-TTS locally"
+  },
+  "daily_budgets": {
+    "max_new_videos_per_day": 1,
+    "max_ai_image_generations_per_day": 2,
+    "max_pro_reasoning_calls_per_day": 4,
+    "max_subagent_calls_per_day": 4
+  },
+  "weekly_budgets": {
+    "max_new_videos_per_week": 6,
+    "max_ai_image_generations_per_week": 12,
+    "max_pro_reasoning_calls_per_week": 24,
+    "reserve_buffer_pct": 15
+  },
+  "model_tier_routing": {
+    "stage_0_zero_quota_local": [
+      "edge-tts narration",
+      "pocketsphinx forced alignment",
+      "Wikimedia Commons archival fetch",
+      "make_textures.py & make_sfx_dossier.py & mix.py",
+      "Remotion pre-bundled CPU render + FFmpeg compilation"
+    ],
+    "flash_lite_or_flash": [
+      "Stage 1 competitor scraping / transcript extraction",
+      "Browser verification & Drive inspection",
+      "Stage 4 metadata / hashtag formatting",
+      "Stage 6 telemetry log ingestion"
+    ],
+    "pro_high_reserved_strictly_for": [
+      "Stage 2 high-retention hook & narrative script engineering",
+      "Stage 5 adversarial 100-pt critic gate (only 1 pass unless rejected)"
+    ]
+  },
+  "circuit_breakers": {
+    "on_image_quota_429": "Automatically substitute Wikimedia Commons archival + Remotion procedural map/icon scenes (0 AI calls needed)",
+    "on_80pct_weekly_quota": "Switch Stage 1 & Stage 4 to Flash/Flash-Lite and skip optional EGM multi-agent debate; run single-pass Critic only",
+    "on_95pct_weekly_quota": "Freeze new video ideation; publish queued pre-rendered videos or compile existing 16:9 episodes into a Sunday Anthology"
+  },
+  "current_week_usage": {
+    "week_start": "2026-12-09",
+    "videos_produced": 6,
+    "ai_images_generated": 12,
+    "zero_cost_wikimedia_archival": 24,
+    "zero_cost_tts_mix_renders": 12,
+    "status": "Week 1 complete (6/6 episodes produced in both 9:16 & 16:9; 100% quota buffer preserved for Week 1 publishing)"
+  }
+}

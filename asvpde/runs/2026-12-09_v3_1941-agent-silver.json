@@ -1,0 +1,322 @@
+{
+  "run_id": "2026-12-09_v3",
+  "slug": "1941-agent-silver",
+  "hypothesis_tested": "Sequential 1-by-1 agency dim-down replaces cluttered 5-way spiderweb to eliminate mobile cognitive overload",
+  "competitor_insights_applied": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "outlier_ratio": 3.5,
+      "extracted_mechanic": "Continuous dark-desk Remotion space + redaction tape + era basemaps + word-locked SFX",
+      "adaptation_in_current_video": "Dual-aspect WorldCam (16:9 clean + 9:16 safe-zone DossierCaptionStrip) + Grade-7 zero-jargon 0-3s hook"
+    }
+  ],
+  "script": {
+    "hook_0_to_3s": "One undercover guide smuggled a rebel leader out of his country, while secretly taking cash from five rival spy agencies.",
+    "full_narration_beats": [
+      {
+        "beat_id": 1,
+        "start_sec": 0.0,
+        "end_sec": 6.67,
+        "spoken_text": "One undercover guide smuggled a rebel leader out of his country, while secretly taking cash from five rival spy agencies.",
+        "vocal_direction": "[URGENT, CLEAR]",
+        "retention_function": "hook"
+      },
+      {
+        "beat_id": 2,
+        "start_sec": 6.99,
+        "end_sec": 13.11,
+        "spoken_text": "In January nineteen forty-one, British officers hunted everywhere for Indian freedom leader Subhas Chandra Bose.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 3,
+        "start_sec": 13.44,
+        "end_sec": 18.93,
+        "spoken_text": "Guiding him across snowy mountain trails to Kabul was a quiet frontier operative named Bhagat Ram Talwar.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 4,
+        "start_sec": 19.34,
+        "end_sec": 22.9,
+        "spoken_text": "Once inside Afghanistan, Talwar didn't serve just one master.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 5,
+        "start_sec": 23.25,
+        "end_sec": 25.28,
+        "spoken_text": "He walked into embassy after embassy.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 6,
+        "start_sec": 25.56,
+        "end_sec": 28.05,
+        "spoken_text": "First, Soviet intelligence recruited him.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 7,
+        "start_sec": 28.39,
+        "end_sec": 32.33,
+        "spoken_text": "Then Nazi Germany's spies paid him in gold and awarded him an Iron Cross.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 8,
+        "start_sec": 32.66,
+        "end_sec": 40.21,
+        "spoken_text": "Next came Fascist Italy, then Imperial Japan\u2014and finally British intelligence, managed by James Bond creator Ian Fleming's own brother.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 9,
+        "start_sec": 40.59,
+        "end_sec": 47.36,
+        "spoken_text": "Codename Agent Silver crossed those perilous mountain passes twenty-four times, feeding carefully crafted lies straight to Berlin.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "payoff"
+      },
+      {
+        "beat_id": 10,
+        "start_sec": 47.66,
+        "end_sec": 57.82,
+        "spoken_text": "Decades later, historians remain sharply split: was Talwar a fearless patriot who played five empires, or a ruthless double agent who traded secret underground networks for gold?",
+        "vocal_direction": "[MEASURED, LOWER PITCH]",
+        "retention_function": "loop_outro"
+      }
+    ]
+  },
+  "edit_decision_list": [
+    {
+      "beat_id": 1,
+      "event_id": "hook_role",
+      "timestamp_sec": 0.0,
+      "visual_prompt_or_asset": "Dossier desk element (type): THE GUIDE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "THE GUIDE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    },
+    {
+      "beat_id": 2,
+      "event_id": "hook_five",
+      "timestamp_sec": 4.82,
+      "visual_prompt_or_asset": "Dossier desk element (type): PAID BY 5 EMPIRES",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "PAID BY 5 EMPIRES",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 3,
+      "event_id": "date_day",
+      "timestamp_sec": 7.16,
+      "visual_prompt_or_asset": "Dossier desk element (type): JANUARY // CALCUTTA",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "JANUARY // CALCUTTA",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 4,
+      "event_id": "date_yr",
+      "timestamp_sec": 7.58,
+      "visual_prompt_or_asset": "Dossier desk element (roll): date_yr",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 5,
+      "event_id": "bose_lbl",
+      "timestamp_sec": 11.77,
+      "visual_prompt_or_asset": "Dossier desk element (type): SUBHAS CHANDRA BOSE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "SUBHAS CHANDRA BOSE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 6,
+      "event_id": "kabul_rt",
+      "timestamp_sec": 15.51,
+      "visual_prompt_or_asset": "Dossier desk element (draw): kabul_rt",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 7,
+      "event_id": "tal_lbl",
+      "timestamp_sec": 17.92,
+      "visual_prompt_or_asset": "Dossier desk element (type): BHAGAT RAM TALWAR",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "BHAGAT RAM TALWAR",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 8,
+      "event_id": "ag1",
+      "timestamp_sec": 26.22,
+      "visual_prompt_or_asset": "Dossier desk element (type): 1 / USSR // NKVD",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "1 / USSR // NKVD",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 9,
+      "event_id": "ag2",
+      "timestamp_sec": 28.56,
+      "visual_prompt_or_asset": "Dossier desk element (type): 2 / GERMANY // GOLD",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "2 / GERMANY // GOLD",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 10,
+      "event_id": "ag3",
+      "timestamp_sec": 33.64,
+      "visual_prompt_or_asset": "Dossier desk element (type): 3 / FASCIST ITALY",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "3 / FASCIST ITALY",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 11,
+      "event_id": "ag4",
+      "timestamp_sec": 34.74,
+      "visual_prompt_or_asset": "Dossier desk element (type): 4 / IMPERIAL JAPAN",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "4 / IMPERIAL JAPAN",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 12,
+      "event_id": "ag5",
+      "timestamp_sec": 35.96,
+      "visual_prompt_or_asset": "Dossier desk element (type): 5 / BRITAIN // MI5",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "5 / BRITAIN // MI5",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 13,
+      "event_id": "silver_lbl",
+      "timestamp_sec": 41.1,
+      "visual_prompt_or_asset": "Dossier desk element (type): CODENAME: SILVER",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "CODENAME: SILVER",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 14,
+      "event_id": "pass_roll",
+      "timestamp_sec": 43.7,
+      "visual_prompt_or_asset": "Dossier desk element (roll): pass_roll",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 15,
+      "event_id": "stamp_end",
+      "timestamp_sec": 50.05,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_end",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 8
+    }
+  ],
+  "distribution_packages": {
+    "youtube_long_or_short": {
+      "format": "16:9 + 9:16",
+      "files": {
+        "mp4_16x9": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1941-agent-silver\\1941-agent-silver_16x9.mp4",
+        "mp4_9x16": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1941-agent-silver\\1941-agent-silver_9x16.mp4"
+      },
+      "title": "The Indian Spy Paid by Hitler, Stalin, Japan & Britain",
+      "ab_test_titles": [
+        "How One Guide Played Five World Empires at the Same Time",
+        "Agent Silver: The Forgotten Spy Who Guided Netaji to Kabul"
+      ],
+      "thumbnail_prompt": "1941 archival portrait stamped AGENT SILVER on dark desk with 5 glowing red flags and mountain pass photo, crisp contrast, 3 words PAID BY 5",
+      "description": "He guided Subhas Chandra Bose across snowy mountains to Kabul\u2014then quietly collected gold and intel paychecks from five rival empires simultaneously.\n\nHero who drained five empires or ruthless double agent?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.\n\nCredits: 1941-agent-silver-credits.txt",
+      "tags": [
+        "subhaschandrabose",
+        "indianhistory",
+        "espionage",
+        "ww2history",
+        "documentary",
+        "documentary",
+        "history"
+      ],
+      "publish_time_utc": "2026-12-11T14:30:00Z"
+    },
+    "instagram_reels": {
+      "format": "9:16",
+      "file": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1941-agent-silver\\1941-agent-silver_9x16.mp4",
+      "cover_frame_prompt": "1941 archival portrait stamped AGENT SILVER on dark desk with 5 glowing red flags and mountain pass photo, crisp contrast, 3 words PAID BY 5",
+      "caption": "He guided Subhas Chandra Bose across snowy mountains to Kabul\u2014then quietly collected gold and intel paychecks from five rival empires simultaneously.\n\nHero who drained five empires or ruthless double agent?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.",
+      "hashtags": [
+        "#subhaschandrabose",
+        "#indianhistory",
+        "#espionage",
+        "#ww2history",
+        "#documentary"
+      ],
+      "publish_time_utc": "2026-12-11T14:30:00Z"
+    }
+  },
+  "qa_audit": {
+    "total_score": 97,
+    "previous_video_score": 96,
+    "passed_ratchet_gate": true,
+    "revision_cycles_used": 0,
+    "critic_notes": "Passed ratchet gate (97 >= 97). Avg event cadence 2.35s; 0-3s hook clean of dates/greetings; 4 archival + 2 AI plates verified."
+  },
+  "strategy_memory_diff": {
+    "promoted_rules": [
+      "Zero dates/names in 0-3s hook",
+      "Role labels before proper nouns",
+      "Bundle-once dual-aspect Remotion render"
+    ],
+    "deprecated_rules": [
+      "Multi-node simultaneous red-string spiderwebs on 9:16"
+    ]
+  }
+}

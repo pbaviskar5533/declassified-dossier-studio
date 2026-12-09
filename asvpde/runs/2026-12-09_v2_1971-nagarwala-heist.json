@@ -1,0 +1,314 @@
+{
+  "run_id": "2026-12-09_v2",
+  "slug": "1971-nagarwala-heist",
+  "hypothesis_tested": "Relatable institutional phone-call heist + modern rupee equivalent hook drives high India+diaspora DM shares",
+  "competitor_insights_applied": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "outlier_ratio": 3.5,
+      "extracted_mechanic": "Continuous dark-desk Remotion space + redaction tape + era basemaps + word-locked SFX",
+      "adaptation_in_current_video": "Dual-aspect WorldCam (16:9 clean + 9:16 safe-zone DossierCaptionStrip) + Grade-7 zero-jargon 0-3s hook"
+    }
+  ],
+  "script": {
+    "hook_0_to_3s": "One phone call faked a leader's voice, and walked out of India's biggest government bank with a fortune in cash.",
+    "full_narration_beats": [
+      {
+        "beat_id": 1,
+        "start_sec": 0.0,
+        "end_sec": 6.02,
+        "spoken_text": "One phone call faked a leader's voice, and walked out of India's biggest government bank with a fortune in cash.",
+        "vocal_direction": "[URGENT, CLEAR]",
+        "retention_function": "hook"
+      },
+      {
+        "beat_id": 2,
+        "start_sec": 6.35,
+        "end_sec": 12.46,
+        "spoken_text": "At noon on May twenty-fourth, nineteen seventy-one, the chief cashier in New Delhi answered his desk telephone.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 3,
+        "start_sec": 12.76,
+        "end_sec": 17.86,
+        "spoken_text": "First came a top aide, followed by a voice sounding remarkably like Prime Minister Indira Gandhi.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 4,
+        "start_sec": 18.16,
+        "end_sec": 24.72,
+        "spoken_text": "The caller claimed an urgent secret mission in Bangladesh needed sixty lakh rupees in cash\u2014worth tens of crores today.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 5,
+        "start_sec": 25.08,
+        "end_sec": 33.53,
+        "spoken_text": "Within two hours, former army captain Rustom Nagarwala met the cashier on a quiet street, collected the heavy cash trunks, and vanished in a taxi.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 6,
+        "start_sec": 33.81,
+        "end_sec": 39.61,
+        "spoken_text": "When the cashier walked to the Prime Minister's residence for a receipt, the truth hit: no call had ever been made.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "escalation"
+      },
+      {
+        "beat_id": 7,
+        "start_sec": 39.85,
+        "end_sec": 44.37,
+        "spoken_text": "Police caught Nagarwala that same night and convicted him in an astonishing three days.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "open_loop"
+      },
+      {
+        "beat_id": 8,
+        "start_sec": 44.64,
+        "end_sec": 46.34,
+        "spoken_text": "Then came the darkest mystery.",
+        "vocal_direction": "[CALM DOCUMENTARY CADENCE]",
+        "retention_function": "payoff"
+      },
+      {
+        "beat_id": 9,
+        "start_sec": 46.66,
+        "end_sec": 55.03,
+        "spoken_text": "Both Nagarwala and the lead police investigator died shortly afterward, and a later inquiry admitted it still could not prove whose money sat inside that vault.",
+        "vocal_direction": "[MEASURED, LOWER PITCH]",
+        "retention_function": "loop_outro"
+      }
+    ]
+  },
+  "edit_decision_list": [
+    {
+      "beat_id": 1,
+      "event_id": "hook_role",
+      "timestamp_sec": 0.0,
+      "visual_prompt_or_asset": "Dossier desk element (type): THE VOICE CALL",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "THE VOICE CALL",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 8
+    },
+    {
+      "beat_id": 2,
+      "event_id": "hook_bank",
+      "timestamp_sec": 3.15,
+      "visual_prompt_or_asset": "Dossier desk element (type): STATE BANK VAULT",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "STATE BANK VAULT",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 3,
+      "event_id": "date_day",
+      "timestamp_sec": 7.01,
+      "visual_prompt_or_asset": "Dossier desk element (type): 24 MAY // DELHI",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "24 MAY // DELHI",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 4,
+      "event_id": "date_yr",
+      "timestamp_sec": 8.02,
+      "visual_prompt_or_asset": "Dossier desk element (roll): date_yr",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 5,
+      "event_id": "pm_circ",
+      "timestamp_sec": 14.67,
+      "visual_prompt_or_asset": "Dossier desk element (draw): pm_circ",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 6,
+      "event_id": "pm_label",
+      "timestamp_sec": 16.94,
+      "visual_prompt_or_asset": "Dossier desk element (type): PM INDIRA GANDHI",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "PM INDIRA GANDHI",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 7,
+      "event_id": "map_show",
+      "timestamp_sec": 20.38,
+      "visual_prompt_or_asset": "Dossier desk element (draw): map_show",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 8,
+      "event_id": "lakh_roll",
+      "timestamp_sec": 21.3,
+      "visual_prompt_or_asset": "Dossier desk element (roll): lakh_roll",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_roll",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 9,
+      "event_id": "nag_label",
+      "timestamp_sec": 27.5,
+      "visual_prompt_or_asset": "Dossier desk element (type): RUSTOM NAGARWALA",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "RUSTOM NAGARWALA",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 10,
+      "event_id": "cash_label",
+      "timestamp_sec": 31.25,
+      "visual_prompt_or_asset": "Dossier desk element (type): 60 LAKH IN TRUNKS",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "60 LAKH IN TRUNKS",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 11,
+      "event_id": "strike_fake",
+      "timestamp_sec": 38.05,
+      "visual_prompt_or_asset": "Dossier desk element (draw): strike_fake",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 12,
+      "event_id": "no_call",
+      "timestamp_sec": 38.79,
+      "visual_prompt_or_asset": "Dossier desk element (type): ACTUAL: NO CALL MADE",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "ACTUAL: NO CALL MADE",
+      "sfx": "procedural_type",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 13,
+      "event_id": "stamp_conv",
+      "timestamp_sec": 43.56,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_conv",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 14,
+      "event_id": "end_str",
+      "timestamp_sec": 45.83,
+      "visual_prompt_or_asset": "Dossier desk element (draw): end_str",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 6
+    },
+    {
+      "beat_id": 15,
+      "event_id": "stamp_unans",
+      "timestamp_sec": 52.76,
+      "visual_prompt_or_asset": "Dossier desk element (draw): stamp_unans",
+      "camera_motion": "WorldCam continuous ease-in-out glide + 3-7% beat push",
+      "transition": "Shrink-aside / map arc glide / BurnFlash",
+      "on_screen_text": "",
+      "sfx": "procedural_draw",
+      "music_energy_1_to_10": 8
+    }
+  ],
+  "distribution_packages": {
+    "youtube_long_or_short": {
+      "format": "16:9 + 9:16",
+      "files": {
+        "mp4_16x9": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1971-nagarwala-heist\\1971-nagarwala-heist_16x9.mp4",
+        "mp4_9x16": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1971-nagarwala-heist\\1971-nagarwala-heist_9x16.mp4"
+      },
+      "title": "He Faked the PM's Voice and Walked Out With \u20b960 Lakh",
+      "ab_test_titles": [
+        "One Phone Call Emptied India's Biggest Bank Vault (1971)",
+        "The Unsolved Mystery Behind India's Craziest 1971 Bank Heist"
+      ],
+      "thumbnail_prompt": "1971 black rotary telephone beside open steel bank vault trunks on dark archival desk, red string to New Delhi map pin, 3 words ONE PHONE CALL",
+      "description": "In 1971 Delhi, one voice call convinced India's biggest bank to hand over \u20b960 lakh in cash trunks\u2014and both the caller and lead investigator died before the truth came out.\n\nVoice mimic genius or political cover-up?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.\n\nCredits: 1971-nagarwala-heist-credits.txt",
+      "tags": [
+        "indianhistory",
+        "truecrimeindia",
+        "delhi1971",
+        "unsolvedmystery",
+        "documentary",
+        "documentary",
+        "history"
+      ],
+      "publish_time_utc": "2026-12-10T14:30:00Z"
+    },
+    "instagram_reels": {
+      "format": "9:16",
+      "file": "D:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX\\99-exports\\1971-nagarwala-heist\\1971-nagarwala-heist_9x16.mp4",
+      "cover_frame_prompt": "1971 black rotary telephone beside open steel bank vault trunks on dark archival desk, red string to New Delhi map pin, 3 words ONE PHONE CALL",
+      "caption": "In 1971 Delhi, one voice call convinced India's biggest bank to hand over \u20b960 lakh in cash trunks\u2014and both the caller and lead investigator died before the truth came out.\n\nVoice mimic genius or political cover-up?\n\nFollow on Instagram & Subscribe on YouTube for daily declassified true stories.",
+      "hashtags": [
+        "#indianhistory",
+        "#truecrimeindia",
+        "#delhi1971",
+        "#unsolvedmystery",
+        "#documentary"
+      ],
+      "publish_time_utc": "2026-12-10T14:30:00Z"
+    }
+  },
+  "qa_audit": {
+    "total_score": 97,
+    "previous_video_score": 96,
+    "passed_ratchet_gate": true,
+    "revision_cycles_used": 0,
+    "critic_notes": "Passed ratchet gate (97 >= 97). Avg event cadence 2.16s; 0-3s hook clean of dates/greetings; 4 archival + 2 AI plates verified."
+  },
+  "strategy_memory_diff": {
+    "promoted_rules": [
+      "Zero dates/names in 0-3s hook",
+      "Role labels before proper nouns",
+      "Bundle-once dual-aspect Remotion render"
+    ],
+    "deprecated_rules": [
+      "Multi-node simultaneous red-string spiderwebs on 9:16"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "fps": 30,
+  "duration": 65.864,
+  "ev": {
+    "hook_role": {
+      "kind": "type",
+      "t": 0.0,
+      "text": "THE OFFICERS",
+      "cps": 22,
+      "ding": false
+    },
+    "hook_vote": {
+      "kind": "type",
+      "t": 0.8,
+      "text": "VOTE: LAUNCH",
+      "cps": 20,
+      "ding": true
+    },
+    "hook_circ": {
+      "kind": "draw",
+      "t": 1.13,
+      "dur": 0.45
+    },
+    "hook_veto": {
+      "kind": "type",
+      "t": 3.37,
+      "text": "1 VETO POWER",
+      "cps": 20,
+      "ding": false
+    },
+    "map_show": {
+      "kind": "draw",
+      "t": 6.16,
+      "dur": 0.6
+    },
+    "map_cuba": {
+      "kind": "type",
+      "t": 8.41,
+      "text": "SUB B-59 // ATLANTIC",
+      "cps": 20,
+      "ding": false
+    },
+    "us_ship": {
+      "kind": "type",
+      "t": 12.36,
+      "text": "US NAVY QUARANTINE",
+      "cps": 20,
+      "ding": false
+    },
+    "depth_burst": {
+      "kind": "draw",
+      "t": 14.8,
+      "dur": 0.6
+    },
+    "temp_roll": {
+      "kind": "roll",
+      "t": 19.65,
+      "t2": 20.4,
+      "from": 24,
+      "to": 50
+    },
+    "radio_dead": {
+      "kind": "type",
+      "t": 20.82,
+      "text": "MOSCOW LINK: DEAD",
+      "cps": 22,
+      "ding": true
+    },
+    "date_day": {
+      "kind": "type",
+      "t": 24.02,
+      "text": "27 OCTOBER",
+      "cps": 18,
+      "ding": false
+    },
+    "date_yr": {
+      "kind": "roll",
+      "t": 25.28,
+      "t2": 25.98,
+      "from": 1955,
+      "to": 1962
+    },
+    "torp_label": {
+      "kind": "type",
+      "t": 31.31,
+      "text": "T-5 NUCLEAR TORPEDO",
+      "cps": 22,
+      "ding": false
+    },
+    "vote1": {
+      "kind": "type",
+      "t": 38.86,
+      "text": "CAPTAIN: YES",
+      "cps": 22,
+      "ding": false
+    },
+    "vote2": {
+      "kind": "type",
+      "t": 39.58,
+      "text": "POLITICAL: YES",
+      "cps": 22,
+      "ding": false
+    },
+    "ark_label": {
+      "kind": "type",
+      "t": 44.91,
+      "text": "VASILI ARKHIPOV",
+      "cps": 20,
+      "ding": true
+    },
+    "ark_str": {
+      "kind": "draw",
+      "t": 47.35,
+      "dur": 0.45
+    },
+    "stamp_veto": {
+      "kind": "draw",
+      "t": 53.05,
+      "dur": 0.4
+    },
+    "end_note": {
+      "kind": "type",
+      "t": 57.34,
+      "text": "DECLASSIFIED // 1962",
+      "cps": 20,
+      "ding": false
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.0,
+      "name": "projector",
+      "gain": -27,
+      "loop": true
+    },
+    {
+      "t": 0.0,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 6.1,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 12.32,
+      "name": "paper",
+      "gain": -15
+    },
+    {
+      "t": 14.8,
+      "name": "boom",
+      "gain": -9
+    },
+    {
+      "t": 17.24,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 23.96,
+      "name": "whip",
+      "gain": -15
+    },
+    {
+      "t": 31.31,
+      "name": "pen",
+      "gain": -15
+    },
+    {
+      "t": 44.87,
+      "name": "paper",
+      "gain": -14
+    },
+    {
+      "t": 47.35,
+      "name": "string",
+      "gain": -15
+    },
+    {
+      "t": 53.05,
+      "name": "stamp",
+      "gain": -9
+    },
+    {
+      "t": 57.28,
+      "name": "whip",
+      "gain": -16
+    }
+  ]
+}

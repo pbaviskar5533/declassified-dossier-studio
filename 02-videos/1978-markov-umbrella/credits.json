@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01_waterloo_bridge.jpg",
+    "kind": "archival",
+    "title": "File:London Skyline from Waterloo Bridge, London, UK - Diliff.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:London_Skyline_from_Waterloo_Bridge,_London,_UK_-_Diliff.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "size": [
+      1920,
+      944
+    ]
+  },
+  {
+    "file": "02_bush_house.jpg",
+    "kind": "archival",
+    "title": "File:King's College London Bush House Building 3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:King%27s_College_London_Bush_House_Building_3.jpg",
+    "author": "Fil Brit",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1920,
+      1440
+    ]
+  },
+  {
+    "file": "03_georgi_markov.jpg",
+    "kind": "archival",
+    "title": "File:Georgi markov.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Georgi_markov.jpg",
+    "author": "Biser Todorov",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      2086,
+      2952
+    ]
+  },
+  {
+    "file": "04_bulgarian_umbrella.jpg",
+    "kind": "archival",
+    "title": "File:Markov umbrella EST.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Markov_umbrella_EST.png",
+    "author": "DO'Neil, Pietad\u00e8 (translation)",
+    "license": "Copyrighted free use",
+    "size": [
+      771,
+      286
+    ]
+  },
+  {
+    "file": "05_rainy_busstop.jpg",
+    "kind": "ai",
+    "title": "1978 rainy London bus stop reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  },
+  {
+    "file": "06_pellet_macro.jpg",
+    "kind": "ai",
+    "title": "1.5mm ricin pellet macro scale reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  }
+]

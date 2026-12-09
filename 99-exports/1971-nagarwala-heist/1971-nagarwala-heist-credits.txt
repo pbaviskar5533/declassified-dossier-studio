@@ -1,0 +1,11 @@
+CREDITS & PROVENANCE — 1971-nagarwala-heist
+Historical borders: historical-basemaps by Andre Ourednik (github.com/aourednik/historical-basemaps)
+Engine: Remotion (Documentary Videos Studio workflow)
+
+Visual Assets:
+- 01_sbi_delhi.jpg [ARCHIVAL]: File:Delhi Connaught Place.jpg | Source: https://commons.wikimedia.org/wiki/File:Delhi_Connaught_Place.jpg | Author: Marcin Białek | License: CC BY-SA 4.0
+- 02_indira_1971.jpg [ARCHIVAL]: File:Indira and Nixon (cropped).jpg | Source: https://commons.wikimedia.org/wiki/File:Indira_and_Nixon_(cropped).jpg | Author: Robert LeRoy Knudsen | License: Public domain
+- 03_rupees_vintage.jpg [ARCHIVAL]: File:Reserve Bank Of India - RBI Mumbai.jpg | Source: https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg | Author: Anurag Vijay 03 | License: CC BY-SA 4.0
+- 04_parliament_delhi.jpg [ARCHIVAL]: File:The Secretariat Building in New Delhi, India.jpg | Source: https://commons.wikimedia.org/wiki/File:The_Secretariat_Building_in_New_Delhi,_India.jpg | Author: Matthew T Rader | License: CC BY-SA 4.0
+- 05_rotary_phone.jpg [AI]: 1971 rotary phone desk reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction
+- 06_cash_trunks.jpg [AI]: Bank vault cash trunks reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction

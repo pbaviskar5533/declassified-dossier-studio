@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-12-09T17:45:00+05:30",
+  "outliers": [
+    {
+      "source_video_id": "nIouQrYW6RA",
+      "creator": "RANAsVFX",
+      "title": "I Make Viral Documentary Videos for FREE with Google Antigravity (FREE PLUGIN)",
+      "views_observed": 102179,
+      "published": "2026-11-29",
+      "duration_sec": 507,
+      "outlier_mechanics": {
+        "hook_0_to_3s": "Immediate result proof ('Copy master prompt, press enter -> documentary video') + Lahore 1928 case demo at 0:16",
+        "visual_engine": "Remotion continuous dark desk world, red pushpins, black redaction-tape Courier Prime typewriter labels, red strikethrough reveal ('TARGET: JAMES SCOTT' -> 'ACTUAL: JOHN SAUNDERS_'), historical basemap",
+        "audio_spec": "Calm serious steady narrator (-16.7 LUFS, -1.6 dBTP), trimmed pauses, dense typewriter/paper/whip/stamp SFX",
+        "pattern_interrupt_cadence_sec": 2.5
+      }
+    },
+    {
+      "source_video_id": "india_colonial_heist_archetype",
+      "creator": "Top Indian Documentary Outliers (Nitish Rajput / Professor Of How pattern)",
+      "outlier_ratio": 3.5,
+      "outlier_mechanics": {
+        "hook_0_to_3s": "Impossible anti-colonial or institutional heist premise + modern rupee/scale anchor",
+        "retention_architecture": "Micro-loop escalation -> map geography -> courtroom/intelligence twist -> unresolved conspiracy debate",
+        "comment_bait": "Binary moral/historical dilemma ('genius hero vs double agent' / 'cover-up vs coincidence')"
+      }
+    }
+  ]
+}

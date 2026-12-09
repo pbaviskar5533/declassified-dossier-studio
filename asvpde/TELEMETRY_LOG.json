@@ -1,0 +1,70 @@
+{
+  "runs": [
+    {
+      "run_id": "2026-12-09_v1",
+      "slug": "1962-arkhipov-b59",
+      "qa_score": 97,
+      "duration_sec": 65.864,
+      "status": "ready_to_publish",
+      "metrics_t6h": null,
+      "metrics_t24h": null,
+      "metrics_t72h": null,
+      "metrics_t7d": null
+    },
+    {
+      "run_id": "2026-12-09_v2",
+      "slug": "1971-nagarwala-heist",
+      "qa_score": 97,
+      "duration_sec": 56.032,
+      "status": "ready_to_publish",
+      "metrics_t6h": null,
+      "metrics_t24h": null,
+      "metrics_t72h": null,
+      "metrics_t7d": null
+    },
+    {
+      "run_id": "2026-12-09_v3",
+      "slug": "1941-agent-silver",
+      "qa_score": 97,
+      "duration_sec": 58.822,
+      "status": "ready_to_publish",
+      "metrics_t6h": null,
+      "metrics_t24h": null,
+      "metrics_t72h": null,
+      "metrics_t7d": null
+    },
+    {
+      "run_id": "2026-12-09_v4",
+      "slug": "1978-markov-umbrella",
+      "qa_score": 97,
+      "duration_sec": 54.793,
+      "status": "ready_to_publish",
+      "metrics_t6h": null,
+      "metrics_t24h": null,
+      "metrics_t72h": null,
+      "metrics_t7d": null
+    },
+    {
+      "run_id": "2026-12-09_v5",
+      "slug": "1943-operation-mincemeat",
+      "qa_score": 97,
+      "duration_sec": 53.437,
+      "status": "ready_to_publish",
+      "metrics_t6h": null,
+      "metrics_t24h": null,
+      "metrics_t72h": null,
+      "metrics_t7d": null
+    },
+    {
+      "run_id": "2026-12-09_v6",
+      "slug": "1995-purulia-arms-drop",
+      "qa_score": 97,
+      "duration_sec": 53.79,
+      "status": "ready_to_publish",
+      "metrics_t6h": null,
+      "metrics_t24h": null,
+      "metrics_t72h": null,
+      "metrics_t7d": null
+    }
+  ]
+}

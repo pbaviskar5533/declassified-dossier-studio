@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01_bose.jpg",
+    "kind": "archival",
+    "title": "File:Subhas-chandra-bose 0.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Subhas-chandra-bose_0.jpg",
+    "author": "Rajni",
+    "license": "CC BY 4.0",
+    "size": [
+      747,
+      1200
+    ]
+  },
+  {
+    "file": "02_talwar.jpg",
+    "kind": "archival",
+    "title": "File:Bhagat Ram Talwar in old age.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bhagat_Ram_Talwar_in_old_age.jpg",
+    "author": "Punjab Archives",
+    "license": "CC BY-SA 2.5",
+    "size": [
+      798,
+      960
+    ]
+  },
+  {
+    "file": "03_khyber_pass.jpg",
+    "kind": "archival",
+    "title": "File:Khyber Pass photograph by Ewing Galloway.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Khyber_Pass_photograph_by_Ewing_Galloway.jpg",
+    "author": "Ewing Galloway",
+    "license": "Public domain",
+    "size": [
+      1920,
+      1259
+    ]
+  },
+  {
+    "file": "04_kabul_historic.jpg",
+    "kind": "archival",
+    "title": "File:General Turabaz Khan portrait Kabul circa 1940s.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:General_Turabaz_Khan_portrait_Kabul_circa_1940s.jpg",
+    "author": "Shikhatu",
+    "license": "CC BY 4.0",
+    "size": [
+      1268,
+      2003
+    ]
+  },
+  {
+    "file": "05_mountain_escape.jpg",
+    "kind": "ai",
+    "title": "1941 Khyber mountain pass travelers reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  },
+  {
+    "file": "06_spy_desk.jpg",
+    "kind": "ai",
+    "title": "1940s covert radio & coins desk reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  }
+]

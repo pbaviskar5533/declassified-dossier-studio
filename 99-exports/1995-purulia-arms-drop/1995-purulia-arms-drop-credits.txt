@@ -1,0 +1,11 @@
+CREDITS & PROVENANCE — 1995-purulia-arms-drop
+Historical borders: historical-basemaps by Andre Ourednik (github.com/aourednik/historical-basemaps)
+Engine: Remotion (Documentary Videos Studio workflow)
+
+Visual Assets:
+- 01_an26.jpg [ARCHIVAL]: File:Antonov An-26, Russia - Air Force AN1473032.jpg | Source: https://commons.wikimedia.org/wiki/File:Antonov_An-26,_Russia_-_Air_Force_AN1473032.jpg | Author: Igor Dvurekov | License: CC BY-SA 3.0
+- 02_mig21.jpg [ARCHIVAL]: File:Mikoyan-Gurevich MiG-21 Fishbed, India - Air Force JP7484407.jpg | Source: https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-21_Fishbed,_India_-_Air_Force_JP7484407.jpg | Author: Sean D Silva | License: GFDL 1.2
+- 03_jyoti_basu.jpg [ARCHIVAL]: File:Jyoti Basu 006.jpg | Source: https://commons.wikimedia.org/wiki/File:Jyoti_Basu_006.jpg | Author: Biswarup Ganguly | License: CC BY-SA 3.0
+- 04_narasimha_rao.jpg [ARCHIVAL]: File:P. V. Narasimha Rao.JPG | Source: https://commons.wikimedia.org/wiki/File:P._V._Narasimha_Rao.JPG | Author: Biswarup Ganguly | License: CC BY 3.0
+- 05_night_drop.jpg [AI]: 1995 night turboprop parachute drop reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction
+- 06_split_crate.jpg [AI]: 1995 police evidence split rifle crate reconstruction | Source: AI-generated archival-style reconstruction | Author: Google Antigravity image-generator | License: Generated for documentary reconstruction

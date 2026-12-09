@@ -1,0 +1,66 @@
+[
+  {
+    "file": "01_william_martin_id.jpg",
+    "kind": "archival",
+    "title": "File:Major Martin.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Major_Martin.jpg",
+    "author": "Ewen Montagu Team",
+    "license": "Public domain",
+    "size": [
+      1400,
+      993
+    ]
+  },
+  {
+    "file": "02_hms_seraph.jpg",
+    "kind": "archival",
+    "title": "File:HMS Seraph (9902992724).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:HMS_Seraph_(9902992724).jpg",
+    "author": "Hugh Llewelyn from Keynsham, UK",
+    "license": "CC BY-SA 2.0",
+    "size": [
+      764,
+      521
+    ]
+  },
+  {
+    "file": "03_huelva_grave.jpg",
+    "kind": "archival",
+    "title": "File:William Martin.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:William_Martin.jpg",
+    "author": "Benutzer:smasheng",
+    "license": "GFDL",
+    "size": [
+      2472,
+      3296
+    ]
+  },
+  {
+    "file": "04_sicily_1943.jpg",
+    "kind": "archival",
+    "title": "File:Typesetting newspaper during Operation Husky, Sicily, Italy, 1943 (24479538501).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Typesetting_newspaper_during_Operation_Husky,_Sicily,_Italy,_1943_(24479538501).jpg",
+    "author": "Nick Parrino",
+    "license": "Public domain",
+    "size": [
+      1827,
+      2541
+    ]
+  },
+  {
+    "file": "05_briefcase_surf.jpg",
+    "kind": "ai",
+    "title": "1943 briefcase on Spanish shore reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  },
+  {
+    "file": "06_fake_letters.jpg",
+    "kind": "ai",
+    "title": "1943 intelligence desk pocket litter reconstruction",
+    "url": "AI-generated archival-style reconstruction",
+    "author": "Google Antigravity image-generator",
+    "license": "Generated for documentary reconstruction"
+  }
+]

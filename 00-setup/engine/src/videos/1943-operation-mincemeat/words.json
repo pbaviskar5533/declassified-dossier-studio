@@ -1,0 +1,772 @@
+[
+ {
+  "word": "To",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "fool",
+  "start": 0.12,
+  "end": 0.4
+ },
+ {
+  "word": "an",
+  "start": 0.4,
+  "end": 0.49
+ },
+ {
+  "word": "entire",
+  "start": 0.49,
+  "end": 0.96
+ },
+ {
+  "word": "army",
+  "start": 0.96,
+  "end": 1.43
+ },
+ {
+  "word": "spies",
+  "start": 1.43,
+  "end": 1.87
+ },
+ {
+  "word": "dressed",
+  "start": 1.87,
+  "end": 2.19
+ },
+ {
+  "word": "a",
+  "start": 2.19,
+  "end": 2.26
+ },
+ {
+  "word": "dead",
+  "start": 2.26,
+  "end": 2.53
+ },
+ {
+  "word": "homeless",
+  "start": 2.53,
+  "end": 2.96
+ },
+ {
+  "word": "man",
+  "start": 2.96,
+  "end": 3.23
+ },
+ {
+  "word": "as",
+  "start": 3.23,
+  "end": 3.35
+ },
+ {
+  "word": "a",
+  "start": 3.35,
+  "end": 3.4
+ },
+ {
+  "word": "fake",
+  "start": 3.4,
+  "end": 3.74
+ },
+ {
+  "word": "officer",
+  "start": 3.74,
+  "end": 4.22
+ },
+ {
+  "word": "and",
+  "start": 4.36,
+  "end": 4.47
+ },
+ {
+  "word": "invented",
+  "start": 4.47,
+  "end": 4.87
+ },
+ {
+  "word": "a",
+  "start": 4.87,
+  "end": 4.93
+ },
+ {
+  "word": "fake",
+  "start": 4.93,
+  "end": 5.24
+ },
+ {
+  "word": "fiancee",
+  "start": 5.24,
+  "end": 5.87
+ },
+ {
+  "word": "In",
+  "start": 6.19,
+  "end": 6.32
+ },
+ {
+  "word": "nineteen",
+  "start": 6.32,
+  "end": 6.78
+ },
+ {
+  "word": "forty-three",
+  "start": 6.78,
+  "end": 7.55
+ },
+ {
+  "word": "Allied",
+  "start": 7.66,
+  "end": 7.96
+ },
+ {
+  "word": "commanders",
+  "start": 7.96,
+  "end": 8.49
+ },
+ {
+  "word": "prepared",
+  "start": 8.49,
+  "end": 8.89
+ },
+ {
+  "word": "to",
+  "start": 8.89,
+  "end": 9.02
+ },
+ {
+  "word": "invade",
+  "start": 9.02,
+  "end": 9.42
+ },
+ {
+  "word": "Sicily",
+  "start": 9.42,
+  "end": 9.99
+ },
+ {
+  "word": "but",
+  "start": 9.99,
+  "end": 10.16
+ },
+ {
+  "word": "German",
+  "start": 10.16,
+  "end": 10.54
+ },
+ {
+  "word": "troops",
+  "start": 10.54,
+  "end": 10.88
+ },
+ {
+  "word": "heavily",
+  "start": 10.88,
+  "end": 11.22
+ },
+ {
+  "word": "guarded",
+  "start": 11.22,
+  "end": 11.62
+ },
+ {
+  "word": "every",
+  "start": 11.62,
+  "end": 11.87
+ },
+ {
+  "word": "beach",
+  "start": 11.87,
+  "end": 12.33
+ },
+ {
+  "word": "So",
+  "start": 12.69,
+  "end": 12.86
+ },
+ {
+  "word": "two",
+  "start": 12.86,
+  "end": 13.12
+ },
+ {
+  "word": "British",
+  "start": 13.12,
+  "end": 13.5
+ },
+ {
+  "word": "intelligence",
+  "start": 13.5,
+  "end": 14.07
+ },
+ {
+  "word": "officers",
+  "start": 14.07,
+  "end": 14.47
+ },
+ {
+  "word": "launched",
+  "start": 14.47,
+  "end": 14.83
+ },
+ {
+  "word": "Operation",
+  "start": 14.83,
+  "end": 15.36
+ },
+ {
+  "word": "Mincemeat",
+  "start": 15.36,
+  "end": 15.92
+ },
+ {
+  "word": "They",
+  "start": 16.22,
+  "end": 16.37
+ },
+ {
+  "word": "took",
+  "start": 16.37,
+  "end": 16.6
+ },
+ {
+  "word": "an",
+  "start": 16.6,
+  "end": 16.72
+ },
+ {
+  "word": "unclaimed",
+  "start": 16.72,
+  "end": 17.22
+ },
+ {
+  "word": "corpse",
+  "start": 17.22,
+  "end": 17.59
+ },
+ {
+  "word": "from",
+  "start": 17.59,
+  "end": 17.75
+ },
+ {
+  "word": "a",
+  "start": 17.75,
+  "end": 17.79
+ },
+ {
+  "word": "London",
+  "start": 17.79,
+  "end": 18.18
+ },
+ {
+  "word": "morgue",
+  "start": 18.18,
+  "end": 18.56
+ },
+ {
+  "word": "gave",
+  "start": 18.56,
+  "end": 18.88
+ },
+ {
+  "word": "him",
+  "start": 18.88,
+  "end": 19.0
+ },
+ {
+  "word": "a",
+  "start": 19.0,
+  "end": 19.03
+ },
+ {
+  "word": "forged",
+  "start": 19.03,
+  "end": 19.48
+ },
+ {
+  "word": "military",
+  "start": 19.48,
+  "end": 19.9
+ },
+ {
+  "word": "badge",
+  "start": 19.9,
+  "end": 20.37
+ },
+ {
+  "word": "love",
+  "start": 20.45,
+  "end": 20.74
+ },
+ {
+  "word": "letters",
+  "start": 20.74,
+  "end": 21.3
+ },
+ {
+  "word": "and",
+  "start": 21.3,
+  "end": 21.43
+ },
+ {
+  "word": "old",
+  "start": 21.43,
+  "end": 21.64
+ },
+ {
+  "word": "theater",
+  "start": 21.64,
+  "end": 21.97
+ },
+ {
+  "word": "ticket",
+  "start": 21.97,
+  "end": 22.31
+ },
+ {
+  "word": "stubs",
+  "start": 22.31,
+  "end": 22.84
+ },
+ {
+  "word": "Chained",
+  "start": 23.16,
+  "end": 23.41
+ },
+ {
+  "word": "to",
+  "start": 23.41,
+  "end": 23.49
+ },
+ {
+  "word": "his",
+  "start": 23.49,
+  "end": 23.7
+ },
+ {
+  "word": "wrist",
+  "start": 23.7,
+  "end": 24.0
+ },
+ {
+  "word": "was",
+  "start": 24.0,
+  "end": 24.13
+ },
+ {
+  "word": "a",
+  "start": 24.13,
+  "end": 24.19
+ },
+ {
+  "word": "leather",
+  "start": 24.19,
+  "end": 24.45
+ },
+ {
+  "word": "briefcase",
+  "start": 24.45,
+  "end": 25.04
+ },
+ {
+  "word": "packed",
+  "start": 25.04,
+  "end": 25.32
+ },
+ {
+  "word": "with",
+  "start": 25.32,
+  "end": 25.47
+ },
+ {
+  "word": "fake",
+  "start": 25.47,
+  "end": 25.79
+ },
+ {
+  "word": "top-secret",
+  "start": 25.79,
+  "end": 26.37
+ },
+ {
+  "word": "letters",
+  "start": 26.37,
+  "end": 26.74
+ },
+ {
+  "word": "claiming",
+  "start": 26.74,
+  "end": 27.15
+ },
+ {
+  "word": "Allied",
+  "start": 27.15,
+  "end": 27.49
+ },
+ {
+  "word": "forces",
+  "start": 27.49,
+  "end": 27.98
+ },
+ {
+  "word": "would",
+  "start": 27.98,
+  "end": 28.11
+ },
+ {
+  "word": "strike",
+  "start": 28.11,
+  "end": 28.44
+ },
+ {
+  "word": "Greece",
+  "start": 28.44,
+  "end": 28.79
+ },
+ {
+  "word": "instead",
+  "start": 28.79,
+  "end": 29.28
+ },
+ {
+  "word": "Before",
+  "start": 29.58,
+  "end": 29.9
+ },
+ {
+  "word": "dawn",
+  "start": 29.9,
+  "end": 30.18
+ },
+ {
+  "word": "on",
+  "start": 30.18,
+  "end": 30.37
+ },
+ {
+  "word": "April",
+  "start": 30.37,
+  "end": 30.64
+ },
+ {
+  "word": "thirtieth",
+  "start": 30.64,
+  "end": 31.29
+ },
+ {
+  "word": "a",
+  "start": 31.29,
+  "end": 31.38
+ },
+ {
+  "word": "British",
+  "start": 31.38,
+  "end": 31.74
+ },
+ {
+  "word": "submarine",
+  "start": 31.74,
+  "end": 32.24
+ },
+ {
+  "word": "released",
+  "start": 32.24,
+  "end": 32.58
+ },
+ {
+  "word": "the",
+  "start": 32.58,
+  "end": 32.67
+ },
+ {
+  "word": "body",
+  "start": 32.67,
+  "end": 33.04
+ },
+ {
+  "word": "off",
+  "start": 33.04,
+  "end": 33.21
+ },
+ {
+  "word": "the",
+  "start": 33.21,
+  "end": 33.32
+ },
+ {
+  "word": "coast",
+  "start": 33.32,
+  "end": 33.67
+ },
+ {
+  "word": "of",
+  "start": 33.67,
+  "end": 33.74
+ },
+ {
+  "word": "Spain",
+  "start": 33.74,
+  "end": 34.19
+ },
+ {
+  "word": "Fishermen",
+  "start": 34.5,
+  "end": 34.92
+ },
+ {
+  "word": "pulled",
+  "start": 34.92,
+  "end": 35.2
+ },
+ {
+  "word": "him",
+  "start": 35.2,
+  "end": 35.35
+ },
+ {
+  "word": "from",
+  "start": 35.35,
+  "end": 35.51
+ },
+ {
+  "word": "the",
+  "start": 35.51,
+  "end": 35.59
+ },
+ {
+  "word": "surf",
+  "start": 35.59,
+  "end": 36.17
+ },
+ {
+  "word": "and",
+  "start": 36.17,
+  "end": 36.3
+ },
+ {
+  "word": "Spanish",
+  "start": 36.3,
+  "end": 36.69
+ },
+ {
+  "word": "officials",
+  "start": 36.69,
+  "end": 37.14
+ },
+ {
+  "word": "quietly",
+  "start": 37.14,
+  "end": 37.66
+ },
+ {
+  "word": "leaked",
+  "start": 37.66,
+  "end": 37.9
+ },
+ {
+  "word": "the",
+  "start": 37.9,
+  "end": 37.98
+ },
+ {
+  "word": "papers",
+  "start": 37.98,
+  "end": 38.33
+ },
+ {
+  "word": "straight",
+  "start": 38.33,
+  "end": 38.68
+ },
+ {
+  "word": "to",
+  "start": 38.68,
+  "end": 38.79
+ },
+ {
+  "word": "Berlin",
+  "start": 38.79,
+  "end": 39.31
+ },
+ {
+  "word": "Adolf",
+  "start": 39.7,
+  "end": 39.92
+ },
+ {
+  "word": "Hitler",
+  "start": 39.92,
+  "end": 40.22
+ },
+ {
+  "word": "swallowed",
+  "start": 40.22,
+  "end": 40.65
+ },
+ {
+  "word": "the",
+  "start": 40.65,
+  "end": 40.73
+ },
+ {
+  "word": "bait",
+  "start": 40.73,
+  "end": 41.06
+ },
+ {
+  "word": "and",
+  "start": 41.06,
+  "end": 41.18
+ },
+ {
+  "word": "shifted",
+  "start": 41.18,
+  "end": 41.59
+ },
+ {
+  "word": "armored",
+  "start": 41.59,
+  "end": 41.87
+ },
+ {
+  "word": "divisions",
+  "start": 41.87,
+  "end": 42.36
+ },
+ {
+  "word": "out",
+  "start": 42.36,
+  "end": 42.57
+ },
+ {
+  "word": "of",
+  "start": 42.57,
+  "end": 42.65
+ },
+ {
+  "word": "Sicily",
+  "start": 42.65,
+  "end": 43.18
+ },
+ {
+  "word": "saving",
+  "start": 43.29,
+  "end": 43.66
+ },
+ {
+  "word": "thousands",
+  "start": 43.66,
+  "end": 44.18
+ },
+ {
+  "word": "of",
+  "start": 44.18,
+  "end": 44.27
+ },
+ {
+  "word": "Allied",
+  "start": 44.27,
+  "end": 44.6
+ },
+ {
+  "word": "lives",
+  "start": 44.6,
+  "end": 45.14
+ },
+ {
+  "word": "Still",
+  "start": 45.46,
+  "end": 45.9
+ },
+ {
+  "word": "historians",
+  "start": 45.99,
+  "end": 46.71
+ },
+ {
+  "word": "ask",
+  "start": 46.71,
+  "end": 47.0
+ },
+ {
+  "word": "one",
+  "start": 47.0,
+  "end": 47.23
+ },
+ {
+  "word": "haunting",
+  "start": 47.23,
+  "end": 47.64
+ },
+ {
+  "word": "question",
+  "start": 47.64,
+  "end": 48.11
+ },
+ {
+  "word": "whether",
+  "start": 48.11,
+  "end": 48.39
+ },
+ {
+  "word": "taking",
+  "start": 48.39,
+  "end": 48.74
+ },
+ {
+  "word": "a",
+  "start": 48.74,
+  "end": 48.78
+ },
+ {
+  "word": "lonely",
+  "start": 48.78,
+  "end": 49.11
+ },
+ {
+  "word": "man's",
+  "start": 49.11,
+  "end": 49.48
+ },
+ {
+  "word": "body",
+  "start": 49.48,
+  "end": 49.75
+ },
+ {
+  "word": "without",
+  "start": 49.75,
+  "end": 50.09
+ },
+ {
+  "word": "family",
+  "start": 50.09,
+  "end": 50.43
+ },
+ {
+  "word": "consent",
+  "start": 50.43,
+  "end": 50.85
+ },
+ {
+  "word": "crossed",
+  "start": 50.85,
+  "end": 51.23
+ },
+ {
+  "word": "an",
+  "start": 51.23,
+  "end": 51.34
+ },
+ {
+  "word": "unforgivable",
+  "start": 51.34,
+  "end": 51.95
+ },
+ {
+  "word": "line",
+  "start": 51.95,
+  "end": 52.44
+ }
+]

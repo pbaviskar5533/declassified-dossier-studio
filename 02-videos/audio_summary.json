@@ -1,0 +1,38 @@
+{
+  "1962-arkhipov-b59": {
+    "slug": "1962-arkhipov-b59",
+    "duration_sec": 64.864,
+    "word_count": 170,
+    "last_end": 64.86
+  },
+  "1971-nagarwala-heist": {
+    "slug": "1971-nagarwala-heist",
+    "duration_sec": 55.032,
+    "word_count": 164,
+    "last_end": 55.03
+  },
+  "1941-agent-silver": {
+    "slug": "1941-agent-silver",
+    "duration_sec": 57.822,
+    "word_count": 150,
+    "last_end": 57.82
+  },
+  "1978-markov-umbrella": {
+    "slug": "1978-markov-umbrella",
+    "duration_sec": 53.793,
+    "word_count": 150,
+    "last_end": 53.79
+  },
+  "1943-operation-mincemeat": {
+    "slug": "1943-operation-mincemeat",
+    "duration_sec": 52.437,
+    "word_count": 154,
+    "last_end": 52.44
+  },
+  "1995-purulia-arms-drop": {
+    "slug": "1995-purulia-arms-drop",
+    "duration_sec": 52.79,
+    "word_count": 148,
+    "last_end": 52.79
+  }
+}
