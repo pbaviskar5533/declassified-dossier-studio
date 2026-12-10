@@ -43,10 +43,11 @@
   },
   "editing_motifs": [
     "Continuous 1-world desk glide (no hard slideshow cuts)",
-    "Shrink-aside previous print 0.8s before next print lands",
-    "Map arc glide (pull-back z=0.55..0.8, roll +/-1.8deg) -> push-in on glowing border",
-    "Sequential agency/suspect dim-down instead of crowded multi-node webs",
-    "Wobbly red pen circle + rubber stamp slam with 0.45s gate shake"
+    "2.5D ParallaxCard foreground/background drift + background DoF blur",
+    "NewspaperClip archival cutout with animated highlighter marker sweep",
+    "Keyword Color-Pop captions on numbers, currency, and shock triggers",
+    "Cinematic sub-bass tension drone + riser + 0.25s pre-twist silence drop",
+    "Seamless linguistic loop from final sentence back into 0-3s hook"
   ],
   "banned_anti_patterns": [
     "Opening with 'Hey guys' or channel intro",

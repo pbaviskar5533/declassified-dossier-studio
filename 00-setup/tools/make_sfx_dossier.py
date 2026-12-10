@@ -60,4 +60,16 @@ save('tank', (rum + cl) * np.sin(np.pi * x / 1.5) ** 0.8)
 # small cartoon burst (pop + crackle)
 x = t(0.7); f = 60 + 140 * np.exp(-x * 25); ph = 2 * np.pi * np.cumsum(f) / SR
 save('burst', np.sin(ph) * np.exp(-x * 6) + 0.6 * bp(rng.standard_normal(len(x)), 300, 6000) * np.exp(-x * 9))
+# dark cinematic sub-bass tension drone (8.0s loopable)
+x = t(8.0)
+drone = 0.65 * np.sin(2 * np.pi * 46 * x) + 0.35 * np.sin(2 * np.pi * 92 * x) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.25 * x))
+drone += 0.25 * bp(rng.standard_normal(len(x)), 60, 260)
+save('drone', drone)
+# tension riser (1.6s swell into climax)
+x = t(1.6); f = 90 * (2 ** (x / 1.6 * 2.2)); ph = 2 * np.pi * np.cumsum(f) / SR
+riser = (0.45 * np.sin(ph) + 0.7 * bp(rng.standard_normal(len(x)), 400, 6000)) * ((x / 1.6) ** 2.2)
+save('riser', riser)
+# sub-bass impact drop (0.8s)
+x = t(0.8); f = 34 + 90 * np.exp(-x * 22); ph = 2 * np.pi * np.cumsum(f) / SR
+save('subhit', np.sin(ph) * np.exp(-x * 4.5) + 0.35 * bp(rng.standard_normal(len(x)), 40, 450) * np.exp(-x * 16))
 print('extra sfx ok')

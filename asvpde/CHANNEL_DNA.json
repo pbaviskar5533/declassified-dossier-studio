@@ -31,8 +31,8 @@
     "copyright_safe": true,
     "ypp_reused_content_safe": "Original research script + Edge-TTS voiceover + bespoke Remotion animation + burned-in kinetic 9:16 captions (never raw slideshows or unedited clips)",
     "advertiser_friendly_safe": "Zero profanity, zero graphic gore/shockbait, zero hate speech, zero unverified medical claims (avoids yellow/limited-ads icons)",
-    "shorts_packaging_rules": "Vertical 9:16 (1080x1920), 50-75s, seamless loop outro, clean high-CTR title (<65 chars), 3-5 niche #hashtags including #shorts (never >15 spam tags)",
-    "media_sources": ["Wikimedia Commons public-domain/CC-BY", "Library of Congress / National Archives PD", "Original procedural Remotion art & SFX", "Edge-TTS"],
+    "shorts_packaging_rules": "Vertical 9:16 (1080x1920), 50-75s, seamless loop outro, clean high-CTR title (<65 chars), 3-5 niche #hashtags including #shorts (never >15 spam tags), plus eye-catching 1280x720 <slug>_thumb.jpg (<2MB, max 3-word stamp)",
+    "media_sources": ["Wikimedia Commons public-domain/CC-BY", "Library of Congress / National Archives PD", "Original procedural Remotion art & SFX", "Kokoro v1.0 Multi-Voice Local TTS (fallback: Edge-TTS)"],
     "attribution_required": "Log license + author + URL in <slug>-credits.txt for every external image; include educational/licensing note in video description"
   }
 }

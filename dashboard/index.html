@@ -318,6 +318,7 @@
     <button onclick="refreshDrive()">Refresh Drive</button>
     <button class="good" onclick="triggerSync('9x16')">Sync 9:16 -> Queue</button>
     <button onclick="openExplorer('exports')">Open Exports Folder</button>
+    <button onclick="shutdownDashboard()" title="Stop local dashboard server cleanly">Stop Server</button>
   </div>
 </header>
 
@@ -326,7 +327,7 @@
   <button data-tab="episodes">2. Videos &amp; Packaging</button>
   <button data-tab="drive">3. Drive Queue &amp; Schedule</button>
   <button data-tab="asvpde">4. ASVPDE AI, Quota &amp; Telemetry</button>
-  <button data-tab="creator">5. New Video Brief</button>
+  <button data-tab="creator">5. Gemini Pro → Auto-Build</button>
 </nav>
 
 <main>
@@ -448,31 +449,26 @@
     </div>
   </section>
 
-  <!-- TAB 5: NEW VIDEO BRIEF BUILDER -->
+  <!-- TAB 5: GEMINI PRO -> STATIC AUTO-BUILD -->
   <section class="panel" id="tab-creator">
-    <div class="card">
-      <h2>New Episode Prompt Builder (Quota-Safe ASVPDE + Studio Pipeline)</h2>
-      <p style="color:var(--muted);font-size:13px;">Enter a viral historical/mystery topic below to generate an exact Antigravity instruction that produces both 9:16 + 16:9 MP4s, runs the ASVPDE Critic Gate, and auto-syncs straight to your daily 10:00 AM YouTube Drive queue.</p>
-      <div class="form-grid">
-        <div>
-          <label>Topic / Historical Story</label>
-          <input id="briefTopic" placeholder="e.g. 1971 Operation Trident — The Night the Indian Navy Set Karachi Ablaze" oninput="renderBrief()" />
-        </div>
-        <div>
-          <label>Target Formats</label>
-          <select id="briefFmt" onchange="renderBrief()">
-            <option value="9:16 + 16:9">Both 9:16 Short + 16:9 Widescreen</option>
-            <option value="9:16 only (Low Quota)">9:16 Short Only (Minimum Quota)</option>
-          </select>
-        </div>
-      </div>
+    <div class="card" style="margin-bottom:18px;">
+      <h2>Step 1 — Copy System Prompt Into Your Jio Gemini Pro Gem (0 Antigravity Tokens)</h2>
+      <p style="color:var(--muted);font-size:13px;">Create a Gem on <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a> with this prompt once. Ask your Gem for 1–5 new viral topics, then paste its JSON below.</p>
       <div class="action-bar">
-        <button class="primary" onclick="copyText(document.getElementById('briefOutput').textContent, 'New Video Prompt')">Copy Prompt for Antigravity</button>
-        <button onclick="setTopicPreset('1971 Operation Trident: How Three Missile Boats Tricked a Port')">Preset: Operation Trident</button>
-        <button onclick="setTopicPreset('The Missing Koh-i-Noor Transfer: 1849 Court Ledger Secrets')">Preset: Koh-i-Noor File</button>
-        <button onclick="setTopicPreset('1971 D.B. Cooper: $200,000, a Parachute, and a Midnight Jump')">Preset: D.B. Cooper</button>
+        <button class="good" onclick="copyText(STATE?.gemini_gem_prompt || '', 'Gemini Gem Prompt')">Copy Gemini Pro Gem Prompt</button>
+        <a class="btn" href="https://gemini.google.com" target="_blank" rel="noopener">Open gemini.google.com</a>
       </div>
-      <div id="briefOutput" class="mono-box" style="max-height:360px;"></div>
+      <div id="gemPromptBox" class="mono-box" style="max-height:180px;"></div>
+    </div>
+
+    <div class="card">
+      <h2>Step 2 — Paste Gemini JSON → Auto-Build, Render &amp; Queue (0 Antigravity Tokens)</h2>
+      <p style="color:var(--muted);font-size:13px;">Runs statically on your PC: Wikimedia PD images → Kokoro v1.0 TTS → Sub-bass/Riser SFX → Remotion 9:16 Render → High-CTR Thumbnail → Google Drive Queue.</p>
+      <textarea id="geminiJsonInput" rows="10" placeholder='Paste the JSON array [ { "slug": "...", "title": "...", ... } ] from Gemini Pro here...' style="font-family:var(--mono);margin-bottom:12px;"></textarea>
+      <div class="action-bar">
+        <button class="primary" onclick="buildFromGeminiJson(true)">Build, Render &amp; Queue to Drive</button>
+        <button onclick="buildFromGeminiJson(false)">Build Locally Only (Skip Drive)</button>
+      </div>
     </div>
   </section>
 </main>
@@ -682,6 +678,9 @@ function renderAll() {
     <td><span class="pill ${r.status === "published" ? "green" : "muted"}">${r.status}</span></td>
     <td>${r.diagnosis || "Pending live telemetry"}</td>
   </tr>`).join("");
+
+  const gp = document.getElementById("gemPromptBox");
+  if (gp) gp.textContent = STATE.gemini_gem_prompt || "";
 }
 
 function pollJob(jobId) {
@@ -789,6 +788,14 @@ async function openExplorer(folder) {
   });
 }
 
+async function shutdownDashboard() {
+  if (!confirm("Stop the local Control Center server? You can reopen it anytime from your Desktop shortcut.")) return;
+  try {
+    await fetch("/api/shutdown", { method: "POST" });
+  } catch (e) {}
+  setConsole("Server stopped cleanly. Double-click the Desktop shortcut whenever you want it back.", "", true);
+}
+
 function openVideoModal(title, url) {
   const dlg = document.getElementById("videoModal");
   const vid = document.getElementById("modalVideo");
@@ -806,25 +813,22 @@ function closeVideoModal() {
   dlg.close();
 }
 
-function setTopicPreset(t) {
-  document.getElementById("briefTopic").value = t;
-  renderBrief();
+async function buildFromGeminiJson(sync) {
+  const txt = document.getElementById("geminiJsonInput").value.trim();
+  if (!txt) {
+    setConsole("Paste a valid Gemini JSON block first.", "", true);
+    return;
+  }
+  const res = await fetch("/api/actions/build-json", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ json_text: txt, sync }),
+  });
+  const data = await res.json();
+  if (data.job) pollJob(data.job.id);
+  else setConsole("Build JSON error", JSON.stringify(data), true);
 }
 
-function renderBrief() {
-  const topic = document.getElementById("briefTopic").value.trim() || "<INSERT HIGH-RETENTION VIRAL STORY TOPIC>";
-  const fmt = document.getElementById("briefFmt").value;
-  document.getElementById("briefOutput").textContent = [
-    `Produce 1 new viral Declassified Dossier video inside "d:\\antigrvty project\\documentary_studio\\Documentary-Videos-studio-by-RANAsVFX" strictly obeying:`,
-    `1. Topic: ${topic}`,
-    `2. Format: ${fmt}`,
-    `3. Contracts: Follow MASTER-PROMPT.md + asvpde/CHANNEL_DNA.json + asvpde/STRATEGY_MEMORY.json + asvpde/QUOTA_GOVERNOR.json (0-3s zero dates/names hook, pattern interrupts every 2.0-3.5s, 9:16 safe-zone captions, Subscribe on YouTube + Follow on Instagram CTA).`,
-    `4. Quota Discipline: Use Wikimedia archival + local Edge-TTS + Remotion; reserve Pro reasoning only for script & single-pass Critic Gate (>= 85/100).`,
-    `5. Auto-Deploy: Run "python asvpde/asvpde_engine.py emit" and "python asvpde/asvpde_engine.py sync-drive" so the finished MP4 automatically queues for tomorrow's 10:00 AM IST Zapier upload.`,
-  ].join("\n\n");
-}
-
-renderBrief();
 fetchState();
 </script>
 </body>

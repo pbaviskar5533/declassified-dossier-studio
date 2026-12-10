@@ -25,6 +25,9 @@ for k, e in T['ev'].items():
             put('tick', tt, -20)
         put('beep', e['t2'], -24)
 for s in T['sfx']: put(s['name'], s['t'], s['gain'], s.get('loop', False), s.get('offset', 0.0))
+for sil in T.get('silences', []):
+    sa = max(0, int(sil['t'] * SR)); sb = min(N, int((sil['t'] + sil.get('dur', 0.25)) * SR))
+    if sb > sa: mix[sa:sb] = v[sa:sb] if sb <= len(v) else mix[sa:sb] * 0.02
 fade = int(0.5 * SR); end = int(T['duration'] * SR); mix = mix[:end]; mix[-fade:] *= np.linspace(1, 0, fade) ** 2
 pk = np.abs(mix).max(); mix = mix / pk * 0.89 if pk > 0.89 else mix
 w = wave.open(out, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes()); w.close()

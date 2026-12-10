@@ -174,10 +174,23 @@ async def _edge_tts_async(text: str, voice: str, out_mp3: Path, rate: str) -> No
     await comm.save(str(out_mp3))
 
 
-def synth_tts(text: str, voice: str, out_mp3: Path, rate: str = "-2%") -> None:
+def synth_tts(text: str, voice: str, out_mp3: Path, rate: str = "-2%", engine: str = "kokoro") -> None:
+    if engine == "kokoro":
+        try:
+            sys.path.insert(0, str(TOOLS / "voice"))
+            import kokoro_tts  # type: ignore
+
+            if kokoro_tts.models_available():
+                kokoro_tts.synthesize(text, out_mp3, voice=voice)
+                if out_mp3.exists() and out_mp3.stat().st_size > 1000:
+                    return
+        except Exception as exc:
+            print(f"[win_pipeline] Kokoro unavailable ({exc}), falling back to edge-tts")
+
+    edge_voice = "en-US-AndrewMultilingualNeural" if voice.startswith("dossier_") or voice.startswith(("am_", "bm_", "af_", "bf_")) else voice
     for attempt in range(4):
         try:
-            asyncio.run(_edge_tts_async(text, voice, out_mp3, rate))
+            asyncio.run(_edge_tts_async(text, edge_voice, out_mp3, rate))
             if out_mp3.exists() and out_mp3.stat().st_size > 1000:
                 return
         except Exception:
@@ -212,7 +225,12 @@ def check_dict(script_txt: Path, spoken_json: Path | None = None) -> list[str]:
     return sorted(unk)
 
 
-def build_audio_for_slug(slug: str, voice: str = "en-US-AndrewMultilingualNeural", rate: str = "-2%") -> dict:
+def build_audio_for_slug(
+    slug: str,
+    voice: str = "dossier_adam",
+    rate: str = "-2%",
+    engine: str = "kokoro",
+) -> dict:
     vdir = VIDEOS / slug
     in_dir = vdir / "in"
     vo_dir = vdir / "vo"
@@ -230,7 +248,7 @@ def build_audio_for_slug(slug: str, voice: str = "en-US-AndrewMultilingualNeural
         raise RuntimeError(f"[{slug}] UNKNOWN WORDS in pocketsphinx dict: {unk}. Add overrides to {spoken_json}")
 
     raw_mp3 = in_dir / "vo_raw.mp3"
-    synth_tts(spoken_txt.read_text(encoding="utf-8"), voice, raw_mp3, rate=rate)
+    synth_tts(spoken_txt.read_text(encoding="utf-8"), voice, raw_mp3, rate=rate, engine=engine)
 
     subprocess.run([sys.executable, str(TOOLS / "voice" / "trim.py"), str(raw_mp3), str(vo_dir)], check=True)
     trimmed_wav = vo_dir / "voiceover-trimmed.wav"
@@ -254,8 +272,9 @@ def main():
 
     p_aud = sub.add_parser("build-audio")
     p_aud.add_argument("slug")
-    p_aud.add_argument("--voice", default="en-US-AndrewMultilingualNeural")
+    p_aud.add_argument("--voice", default="dossier_adam")
     p_aud.add_argument("--rate", default="-2%")
+    p_aud.add_argument("--engine", default="kokoro", choices=["kokoro", "edge"])
 
     p_wm = sub.add_parser("fetch-wm")
     p_wm.add_argument("query")
@@ -268,7 +287,7 @@ def main():
         print(json.dumps({"unknown": unk}, indent=2))
         sys.exit(1 if unk else 0)
     elif args.cmd == "build-audio":
-        res = build_audio_for_slug(args.slug, voice=args.voice, rate=args.rate)
+        res = build_audio_for_slug(args.slug, voice=args.voice, rate=args.rate, engine=args.engine)
         print(json.dumps(res, indent=2))
     elif args.cmd == "fetch-wm":
         res = fetch_wikimedia(args.query, Path(args.out_jpg), min_width=args.min_width)

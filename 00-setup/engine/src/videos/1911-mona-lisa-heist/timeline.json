@@ -1,0 +1,77 @@
+{
+  "duration": 37.564,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.4,
+      "text": "STOLEN",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.8,
+      "text": "IN 2 MINS",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 13.15,
+      "text": "MISSING",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 24.42,
+      "text": "28 HOURS",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 20.66
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 31.93
+    }
+  },
+  "sfx": [
+    {
+      "name": "projector",
+      "t": 0.0,
+      "gain": -26,
+      "loop": true
+    },
+    {
+      "name": "whip",
+      "t": 0.4,
+      "gain": -12
+    },
+    {
+      "name": "paper",
+      "t": 8.26,
+      "gain": -14
+    },
+    {
+      "name": "whip",
+      "t": 15.78,
+      "gain": -12
+    },
+    {
+      "name": "stamp",
+      "t": 20.66,
+      "gain": -8
+    },
+    {
+      "name": "whip",
+      "t": 27.05,
+      "gain": -12
+    },
+    {
+      "name": "boom",
+      "t": 31.93,
+      "gain": -10
+    }
+  ]
+}

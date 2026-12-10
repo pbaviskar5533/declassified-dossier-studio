@@ -1,0 +1,77 @@
+{
+  "duration": 36.461,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.4,
+      "text": "OPERATION",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.8,
+      "text": "TRIDENT",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 12.76,
+      "text": "BURNED",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 23.7,
+      "text": "7 DAYS",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 20.05
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 30.99
+    }
+  },
+  "sfx": [
+    {
+      "name": "projector",
+      "t": 0.0,
+      "gain": -26,
+      "loop": true
+    },
+    {
+      "name": "whip",
+      "t": 0.4,
+      "gain": -12
+    },
+    {
+      "name": "paper",
+      "t": 8.02,
+      "gain": -14
+    },
+    {
+      "name": "whip",
+      "t": 15.31,
+      "gain": -12
+    },
+    {
+      "name": "stamp",
+      "t": 20.05,
+      "gain": -8
+    },
+    {
+      "name": "whip",
+      "t": 26.25,
+      "gain": -12
+    },
+    {
+      "name": "boom",
+      "t": 30.99,
+      "gain": -10
+    }
+  ]
+}

@@ -150,6 +150,8 @@ def load_episodes() -> list[dict[str, Any]]:
 
 def build_state() -> dict[str, Any]:
     drive_cache = read_json_safe(DRIVE_CACHE_FILE, {}) or {}
+    gem_prompt_path = ASVPDE_DIR / "GEMINI_PRO_GEM_PROMPT.md"
+    gem_prompt = gem_prompt_path.read_text(encoding="utf-8") if gem_prompt_path.exists() else ""
     with JOBS_LOCK:
         jobs_list = sorted(JOBS.values(), key=lambda j: j["created_at"], reverse=True)[:15]
     return {
@@ -161,6 +163,7 @@ def build_state() -> dict[str, Any]:
         "strategy_memory": read_json_safe(ASVPDE_DIR / "STRATEGY_MEMORY.json", {}),
         "quota_governor": read_json_safe(ASVPDE_DIR / "QUOTA_GOVERNOR.json", {}),
         "telemetry_log": read_json_safe(ASVPDE_DIR / "TELEMETRY_LOG.json", {"runs": []}),
+        "gemini_gem_prompt": gem_prompt,
         "drive": drive_cache,
         "jobs": jobs_list,
     }
@@ -469,6 +472,32 @@ class StudioHandler(BaseHTTPRequestHandler):
             self._send_json(HTTPStatus.ACCEPTED, {"job": job})
             return
 
+        if path == "/api/actions/build-json":
+            raw_json = str(body.get("json_text", "")).strip()
+            sync_flag = bool(body.get("sync", True))
+            if not raw_json:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Paste valid Gemini JSON first."})
+                return
+            try:
+                parsed_ep = json.loads(raw_json)
+            except Exception as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": f"Invalid JSON: {exc}"})
+                return
+            inbox_dir = ROOT / "episode_inbox"
+            inbox_dir.mkdir(parents=True, exist_ok=True)
+            batch_file = inbox_dir / f"gemini_batch_{int(time.time())}.json"
+            write_json_safe(batch_file, parsed_ep)
+            cmd = [sys.executable, str(ROOT / "00-setup" / "tools" / "build_from_json.py"), str(batch_file)]
+            if sync_flag:
+                cmd.append("--sync")
+            job = start_background_job(
+                f"Static Build from Gemini JSON ({batch_file.name})",
+                cmd,
+                on_done=refresh_drive_cache_sync if sync_flag else None,
+            )
+            self._send_json(HTTPStatus.ACCEPTED, {"job": job})
+            return
+
         if path == "/api/telemetry/update":
             slug = str(body.get("slug", "")).strip()
             window = str(body.get("window", "metrics_t24h")).strip()
@@ -508,6 +537,11 @@ class StudioHandler(BaseHTTPRequestHandler):
             if sys.platform == "win32":
                 os.startfile(str(folder))  # type: ignore[attr-defined]
             self._send_json(HTTPStatus.OK, {"ok": True, "opened": str(folder)})
+            return
+
+        if path == "/api/shutdown":
+            self._send_json(HTTPStatus.OK, {"ok": True, "message": "Shutting down Control Center server"})
+            threading.Thread(target=lambda: (time.sleep(0.25), os._exit(0)), daemon=True).start()
             return
 
         self.send_error(HTTPStatus.NOT_FOUND, "Not found")

@@ -56,15 +56,27 @@ $files = Get-ChildItem -Path $ExportsRoot -Recurse -Filter $pattern |
     Sort-Object Name
 
 foreach ($file in $files) {
-    if ($existingNames.ContainsKey($file.Name)) {
+    if (-not $existingNames.ContainsKey($file.Name)) {
+        Write-Host "UPLOADING -> YouTube Daily Queue: $($file.Name)"
+        $res = Invoke-GdriveWithRetry { gdrive mutate upload $file.FullName --parent $QueueFolderId --mime-type video/mp4 --json }
+        Write-Host $res.Trim()
+        Start-Sleep -Seconds 35
+    } else {
         Write-Host "SKIP (already in Drive Queue/Published): $($file.Name)"
-        continue
     }
 
-    Write-Host "UPLOADING -> YouTube Daily Queue: $($file.Name)"
-    $res = Invoke-GdriveWithRetry { gdrive mutate upload $file.FullName --parent $QueueFolderId --mime-type video/mp4 --json }
-    Write-Host $res.Trim()
-    Start-Sleep -Seconds 35
+    $slug = $file.BaseName -replace "_(9x16|16x9)$", ""
+    $thumbFile = Join-Path $file.DirectoryName "${slug}_thumb.jpg"
+    $pubCheck = @($publishedJson) | Where-Object { $_ -and $_.name -eq $file.Name }
+    if ((Test-Path $thumbFile) -and (-not $pubCheck)) {
+        $thumbName = [System.IO.Path]::GetFileName($thumbFile)
+        if (-not $existingNames.ContainsKey($thumbName)) {
+            Write-Host "UPLOADING THUMB -> YouTube Daily Queue: $thumbName"
+            $tres = Invoke-GdriveWithRetry { gdrive mutate upload $thumbFile --parent $QueueFolderId --mime-type image/jpeg --json }
+            Write-Host $tres.Trim()
+            Start-Sleep -Seconds 3
+        }
+    }
 }
 
 Write-Host "Sync complete. Current YouTube Daily Queue:"

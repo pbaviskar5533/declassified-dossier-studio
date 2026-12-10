@@ -1,6 +1,12 @@
 {
-  "version": "1.0",
-  "plan": "Pro Membership (Daily & Weekly Quota Governor)",
+  "version": "1.1",
+  "execution_mode": "static_on_demand",
+  "plan": "Pro Membership (Static On-Demand Mode — Zero Background AI Loops)",
+  "static_mode_rules": {
+    "background_ai_crons": 0,
+    "always_on_subagent_loops": false,
+    "on_demand_only": "AI runs ONLY when the user explicitly requests a new script/video. Local rendering, Kokoro TTS, thumbnails, dashboard UI, Drive sync, and daily 10 AM Zapier YouTube uploads run 100% statically with 0 AI tokens."
+  },
   "weekly_schedule": {
     "target_videos_per_week": 6,
     "publish_cadence": "1 single 9:16 master video/day (Mon-Sat) reused across BOTH YouTube Shorts and Instagram Reels (never render same episode twice)",
@@ -20,7 +26,8 @@
   },
   "model_tier_routing": {
     "stage_0_zero_quota_local": [
-      "edge-tts narration",
+      "Kokoro v1.0 ONNX multi-voice narration (00-setup/tools/voice/kokoro_tts.py)",
+      "edge-tts narration fallback",
       "pocketsphinx forced alignment",
       "Wikimedia Commons archival fetch",
       "make_textures.py & make_sfx_dossier.py & mix.py",

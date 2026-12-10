@@ -1,0 +1,77 @@
+{
+  "duration": 37.785,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.4,
+      "text": "5 NUKES",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.8,
+      "text": "DETECTED",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 13.22,
+      "text": "FALSE",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 24.56,
+      "text": "ALARM",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 20.78
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 32.12
+    }
+  },
+  "sfx": [
+    {
+      "name": "projector",
+      "t": 0.0,
+      "gain": -26,
+      "loop": true
+    },
+    {
+      "name": "whip",
+      "t": 0.4,
+      "gain": -12
+    },
+    {
+      "name": "paper",
+      "t": 8.31,
+      "gain": -14
+    },
+    {
+      "name": "whip",
+      "t": 15.87,
+      "gain": -12
+    },
+    {
+      "name": "stamp",
+      "t": 20.78,
+      "gain": -8
+    },
+    {
+      "name": "whip",
+      "t": 27.2,
+      "gain": -12
+    },
+    {
+      "name": "boom",
+      "t": 32.12,
+      "gain": -10
+    }
+  ]
+}

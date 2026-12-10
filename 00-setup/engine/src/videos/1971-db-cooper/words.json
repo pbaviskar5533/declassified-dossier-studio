@@ -1,0 +1,587 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.07
+ },
+ {
+  "word": "quiet",
+  "start": 0.07,
+  "end": 0.53
+ },
+ {
+  "word": "man",
+  "start": 0.53,
+  "end": 0.86
+ },
+ {
+  "word": "in",
+  "start": 0.86,
+  "end": 0.94
+ },
+ {
+  "word": "a",
+  "start": 0.94,
+  "end": 0.98
+ },
+ {
+  "word": "black",
+  "start": 0.98,
+  "end": 1.31
+ },
+ {
+  "word": "suit",
+  "start": 1.31,
+  "end": 1.65
+ },
+ {
+  "word": "handed",
+  "start": 1.65,
+  "end": 2.01
+ },
+ {
+  "word": "a",
+  "start": 2.01,
+  "end": 2.05
+ },
+ {
+  "word": "flight",
+  "start": 2.05,
+  "end": 2.48
+ },
+ {
+  "word": "attendant",
+  "start": 2.48,
+  "end": 2.93
+ },
+ {
+  "word": "a",
+  "start": 2.93,
+  "end": 2.98
+ },
+ {
+  "word": "note",
+  "start": 2.98,
+  "end": 3.47
+ },
+ {
+  "word": "asked",
+  "start": 3.47,
+  "end": 3.84
+ },
+ {
+  "word": "for",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "word": "two",
+  "start": 4.0,
+  "end": 4.27
+ },
+ {
+  "word": "hundred",
+  "start": 4.27,
+  "end": 4.65
+ },
+ {
+  "word": "thousand",
+  "start": 4.65,
+  "end": 5.06
+ },
+ {
+  "word": "dollars",
+  "start": 5.06,
+  "end": 5.64
+ },
+ {
+  "word": "and",
+  "start": 5.78,
+  "end": 5.92
+ },
+ {
+  "word": "vanished",
+  "start": 5.92,
+  "end": 6.35
+ },
+ {
+  "word": "into",
+  "start": 6.35,
+  "end": 6.59
+ },
+ {
+  "word": "a",
+  "start": 6.59,
+  "end": 6.62
+ },
+ {
+  "word": "freezing",
+  "start": 6.62,
+  "end": 7.15
+ },
+ {
+  "word": "storm",
+  "start": 7.15,
+  "end": 7.64
+ },
+ {
+  "word": "at",
+  "start": 7.64,
+  "end": 7.76
+ },
+ {
+  "word": "ten",
+  "start": 7.76,
+  "end": 8.07
+ },
+ {
+  "word": "thousand",
+  "start": 8.07,
+  "end": 8.53
+ },
+ {
+  "word": "feet",
+  "start": 8.53,
+  "end": 8.99
+ },
+ {
+  "word": "November",
+  "start": 9.09,
+  "end": 9.52
+ },
+ {
+  "word": "twenty",
+  "start": 9.52,
+  "end": 9.83
+ },
+ {
+  "word": "fourth",
+  "start": 9.83,
+  "end": 10.26
+ },
+ {
+  "word": "nineteen",
+  "start": 10.36,
+  "end": 10.75
+ },
+ {
+  "word": "seventy",
+  "start": 10.75,
+  "end": 11.21
+ },
+ {
+  "word": "one",
+  "start": 11.21,
+  "end": 11.63
+ },
+ {
+  "word": "Flight",
+  "start": 11.82,
+  "end": 12.1
+ },
+ {
+  "word": "three",
+  "start": 12.1,
+  "end": 12.55
+ },
+ {
+  "word": "zero",
+  "start": 12.55,
+  "end": 13.0
+ },
+ {
+  "word": "five",
+  "start": 13.0,
+  "end": 13.56
+ },
+ {
+  "word": "He",
+  "start": 13.71,
+  "end": 13.8
+ },
+ {
+  "word": "waited",
+  "start": 13.8,
+  "end": 14.32
+ },
+ {
+  "word": "until",
+  "start": 14.44,
+  "end": 14.66
+ },
+ {
+  "word": "the",
+  "start": 14.66,
+  "end": 14.74
+ },
+ {
+  "word": "Boeing",
+  "start": 14.74,
+  "end": 15.2
+ },
+ {
+  "word": "seven",
+  "start": 15.2,
+  "end": 15.62
+ },
+ {
+  "word": "twenty",
+  "start": 15.62,
+  "end": 15.89
+ },
+ {
+  "word": "seven",
+  "start": 15.89,
+  "end": 16.3
+ },
+ {
+  "word": "took",
+  "start": 16.3,
+  "end": 16.54
+ },
+ {
+  "word": "off",
+  "start": 16.54,
+  "end": 16.7
+ },
+ {
+  "word": "into",
+  "start": 16.7,
+  "end": 16.88
+ },
+ {
+  "word": "darkness",
+  "start": 16.88,
+  "end": 17.52
+ },
+ {
+  "word": "between",
+  "start": 17.66,
+  "end": 18.01
+ },
+ {
+  "word": "Seattle",
+  "start": 18.01,
+  "end": 18.67
+ },
+ {
+  "word": "and",
+  "start": 18.67,
+  "end": 18.85
+ },
+ {
+  "word": "Reno",
+  "start": 18.85,
+  "end": 19.31
+ },
+ {
+  "word": "Then",
+  "start": 19.41,
+  "end": 19.51
+ },
+ {
+  "word": "he",
+  "start": 19.51,
+  "end": 19.64
+ },
+ {
+  "word": "lowered",
+  "start": 19.64,
+  "end": 19.98
+ },
+ {
+  "word": "the",
+  "start": 19.98,
+  "end": 20.04
+ },
+ {
+  "word": "rear",
+  "start": 20.04,
+  "end": 20.32
+ },
+ {
+  "word": "airstair",
+  "start": 20.32,
+  "end": 20.91
+ },
+ {
+  "word": "and",
+  "start": 20.91,
+  "end": 21.05
+ },
+ {
+  "word": "stepped",
+  "start": 21.05,
+  "end": 21.37
+ },
+ {
+  "word": "out",
+  "start": 21.37,
+  "end": 21.51
+ },
+ {
+  "word": "into",
+  "start": 21.51,
+  "end": 21.68
+ },
+ {
+  "word": "subzero",
+  "start": 21.68,
+  "end": 22.24
+ },
+ {
+  "word": "wind",
+  "start": 22.24,
+  "end": 22.83
+ },
+ {
+  "word": "carrying",
+  "start": 22.83,
+  "end": 23.21
+ },
+ {
+  "word": "twenty",
+  "start": 23.21,
+  "end": 23.53
+ },
+ {
+  "word": "one",
+  "start": 23.53,
+  "end": 23.78
+ },
+ {
+  "word": "pounds",
+  "start": 23.78,
+  "end": 24.11
+ },
+ {
+  "word": "of",
+  "start": 24.11,
+  "end": 24.19
+ },
+ {
+  "word": "cash",
+  "start": 24.19,
+  "end": 24.73
+ },
+ {
+  "word": "Nine",
+  "start": 24.95,
+  "end": 25.27
+ },
+ {
+  "word": "years",
+  "start": 25.27,
+  "end": 25.53
+ },
+ {
+  "word": "later",
+  "start": 25.53,
+  "end": 26.03
+ },
+ {
+  "word": "a",
+  "start": 26.03,
+  "end": 26.14
+ },
+ {
+  "word": "young",
+  "start": 26.14,
+  "end": 26.47
+ },
+ {
+  "word": "boy",
+  "start": 26.47,
+  "end": 26.76
+ },
+ {
+  "word": "digging",
+  "start": 26.76,
+  "end": 27.14
+ },
+ {
+  "word": "along",
+  "start": 27.14,
+  "end": 27.46
+ },
+ {
+  "word": "the",
+  "start": 27.46,
+  "end": 27.52
+ },
+ {
+  "word": "Columbia",
+  "start": 27.52,
+  "end": 28.0
+ },
+ {
+  "word": "River",
+  "start": 28.0,
+  "end": 28.34
+ },
+ {
+  "word": "found",
+  "start": 28.34,
+  "end": 28.68
+ },
+ {
+  "word": "five",
+  "start": 28.68,
+  "end": 29.1
+ },
+ {
+  "word": "thousand",
+  "start": 29.1,
+  "end": 29.5
+ },
+ {
+  "word": "eight",
+  "start": 29.5,
+  "end": 29.69
+ },
+ {
+  "word": "hundred",
+  "start": 29.69,
+  "end": 30.01
+ },
+ {
+  "word": "dollars",
+  "start": 30.01,
+  "end": 30.48
+ },
+ {
+  "word": "of",
+  "start": 30.48,
+  "end": 30.54
+ },
+ {
+  "word": "his",
+  "start": 30.54,
+  "end": 30.69
+ },
+ {
+  "word": "rotting",
+  "start": 30.69,
+  "end": 31.2
+ },
+ {
+  "word": "ransom",
+  "start": 31.2,
+  "end": 31.68
+ },
+ {
+  "word": "buried",
+  "start": 31.68,
+  "end": 32.09
+ },
+ {
+  "word": "in",
+  "start": 32.09,
+  "end": 32.23
+ },
+ {
+  "word": "mud",
+  "start": 32.23,
+  "end": 32.64
+ },
+ {
+  "word": "Did",
+  "start": 32.83,
+  "end": 32.95
+ },
+ {
+  "word": "he",
+  "start": 32.95,
+  "end": 33.04
+ },
+ {
+  "word": "survive",
+  "start": 33.04,
+  "end": 33.59
+ },
+ {
+  "word": "the",
+  "start": 33.59,
+  "end": 33.69
+ },
+ {
+  "word": "jump",
+  "start": 33.69,
+  "end": 34.13
+ },
+ {
+  "word": "or",
+  "start": 34.13,
+  "end": 34.39
+ },
+ {
+  "word": "did",
+  "start": 34.39,
+  "end": 34.52
+ },
+ {
+  "word": "the",
+  "start": 34.52,
+  "end": 34.58
+ },
+ {
+  "word": "forest",
+  "start": 34.58,
+  "end": 35.12
+ },
+ {
+  "word": "keep",
+  "start": 35.12,
+  "end": 35.35
+ },
+ {
+  "word": "his",
+  "start": 35.35,
+  "end": 35.45
+ },
+ {
+  "word": "secret",
+  "start": 35.45,
+  "end": 35.87
+ },
+ {
+  "word": "forever",
+  "start": 35.87,
+  "end": 36.5
+ },
+ {
+  "word": "Follow",
+  "start": 36.5,
+  "end": 37.01
+ },
+ {
+  "word": "and",
+  "start": 37.01,
+  "end": 37.11
+ },
+ {
+  "word": "subscribe",
+  "start": 37.11,
+  "end": 37.79
+ },
+ {
+  "word": "for",
+  "start": 37.79,
+  "end": 37.91
+ },
+ {
+  "word": "more",
+  "start": 37.91,
+  "end": 38.18
+ },
+ {
+  "word": "unsolved",
+  "start": 38.18,
+  "end": 38.86
+ },
+ {
+  "word": "files",
+  "start": 38.86,
+  "end": 39.57
+ }
+]

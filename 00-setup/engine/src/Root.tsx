@@ -13,6 +13,14 @@ import { OperationMincemeat } from "./videos/1943-operation-mincemeat/World";
 import tl5 from "./videos/1943-operation-mincemeat/timeline.json";
 import { PuruliaArmsDrop } from "./videos/1995-purulia-arms-drop/World";
 import tl6 from "./videos/1995-purulia-arms-drop/timeline.json";
+import { OperationTrident } from "./videos/1971-operation-trident/World";
+import tl7 from "./videos/1971-operation-trident/timeline.json";
+import { DbCooper } from "./videos/1971-db-cooper/World";
+import tl8 from "./videos/1971-db-cooper/timeline.json";
+import { MonaLisaHeist } from "./videos/1911-mona-lisa-heist/World";
+import tl9 from "./videos/1911-mona-lisa-heist/timeline.json";
+import { PetrovDoomsday } from "./videos/1983-petrov-doomsday/World";
+import tl10 from "./videos/1983-petrov-doomsday/timeline.json";
 
 const EPISODES = [
   { id: "ArkhipovB59", component: ArkhipovB59, dur: tl1.duration },
@@ -21,6 +29,10 @@ const EPISODES = [
   { id: "MarkovUmbrella", component: MarkovUmbrella, dur: tl4.duration },
   { id: "OperationMincemeat", component: OperationMincemeat, dur: tl5.duration },
   { id: "PuruliaArmsDrop", component: PuruliaArmsDrop, dur: tl6.duration },
+  { id: "OperationTrident", component: OperationTrident, dur: tl7.duration },
+  { id: "DbCooper", component: DbCooper, dur: tl8.duration },
+  { id: "MonaLisaHeist", component: MonaLisaHeist, dur: tl9.duration },
+  { id: "PetrovDoomsday", component: PetrovDoomsday, dur: tl10.duration },
 ];
 
 export const Root: React.FC = () => (

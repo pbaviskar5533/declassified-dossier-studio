@@ -176,6 +176,7 @@ export const WorldDesk: React.FC<{ w: number; h: number; deskSrc?: string }> = (
   <Img src={staticFile(deskSrc)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /></div>;
 
 export type WordCue = { word: string; start: number; end: number };
+const POWER_WORD_RE = /^(\$?\d[\d,.]*[kmb%]?|\d+|nuke|nuclear|no|yes|secret|dead|stolen|vanished|missiles?|zero|never|five|seven|abandoned|fooled|poisoned|vetoed)$/i;
 /** Diegetic redaction-tape kinetic captions shown ONLY in 9:16 vertical mode inside Instagram/Shorts safe zone */
 export const DossierCaptionStrip: React.FC<{ words: WordCue[] }> = ({ words }) => {
   const { s } = useSec();
@@ -202,9 +203,51 @@ export const DossierCaptionStrip: React.FC<{ words: WordCue[] }> = ({ words }) =
     <div style={{ background: T.color.tape, padding: "12px 22px", boxShadow: "0 10px 28px rgba(0,0,0,0.75)", borderLeft: `6px solid ${T.color.red}`, fontFamily: T.font.mono, fontWeight: 700, fontSize: 38, letterSpacing: "0.06em", lineHeight: 1.25, textAlign: "center", textTransform: "uppercase" }}>
       {active.items.map((w, idx) => {
         const isOn = s >= w.start && s <= w.end + 0.08;
-        return <span key={idx} style={{ color: isOn ? "#ff7b7f" : T.color.tapeText, marginRight: idx < active.items.length - 1 ? 14 : 0 }}>{w.word}</span>;
+        const clean = w.word.replace(/[^a-zA-Z0-9$%]/g, "");
+        const isPower = POWER_WORD_RE.test(clean);
+        const col = isOn ? (isPower ? "#ffd54f" : "#ff7b7f") : (isPower ? "#ffe8a3" : T.color.tapeText);
+        return <span key={idx} style={{ display: "inline-block", color: col, transform: isOn && isPower ? "scale(1.08)" : "scale(1)", transition: "transform 80ms ease-out", marginRight: idx < active.items.length - 1 ? 14 : 0 }}>{w.word}</span>;
       })}
     </div>
+  </div>;
+};
+
+/** 2.5D depth-parallax archival card: subtle dual-plane zoom/pan + DoF blur when inactive */
+export const ParallaxCard: React.FC<{ src: string; aspect: number; w: number; keys: K[]; t0: number; activeUntil?: number; from?: [number, number, number]; children?: React.ReactNode }> = ({ src, aspect, w, keys, t0, activeUntil, from = [0, -80, 7], children }) => {
+  const { f, s, fr, fps } = useSec(); if (f < fr(t0)) return null;
+  const p = spring({ frame: f - fr(t0), fps, config: T.motion.printIn });
+  const { b, W, H } = printBox(w, aspect);
+  const x = kf(keys, s, "x") + (1 - p) * from[0], y = kf(keys, s, "y") + (1 - p) * from[1], sc = kf(keys, s, "s", 1) * (1 + 0.28 * (1 - p)), r = kf(keys, s, "r") + (1 - p) * from[2];
+  const age = Math.max(0, s - t0);
+  const bgScale = 1.02 + Math.min(0.08, age * 0.012);
+  const fgShiftX = Math.sin(age * 0.7) * 10;
+  const isBlurred = activeUntil !== undefined && s > activeUntil;
+  const dof = isBlurred ? interpolate(s, [activeUntil, activeUntil + 0.45], [0, 2.8], clamp) : 0;
+  return <div style={{ position: "absolute", left: x - W / 2, top: y - H / 2, width: W, height: H, transform: `rotate(${r}deg) scale(${sc})`, opacity: Math.min(1, p * 2.5), filter: dof > 0.1 ? `blur(${dof.toFixed(1)}px) brightness(${(1 - dof * 0.08).toFixed(2)})` : undefined, padding: b, paddingBottom: b * 1.3, boxSizing: "border-box", background: T.color.paperEdge, boxShadow: "0 24px 55px rgba(0,0,0,0.65), 0 3px 8px rgba(0,0,0,0.5)" }}>
+    <div style={{ position: "relative", width: w, height: w / aspect, overflow: "hidden" }}>
+      <Img src={staticFile(src)} style={{ width: w, height: w / aspect, objectFit: "cover", display: "block", transform: `scale(${bgScale.toFixed(3)}) translateX(${fgShiftX.toFixed(1)}px)`, filter: "contrast(1.08)" }} />
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 42%, transparent 38%, rgba(12,10,8,0.55) 100%)", pointerEvents: "none" }} />
+    </div>
+    <Pin x={W / 2} y={b * 0.5} />
+    {children}
+  </div>;
+};
+
+/** Johnny-Harris-style archival newspaper clipping with animated highlighter marker sweep */
+export const NewspaperClip: React.FC<{ headline: string; subhead?: string; date: string; highlight: string; x: number; y: number; w?: number; rot?: number; t0: number }> = ({ headline, subhead, date, highlight, x, y, w = 720, rot = -1.6, t0 }) => {
+  const { f, fr, fps } = useSec(); if (f < fr(t0)) return null;
+  const p = spring({ frame: f - fr(t0), fps, config: T.motion.printIn });
+  const sweep = useProg(t0 + 0.35, 0.55);
+  return <div style={{ position: "absolute", left: x - w / 2, top: y - 160, width: w, transform: `rotate(${rot}deg) scale(${0.92 + 0.08 * p})`, opacity: Math.min(1, p * 2.4), background: "#e8dfc8", color: "#191510", padding: "24px 28px", boxShadow: "0 20px 50px rgba(0,0,0,0.65)", borderTop: "6px solid #191510" }}>
+    <div style={{ fontFamily: T.font.mono, fontSize: 16, letterSpacing: "0.14em", borderBottom: "2px solid rgba(25,21,16,0.35)", paddingBottom: 6, marginBottom: 12, display: "flex", justifyContent: "space-between" }}>
+      <span>THE ARCHIVE DISPATCH</span><span>{date}</span>
+    </div>
+    <div style={{ fontFamily: T.font.serif, fontWeight: 700, fontSize: 38, lineHeight: 1.15, marginBottom: 10 }}>{headline}</div>
+    <div style={{ position: "relative", display: "inline-block", fontFamily: T.font.mono, fontWeight: 700, fontSize: 22, padding: "4px 8px", zIndex: 1 }}>
+      <span style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: `${sweep * 100}%`, background: "rgba(255, 213, 79, 0.82)", zIndex: -1 }} />
+      {highlight}
+    </div>
+    {subhead ? <div style={{ fontFamily: T.font.serif, fontSize: 19, opacity: 0.78, marginTop: 10 }}>{subhead}</div> : null}
   </div>;
 };
 

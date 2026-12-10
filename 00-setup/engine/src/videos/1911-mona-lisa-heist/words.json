@@ -1,0 +1,547 @@
+[
+ {
+  "word": "Before",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "nineteen",
+  "start": 0.25,
+  "end": 0.75
+ },
+ {
+  "word": "eleven",
+  "start": 0.75,
+  "end": 1.26
+ },
+ {
+  "word": "almost",
+  "start": 1.4,
+  "end": 1.79
+ },
+ {
+  "word": "nobody",
+  "start": 1.79,
+  "end": 2.3
+ },
+ {
+  "word": "outside",
+  "start": 2.3,
+  "end": 2.8
+ },
+ {
+  "word": "the",
+  "start": 2.8,
+  "end": 2.93
+ },
+ {
+  "word": "art",
+  "start": 2.93,
+  "end": 3.21
+ },
+ {
+  "word": "world",
+  "start": 3.21,
+  "end": 3.57
+ },
+ {
+  "word": "cared",
+  "start": 3.57,
+  "end": 4.11
+ },
+ {
+  "word": "about",
+  "start": 4.11,
+  "end": 4.35
+ },
+ {
+  "word": "the",
+  "start": 4.35,
+  "end": 4.42
+ },
+ {
+  "word": "Mona",
+  "start": 4.42,
+  "end": 4.78
+ },
+ {
+  "word": "Lisa",
+  "start": 4.78,
+  "end": 5.26
+ },
+ {
+  "word": "Then",
+  "start": 5.48,
+  "end": 5.71
+ },
+ {
+  "word": "one",
+  "start": 5.71,
+  "end": 5.91
+ },
+ {
+  "word": "handyman",
+  "start": 5.91,
+  "end": 6.44
+ },
+ {
+  "word": "hid",
+  "start": 6.44,
+  "end": 6.77
+ },
+ {
+  "word": "in",
+  "start": 6.77,
+  "end": 6.91
+ },
+ {
+  "word": "a",
+  "start": 6.91,
+  "end": 6.94
+ },
+ {
+  "word": "museum",
+  "start": 6.94,
+  "end": 7.47
+ },
+ {
+  "word": "closet",
+  "start": 7.47,
+  "end": 7.91
+ },
+ {
+  "word": "overnight",
+  "start": 7.91,
+  "end": 8.66
+ },
+ {
+  "word": "and",
+  "start": 8.66,
+  "end": 8.8
+ },
+ {
+  "word": "walked",
+  "start": 8.8,
+  "end": 9.06
+ },
+ {
+  "word": "out",
+  "start": 9.06,
+  "end": 9.23
+ },
+ {
+  "word": "with",
+  "start": 9.23,
+  "end": 9.43
+ },
+ {
+  "word": "it",
+  "start": 9.43,
+  "end": 9.7
+ },
+ {
+  "word": "under",
+  "start": 9.7,
+  "end": 9.88
+ },
+ {
+  "word": "his",
+  "start": 9.88,
+  "end": 10.09
+ },
+ {
+  "word": "white",
+  "start": 10.09,
+  "end": 10.39
+ },
+ {
+  "word": "coat",
+  "start": 10.39,
+  "end": 10.89
+ },
+ {
+  "word": "August",
+  "start": 11.0,
+  "end": 11.35
+ },
+ {
+  "word": "twenty",
+  "start": 11.35,
+  "end": 11.62
+ },
+ {
+  "word": "first",
+  "start": 11.62,
+  "end": 12.14
+ },
+ {
+  "word": "nineteen",
+  "start": 12.14,
+  "end": 12.61
+ },
+ {
+  "word": "eleven",
+  "start": 12.61,
+  "end": 13.16
+ },
+ {
+  "word": "The",
+  "start": 13.28,
+  "end": 13.35
+ },
+ {
+  "word": "Louvre",
+  "start": 13.35,
+  "end": 13.76
+ },
+ {
+  "word": "Paris",
+  "start": 13.84,
+  "end": 14.45
+ },
+ {
+  "word": "Guards",
+  "start": 14.45,
+  "end": 14.87
+ },
+ {
+  "word": "noticed",
+  "start": 14.87,
+  "end": 15.24
+ },
+ {
+  "word": "the",
+  "start": 15.24,
+  "end": 15.37
+ },
+ {
+  "word": "empty",
+  "start": 15.37,
+  "end": 15.72
+ },
+ {
+  "word": "hooks",
+  "start": 15.72,
+  "end": 16.02
+ },
+ {
+  "word": "on",
+  "start": 16.02,
+  "end": 16.17
+ },
+ {
+  "word": "the",
+  "start": 16.17,
+  "end": 16.23
+ },
+ {
+  "word": "wall",
+  "start": 16.23,
+  "end": 16.7
+ },
+ {
+  "word": "yet",
+  "start": 16.85,
+  "end": 17.03
+ },
+ {
+  "word": "thought",
+  "start": 17.03,
+  "end": 17.24
+ },
+ {
+  "word": "the",
+  "start": 17.24,
+  "end": 17.31
+ },
+ {
+  "word": "painting",
+  "start": 17.31,
+  "end": 17.84
+ },
+ {
+  "word": "was",
+  "start": 17.84,
+  "end": 17.97
+ },
+ {
+  "word": "simply",
+  "start": 17.97,
+  "end": 18.3
+ },
+ {
+  "word": "being",
+  "start": 18.3,
+  "end": 18.6
+ },
+ {
+  "word": "photographed",
+  "start": 18.6,
+  "end": 19.42
+ },
+ {
+  "word": "For",
+  "start": 19.52,
+  "end": 19.59
+ },
+ {
+  "word": "twenty",
+  "start": 19.59,
+  "end": 19.88
+ },
+ {
+  "word": "eight",
+  "start": 19.88,
+  "end": 20.11
+ },
+ {
+  "word": "hours",
+  "start": 20.11,
+  "end": 20.56
+ },
+ {
+  "word": "nobody",
+  "start": 20.68,
+  "end": 21.03
+ },
+ {
+  "word": "even",
+  "start": 21.03,
+  "end": 21.29
+ },
+ {
+  "word": "sounded",
+  "start": 21.29,
+  "end": 21.71
+ },
+ {
+  "word": "the",
+  "start": 21.71,
+  "end": 21.85
+ },
+ {
+  "word": "alarm",
+  "start": 21.85,
+  "end": 22.33
+ },
+ {
+  "word": "Front",
+  "start": 22.54,
+  "end": 22.77
+ },
+ {
+  "word": "pages",
+  "start": 22.77,
+  "end": 23.21
+ },
+ {
+  "word": "across",
+  "start": 23.21,
+  "end": 23.56
+ },
+ {
+  "word": "the",
+  "start": 23.56,
+  "end": 23.65
+ },
+ {
+  "word": "globe",
+  "start": 23.65,
+  "end": 24.15
+ },
+ {
+  "word": "turned",
+  "start": 24.15,
+  "end": 24.44
+ },
+ {
+  "word": "the",
+  "start": 24.44,
+  "end": 24.5
+ },
+ {
+  "word": "missing",
+  "start": 24.5,
+  "end": 24.84
+ },
+ {
+  "word": "portrait",
+  "start": 24.84,
+  "end": 25.53
+ },
+ {
+  "word": "into",
+  "start": 25.53,
+  "end": 25.7
+ },
+ {
+  "word": "the",
+  "start": 25.7,
+  "end": 25.77
+ },
+ {
+  "word": "most",
+  "start": 25.77,
+  "end": 26.07
+ },
+ {
+  "word": "famous",
+  "start": 26.07,
+  "end": 26.5
+ },
+ {
+  "word": "painting",
+  "start": 26.5,
+  "end": 26.93
+ },
+ {
+  "word": "on",
+  "start": 26.93,
+  "end": 27.1
+ },
+ {
+  "word": "Earth",
+  "start": 27.1,
+  "end": 27.44
+ },
+ {
+  "word": "while",
+  "start": 27.57,
+  "end": 27.68
+ },
+ {
+  "word": "it",
+  "start": 27.68,
+  "end": 27.78
+ },
+ {
+  "word": "sat",
+  "start": 27.78,
+  "end": 28.08
+ },
+ {
+  "word": "inside",
+  "start": 28.08,
+  "end": 28.51
+ },
+ {
+  "word": "a",
+  "start": 28.51,
+  "end": 28.55
+ },
+ {
+  "word": "wooden",
+  "start": 28.55,
+  "end": 28.92
+ },
+ {
+  "word": "trunk",
+  "start": 28.92,
+  "end": 29.42
+ },
+ {
+  "word": "in",
+  "start": 29.42,
+  "end": 29.52
+ },
+ {
+  "word": "a",
+  "start": 29.52,
+  "end": 29.56
+ },
+ {
+  "word": "Paris",
+  "start": 29.56,
+  "end": 29.97
+ },
+ {
+  "word": "apartment",
+  "start": 29.97,
+  "end": 30.53
+ },
+ {
+  "word": "for",
+  "start": 30.53,
+  "end": 30.67
+ },
+ {
+  "word": "two",
+  "start": 30.67,
+  "end": 30.98
+ },
+ {
+  "word": "years",
+  "start": 30.98,
+  "end": 31.48
+ },
+ {
+  "word": "Did",
+  "start": 31.66,
+  "end": 31.8
+ },
+ {
+  "word": "theft",
+  "start": 31.8,
+  "end": 32.27
+ },
+ {
+  "word": "accidentally",
+  "start": 32.27,
+  "end": 32.94
+ },
+ {
+  "word": "create",
+  "start": 32.94,
+  "end": 33.34
+ },
+ {
+  "word": "a",
+  "start": 33.34,
+  "end": 33.4
+ },
+ {
+  "word": "priceless",
+  "start": 33.4,
+  "end": 34.05
+ },
+ {
+  "word": "icon",
+  "start": 34.05,
+  "end": 34.55
+ },
+ {
+  "word": "Subscribe",
+  "start": 34.75,
+  "end": 35.44
+ },
+ {
+  "word": "and",
+  "start": 35.44,
+  "end": 35.59
+ },
+ {
+  "word": "follow",
+  "start": 35.59,
+  "end": 36.16
+ },
+ {
+  "word": "for",
+  "start": 36.16,
+  "end": 36.24
+ },
+ {
+  "word": "daily",
+  "start": 36.24,
+  "end": 36.59
+ },
+ {
+  "word": "true",
+  "start": 36.59,
+  "end": 36.87
+ },
+ {
+  "word": "stories",
+  "start": 36.87,
+  "end": 37.56
+ }
+]

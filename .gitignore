@@ -25,6 +25,8 @@ __pycache__/
 .remotion/
 00-setup/engine/bundle_prod/
 00-setup/engine/dist/
+01-assets/models/kokoro/*.onnx
+01-assets/models/kokoro/*.bin
 00-setup/engine/build/
 00-setup/engine/.cache/
 bundle/
