@@ -1,0 +1,118 @@
+{
+  "duration": 39.311,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.3,
+      "text": "OPERATION GOLD",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.2,
+      "text": "TOP SECRET",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 14.15,
+      "text": "COMPROMISED",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 26.73,
+      "text": "DOUBLE CROSS",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 21.62
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 33.41
+    }
+  },
+  "sfx": [
+    {
+      "name": "drone",
+      "t": 0.0,
+      "gain": -28,
+      "loop": true
+    },
+    {
+      "name": "subhit",
+      "t": 0.05,
+      "gain": -10
+    },
+    {
+      "name": "redaction",
+      "t": 4.2,
+      "gain": -11
+    },
+    {
+      "name": "shutter",
+      "t": 7.86,
+      "gain": -12
+    },
+    {
+      "name": "whoosh_deep",
+      "t": 8.65,
+      "gain": -11
+    },
+    {
+      "name": "paper",
+      "t": 14.15,
+      "gain": -14
+    },
+    {
+      "name": "marker",
+      "t": 19.22,
+      "gain": -12
+    },
+    {
+      "name": "shutter",
+      "t": 20.44,
+      "gain": -12
+    },
+    {
+      "name": "riser",
+      "t": 20.02,
+      "gain": -13
+    },
+    {
+      "name": "stamp",
+      "t": 21.62,
+      "gain": -8
+    },
+    {
+      "name": "string",
+      "t": 21.62,
+      "gain": -14
+    },
+    {
+      "name": "tick",
+      "t": 24.37,
+      "gain": -13
+    },
+    {
+      "name": "whip",
+      "t": 28.3,
+      "gain": -12
+    },
+    {
+      "name": "subhit",
+      "t": 33.41,
+      "gain": -9
+    }
+  ],
+  "silences": [
+    {
+      "t": 21.37,
+      "dur": 0.22
+    }
+  ]
+}

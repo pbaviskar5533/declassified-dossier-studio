@@ -1,0 +1,532 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "smoking",
+  "start": 0.28,
+  "end": 0.89
+ },
+ {
+  "word": "road",
+  "start": 0.89,
+  "end": 1.23
+ },
+ {
+  "word": "flare",
+  "start": 1.23,
+  "end": 1.62
+ },
+ {
+  "word": "convinced",
+  "start": 1.62,
+  "end": 2.11
+ },
+ {
+  "word": "four",
+  "start": 2.11,
+  "end": 2.47
+ },
+ {
+  "word": "guards",
+  "start": 2.47,
+  "end": 2.95
+ },
+ {
+  "word": "to",
+  "start": 2.95,
+  "end": 3.05
+ },
+ {
+  "word": "hand",
+  "start": 3.05,
+  "end": 3.39
+ },
+ {
+  "word": "over",
+  "start": 3.39,
+  "end": 3.56
+ },
+ {
+  "word": "a",
+  "start": 3.56,
+  "end": 3.59
+ },
+ {
+  "word": "fortune",
+  "start": 3.59,
+  "end": 4.29
+ },
+ {
+  "word": "without",
+  "start": 4.29,
+  "end": 4.57
+ },
+ {
+  "word": "a",
+  "start": 4.57,
+  "end": 4.6
+ },
+ {
+  "word": "single",
+  "start": 4.6,
+  "end": 5.01
+ },
+ {
+  "word": "shot",
+  "start": 5.01,
+  "end": 5.62
+ },
+ {
+  "word": "In",
+  "start": 5.62,
+  "end": 5.74
+ },
+ {
+  "word": "December",
+  "start": 5.74,
+  "end": 6.15
+ },
+ {
+  "word": "nineteen",
+  "start": 6.15,
+  "end": 6.54
+ },
+ {
+  "word": "sixty",
+  "start": 6.54,
+  "end": 6.99
+ },
+ {
+  "word": "eight",
+  "start": 6.99,
+  "end": 7.38
+ },
+ {
+  "word": "a",
+  "start": 7.38,
+  "end": 7.46
+ },
+ {
+  "word": "bank",
+  "start": 7.46,
+  "end": 7.81
+ },
+ {
+  "word": "car",
+  "start": 7.81,
+  "end": 8.14
+ },
+ {
+  "word": "carrying",
+  "start": 8.14,
+  "end": 8.64
+ },
+ {
+  "word": "nearly",
+  "start": 8.64,
+  "end": 9.01
+ },
+ {
+  "word": "three",
+  "start": 9.01,
+  "end": 9.38
+ },
+ {
+  "word": "hundred",
+  "start": 9.38,
+  "end": 9.8
+ },
+ {
+  "word": "million",
+  "start": 9.8,
+  "end": 10.25
+ },
+ {
+  "word": "yen",
+  "start": 10.25,
+  "end": 10.62
+ },
+ {
+  "word": "in",
+  "start": 10.62,
+  "end": 10.83
+ },
+ {
+  "word": "bonuses",
+  "start": 10.83,
+  "end": 11.48
+ },
+ {
+  "word": "rolled",
+  "start": 11.48,
+  "end": 11.99
+ },
+ {
+  "word": "through",
+  "start": 11.99,
+  "end": 12.26
+ },
+ {
+  "word": "Tokyo",
+  "start": 12.26,
+  "end": 12.96
+ },
+ {
+  "word": "A",
+  "start": 13.14,
+  "end": 13.2
+ },
+ {
+  "word": "man",
+  "start": 13.2,
+  "end": 13.58
+ },
+ {
+  "word": "on",
+  "start": 13.58,
+  "end": 13.75
+ },
+ {
+  "word": "a",
+  "start": 13.75,
+  "end": 13.79
+ },
+ {
+  "word": "police",
+  "start": 13.79,
+  "end": 14.23
+ },
+ {
+  "word": "motorcycle",
+  "start": 14.23,
+  "end": 14.97
+ },
+ {
+  "word": "stopped",
+  "start": 14.97,
+  "end": 15.39
+ },
+ {
+  "word": "them",
+  "start": 15.39,
+  "end": 15.81
+ },
+ {
+  "word": "warning",
+  "start": 15.81,
+  "end": 16.35
+ },
+ {
+  "word": "dynamite",
+  "start": 16.35,
+  "end": 16.98
+ },
+ {
+  "word": "lay",
+  "start": 16.98,
+  "end": 17.21
+ },
+ {
+  "word": "underneath",
+  "start": 17.21,
+  "end": 17.93
+ },
+ {
+  "word": "When",
+  "start": 18.05,
+  "end": 18.18
+ },
+ {
+  "word": "smoke",
+  "start": 18.18,
+  "end": 18.61
+ },
+ {
+  "word": "erupted",
+  "start": 18.61,
+  "end": 19.12
+ },
+ {
+  "word": "below",
+  "start": 19.12,
+  "end": 19.59
+ },
+ {
+  "word": "the",
+  "start": 19.59,
+  "end": 19.68
+ },
+ {
+  "word": "terrified",
+  "start": 19.68,
+  "end": 20.31
+ },
+ {
+  "word": "crew",
+  "start": 20.31,
+  "end": 20.66
+ },
+ {
+  "word": "sprinted",
+  "start": 20.66,
+  "end": 21.13
+ },
+ {
+  "word": "for",
+  "start": 21.13,
+  "end": 21.28
+ },
+ {
+  "word": "cover",
+  "start": 21.28,
+  "end": 21.75
+ },
+ {
+  "word": "The",
+  "start": 21.85,
+  "end": 21.93
+ },
+ {
+  "word": "twist",
+  "start": 21.93,
+  "end": 22.53
+ },
+ {
+  "word": "The",
+  "start": 22.53,
+  "end": 22.76
+ },
+ {
+  "word": "bike",
+  "start": 22.76,
+  "end": 23.1
+ },
+ {
+  "word": "was",
+  "start": 23.1,
+  "end": 23.28
+ },
+ {
+  "word": "fake",
+  "start": 23.28,
+  "end": 23.7
+ },
+ {
+  "word": "the",
+  "start": 23.7,
+  "end": 23.82
+ },
+ {
+  "word": "bomb",
+  "start": 23.82,
+  "end": 24.32
+ },
+ {
+  "word": "was",
+  "start": 24.32,
+  "end": 24.46
+ },
+ {
+  "word": "a",
+  "start": 24.46,
+  "end": 24.51
+ },
+ {
+  "word": "road",
+  "start": 24.51,
+  "end": 24.96
+ },
+ {
+  "word": "flare",
+  "start": 24.96,
+  "end": 25.51
+ },
+ {
+  "word": "and",
+  "start": 25.51,
+  "end": 25.72
+ },
+ {
+  "word": "he",
+  "start": 25.72,
+  "end": 25.8
+ },
+ {
+  "word": "vanished",
+  "start": 25.8,
+  "end": 26.35
+ },
+ {
+  "word": "in",
+  "start": 26.35,
+  "end": 26.47
+ },
+ {
+  "word": "three",
+  "start": 26.47,
+  "end": 26.75
+ },
+ {
+  "word": "minutes",
+  "start": 26.75,
+  "end": 27.29
+ },
+ {
+  "word": "One",
+  "start": 27.45,
+  "end": 27.58
+ },
+ {
+  "word": "hundred",
+  "start": 27.58,
+  "end": 27.93
+ },
+ {
+  "word": "seventy",
+  "start": 27.93,
+  "end": 28.29
+ },
+ {
+  "word": "thousand",
+  "start": 28.29,
+  "end": 28.78
+ },
+ {
+  "word": "officers",
+  "start": 28.78,
+  "end": 29.49
+ },
+ {
+  "word": "failed",
+  "start": 29.49,
+  "end": 29.8
+ },
+ {
+  "word": "to",
+  "start": 29.8,
+  "end": 29.87
+ },
+ {
+  "word": "catch",
+  "start": 29.87,
+  "end": 30.25
+ },
+ {
+  "word": "him",
+  "start": 30.25,
+  "end": 30.59
+ },
+ {
+  "word": "By",
+  "start": 30.59,
+  "end": 30.72
+ },
+ {
+  "word": "nineteen",
+  "start": 30.72,
+  "end": 31.12
+ },
+ {
+  "word": "seventy",
+  "start": 31.12,
+  "end": 31.53
+ },
+ {
+  "word": "five",
+  "start": 31.53,
+  "end": 31.99
+ },
+ {
+  "word": "criminal",
+  "start": 31.99,
+  "end": 32.43
+ },
+ {
+  "word": "charges",
+  "start": 32.43,
+  "end": 33.03
+ },
+ {
+  "word": "expired",
+  "start": 33.03,
+  "end": 33.9
+ },
+ {
+  "word": "and",
+  "start": 33.9,
+  "end": 34.02
+ },
+ {
+  "word": "in",
+  "start": 34.02,
+  "end": 34.1
+ },
+ {
+  "word": "nineteen",
+  "start": 34.1,
+  "end": 34.53
+ },
+ {
+  "word": "eighty",
+  "start": 34.53,
+  "end": 34.91
+ },
+ {
+  "word": "eight",
+  "start": 34.91,
+  "end": 35.11
+ },
+ {
+  "word": "he",
+  "start": 35.11,
+  "end": 35.25
+ },
+ {
+  "word": "walked",
+  "start": 35.25,
+  "end": 35.63
+ },
+ {
+  "word": "free",
+  "start": 35.63,
+  "end": 35.9
+ },
+ {
+  "word": "forever",
+  "start": 35.9,
+  "end": 36.59
+ },
+ {
+  "word": "Subscribe",
+  "start": 36.59,
+  "end": 37.36
+ },
+ {
+  "word": "and",
+  "start": 37.36,
+  "end": 37.5
+ },
+ {
+  "word": "follow",
+  "start": 37.5,
+  "end": 38.0
+ },
+ {
+  "word": "for",
+  "start": 38.0,
+  "end": 38.15
+ },
+ {
+  "word": "daily",
+  "start": 38.15,
+  "end": 38.49
+ },
+ {
+  "word": "files",
+  "start": 38.49,
+  "end": 39.2
+ }
+]

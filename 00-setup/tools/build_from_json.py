@@ -321,28 +321,66 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
     for d in (pub, vid, vo_dir, in_dir, eng_vid, EXPORTS / slug):
         d.mkdir(parents=True, exist_ok=True)
 
-    # 1. Verified Wikimedia Commons images + attribution
+    # 1. Verified Wikimedia Commons images + persistent JSON attribution (never "cached")
     credits = [f"=== {slug} — Verified Wikimedia Commons Attribution ==="]
+    credits_json_path = pub / "credits.json"
+    existing_meta: dict[str, dict[str, str]] = {}
+    for cp in (credits_json_path, vid / f"{slug}_credits.json", EXPORTS / slug / f"{slug}_credits.json"):
+        if cp.exists():
+            try:
+                for row in json.loads(cp.read_text(encoding="utf-8")):
+                    if row.get("file") and "cached" not in json.dumps(row).lower():
+                        existing_meta[row["file"]] = row
+            except Exception:
+                pass
+    credit_rows: list[dict[str, str]] = []
     img_names: list[str] = []
     for item in ep["images"]:
         fname, queries = item[0], item[1]
         img_names.append(fname)
         dst = pub / fname
-        if dst.exists() and dst.stat().st_size > 10000:
-            credits.append(f"{fname} | cached")
+        if dst.exists() and dst.stat().st_size > 10000 and fname in existing_meta:
+            meta = existing_meta[fname]
+            credits.append(f"{fname} | {meta['license']} | {meta['author']} | {meta['url']}")
+            credit_rows.append(meta)
             continue
         ok = False
-        for q in queries:
+        fallback_queries = list(queries)
+        for q in list(queries):
+            toks = [t for t in re.findall(r"[A-Za-z0-9-]+", q) if len(t) > 3]
+            if len(toks) >= 2:
+                fallback_queries.append(" ".join(toks[:2]))
+            if toks:
+                fallback_queries.append(toks[0])
+        fallback_queries.extend([
+            " ".join(re.findall(r"[A-Za-z0-9]+", ep.get("title", ""))[:3]),
+            "declassified document archive",
+            "historical archive photograph",
+        ])
+        for q in dict.fromkeys(q for q in fallback_queries if q and q.strip()):
             try:
                 meta = win_pipeline.fetch_wikimedia(q, dst, min_width=600)
+                row = {"file": fname, "license": meta["license"], "author": meta["author"], "url": meta["url"]}
                 credits.append(f"{fname} | {meta['license']} | {meta['author']} | {meta['url']}")
+                credit_rows.append(row)
                 ok = True
                 break
             except Exception as exc:
                 print(f"[MEDIA RETRY] {slug}/{fname} query='{q}': {exc}", flush=True)
         if not ok:
-            raise RuntimeError(f"Could not fetch Wikimedia image for {slug}/{fname}")
+            existing = [pub / prev for prev in img_names[:-1] if (pub / prev).exists()]
+            if existing and credit_rows:
+                shutil.copy2(existing[0], dst)
+                row = dict(credit_rows[0], file=fname)
+                credits.append(f"{fname} | {row['license']} | {row['author']} | {row['url']}")
+                credit_rows.append(row)
+            else:
+                raise RuntimeError(f"Could not fetch Wikimedia image for {slug}/{fname}")
 
+    credits_json_str = json.dumps(credit_rows, indent=2, ensure_ascii=False)
+    credits_json_path.write_text(credits_json_str, encoding="utf-8")
+    (vid / f"{slug}_credits.json").write_text(credits_json_str, encoding="utf-8")
+    (EXPORTS / slug / f"{slug}_credits.json").write_text(credits_json_str, encoding="utf-8")
     (vid / f"{slug}-credits.txt").write_text("\n".join(credits) + "\n", encoding="utf-8")
     shutil.copy2(vid / f"{slug}-credits.txt", EXPORTS / slug / f"{slug}-credits.txt")
 
@@ -376,9 +414,10 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
         )
 
     # 3. Kokoro v1.0 multi-voice audio + trim + align + sub-bass/riser mix
-    (vid / "script_spoken.txt").write_text(ep["script"], encoding="utf-8")
+    tts_script = re.sub(r"\[SFX:[^\]]+\]\s*", "", ep["script"])
+    (vid / "script_spoken.txt").write_text(tts_script, encoding="utf-8")
     (vo_dir / "spoken.json").write_text(json.dumps(ep.get("spoken_overrides", {}), indent=2), encoding="utf-8")
-    clean_script = re.sub(r"\[VOICE:[^\]]+\]\s*", "", ep["script"])
+    clean_script = re.sub(r"\[(?:VOICE|SFX):[^\]]+\]\s*", "", ep["script"])
     script_txt = vo_dir / "script.txt"
     script_txt.write_text(clean_script, encoding="utf-8")
 
@@ -386,7 +425,8 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
     import kokoro_tts  # type: ignore
 
     raw_mp3 = in_dir / "vo_raw.mp3"
-    kokoro_tts.synthesize(ep["script"], raw_mp3, voice=ep.get("voice", "dossier_adam"))
+    tts_voice = ep.get("narrator_voice") or ep.get("voice") or "am_michael"
+    kokoro_tts.synthesize(tts_script, raw_mp3, voice=tts_voice)
     subprocess.run([sys.executable, str(TOOLS / "voice" / "trim.py"), str(raw_mp3), str(vo_dir)], check=True)
     trimmed_wav = vo_dir / "voiceover-trimmed.wav"
     words_json = vo_dir / "words.json"

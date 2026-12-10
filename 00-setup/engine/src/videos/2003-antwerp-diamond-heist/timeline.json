@@ -1,0 +1,118 @@
+{
+  "duration": 43.317,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.3,
+      "text": "VAULT BREACHED",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.2,
+      "text": "ANTWERP",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 15.59,
+      "text": "DNA MATCH",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 29.46,
+      "text": "LOOT MISSING",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 23.82
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 36.82
+    }
+  },
+  "sfx": [
+    {
+      "name": "drone",
+      "t": 0.0,
+      "gain": -28,
+      "loop": true
+    },
+    {
+      "name": "subhit",
+      "t": 0.05,
+      "gain": -10
+    },
+    {
+      "name": "redaction",
+      "t": 4.2,
+      "gain": -11
+    },
+    {
+      "name": "shutter",
+      "t": 8.66,
+      "gain": -12
+    },
+    {
+      "name": "whoosh_deep",
+      "t": 9.53,
+      "gain": -11
+    },
+    {
+      "name": "paper",
+      "t": 15.59,
+      "gain": -14
+    },
+    {
+      "name": "marker",
+      "t": 21.14,
+      "gain": -12
+    },
+    {
+      "name": "shutter",
+      "t": 22.52,
+      "gain": -12
+    },
+    {
+      "name": "riser",
+      "t": 22.22,
+      "gain": -13
+    },
+    {
+      "name": "stamp",
+      "t": 23.82,
+      "gain": -8
+    },
+    {
+      "name": "string",
+      "t": 23.82,
+      "gain": -14
+    },
+    {
+      "name": "tick",
+      "t": 26.86,
+      "gain": -13
+    },
+    {
+      "name": "whip",
+      "t": 31.19,
+      "gain": -12
+    },
+    {
+      "name": "subhit",
+      "t": 36.82,
+      "gain": -9
+    }
+  ],
+  "silences": [
+    {
+      "t": 23.57,
+      "dur": 0.22
+    }
+  ]
+}

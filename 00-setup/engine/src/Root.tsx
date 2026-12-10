@@ -25,6 +25,18 @@ import tl10 from "./videos/1983-petrov-doomsday/timeline.json";
 import { NandaDeviPlutonium } from "./videos/1965-nanda-devi-plutonium/World";
 import tl_1965_nanda_devi_plutonium from "./videos/1965-nanda-devi-plutonium/timeline.json";
 
+import { PokhranSatelliteBlind } from "./videos/1998-pokhran-satellite-blind/World";
+import tl_1998_pokhran_satellite_blind from "./videos/1998-pokhran-satellite-blind/timeline.json";
+
+import { OperationGold } from "./videos/1955-operation-gold/World";
+import tl_1955_operation_gold from "./videos/1955-operation-gold/timeline.json";
+
+import { MillionYenHeist } from "./videos/1968-300-million-yen-heist/World";
+import tl_1968_300_million_yen_heist from "./videos/1968-300-million-yen-heist/timeline.json";
+
+import { AntwerpDiamondHeist } from "./videos/2003-antwerp-diamond-heist/World";
+import tl_2003_antwerp_diamond_heist from "./videos/2003-antwerp-diamond-heist/timeline.json";
+
 const EPISODES = [
   { id: "ArkhipovB59", component: ArkhipovB59, dur: tl1.duration },
   { id: "NagarwalaHeist", component: NagarwalaHeist, dur: tl2.duration },
@@ -37,6 +49,10 @@ const EPISODES = [
   { id: "MonaLisaHeist", component: MonaLisaHeist, dur: tl9.duration },
   { id: "PetrovDoomsday", component: PetrovDoomsday, dur: tl10.duration },
   { id: "NandaDeviPlutonium", component: NandaDeviPlutonium, dur: tl_1965_nanda_devi_plutonium.duration },
+  { id: "PokhranSatelliteBlind", component: PokhranSatelliteBlind, dur: tl_1998_pokhran_satellite_blind.duration },
+  { id: "OperationGold", component: OperationGold, dur: tl_1955_operation_gold.duration },
+  { id: "MillionYenHeist", component: MillionYenHeist, dur: tl_1968_300_million_yen_heist.duration },
+  { id: "AntwerpDiamondHeist", component: AntwerpDiamondHeist, dur: tl_2003_antwerp_diamond_heist.duration },
 ];
 
 export const Root: React.FC = () => (

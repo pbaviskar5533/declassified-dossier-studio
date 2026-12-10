@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "1965-nanda-devi-plutonium",
+    "title": "The Lost Plutonium Spy Device on Nanda Devi",
+    "thumb_stamp": "MISSING PLUTONIUM",
+    "voice": "dossier_uk",
+    "map_geo": "world_1960.geojson",
+    "map_cfg": {
+      "lon": 79.97,
+      "lat": 30.38,
+      "w_deg": 28,
+      "highlights": [
+        "India",
+        "China"
+      ]
+    },
+    "images": [
+      [
+        "01_hook.jpg",
+        [
+          "Nanda Devi peak Himalayas",
+          "Garhwal Himalayas mountain snow"
+        ]
+      ],
+      [
+        "02_mission.jpg",
+        [
+          "Himalayan mountaineering expedition 1960s",
+          "Nanda Devi Sanctuary Uttarakhand"
+        ]
+      ],
+      [
+        "03_device.jpg",
+        [
+          "SNAP-19 radioisotope thermoelectric generator",
+          "Plutonium-238 RTG NASA"
+        ]
+      ],
+      [
+        "04_blizzard.jpg",
+        [
+          "Himalayas glacier avalanche ridge",
+          "Rishi Ganga glacier Uttarakhand"
+        ]
+      ],
+      [
+        "05_aftermath.jpg",
+        [
+          "Ganges River headwaters Himalayas",
+          "CIA headquarters Langley seal"
+        ]
+      ]
+    ],
+    "newspaper": {
+      "headline": "CIA PUT NUCLEAR SPY DEVICES IN HIMALAYAS",
+      "date": "APRIL 13, 1978",
+      "highlight": "PLUTONIUM PACK LOST ABOVE GANGES",
+      "subhead": "125-pound listening station vanished on Nanda Devi after 1965 blizzard"
+    },
+    "stamps": [
+      [
+        "TOP SECRET",
+        "BLUE MOUNTAIN"
+      ],
+      [
+        "STILL MISSING",
+        "PLUTONIUM-238"
+      ]
+    ],
+    "stat": {
+      "value": 125,
+      "prefix": "",
+      "suffix": " LB",
+      "label": "LOST NUCLEAR SPY RIG"
+    },
+    "timeline_years": [
+      "1965",
+      "1966",
+      "1978"
+    ],
+    "script": "[VOICE:dossier_thriller] Porters fought to carry the heaviest metal backpack on a freezing climb because it radiated strange warmth. [VOICE:dossier_uk] In October nineteen sixty five, American spies and Indian mountaineers secretly scaled Nanda Devi to monitor nuclear missile tests across the Chinese border. [VOICE:dossier_adam] Their one hundred twenty five pound listening station was powered by seven capsules of radioactive plutonium. [VOICE:dossier_thriller] When a brutal blizzard struck short of the summit, the team anchored the nuclear pack to a ledge and retreated. [VOICE:dossier_female] Returning in nineteen sixty six, they found empty rock. An avalanche had swallowed the plutonium above rivers feeding the Ganges, sparking a nineteen seventy eight scandal. [VOICE:dossier_uk] The nuclear core was never recovered. Subscribe and follow for daily files.",
+    "spoken_overrides": {},
+    "director_variation": {
+      "visual_style": "NOIR_CORKBOARD",
+      "caption_style": "TYPEWRITER_BAR",
+      "beat_camera_moves": [
+        "pendulum_orbit_3d",
+        "dutch_tilt_push",
+        "whip_snap_left",
+        "crane_drop_in",
+        "micro_punch_zoom"
+      ],
+      "beat_photo_layouts": [
+        "SPLIT_INSET_DUO",
+        "DIAGONAL_PIN_CARD",
+        "HERO_FULL_BLEED",
+        "TIGHT_MACRO_CROP",
+        "ASYMMETRIC_POLAROID"
+      ],
+      "signature_vfx_sequence": [
+        "TimelineScrubber",
+        "RedPenCircle",
+        "SplitCompareReveal",
+        "RedactionReveal"
+      ],
+      "scale_range_pct": [
+        58,
+        92
+      ],
+      "anti_repetition_verified": true
+    }
+  },
+  {
+    "slug": "1998-pokhran-satellite-blind",
+    "title": "How Night Shifts Blinded Spy Satellites at Pokhran",
+    "thumb_stamp": "SATELLITES BLINDED",
+    "voice": "dossier_thriller",
+    "map_geo": "world_1994.geojson",
+    "map_cfg": {
+      "lon": 71.72,
+      "lat": 27.08,
+      "w_deg": 28,
+      "highlights": [
+        "India"
+      ]
+    },
+    "images": [
+      [
+        "01_hook.jpg",
+        [
+          "Thar Desert Rajasthan Pokhran",
+          "Reconnaissance satellite orbit illustration"
+        ]
+      ],
+      [
+        "02_satellites.jpg",
+        [
+          "KH-11 reconnaissance satellite NRO",
+          "US spy satellite Earth observation"
+        ]
+      ],
+      [
+        "03_engineers.jpg",
+        [
+          "Indian Army Corps of Engineers desert",
+          "A. P. J. Abdul Kalam portrait"
+        ]
+      ],
+      [
+        "04_detonation.jpg",
+        [
+          "Pokhran-II Shakti nuclear test crater",
+          "Rajasthan desert underground test site"
+        ]
+      ],
+      [
+        "05_inquiry.jpg",
+        [
+          "Central Intelligence Agency headquarters Langley",
+          "Atal Bihari Vajpayee 1998"
+        ]
+      ]
+    ],
+    "newspaper": {
+      "headline": "INDIA NUCLEAR TESTS STUN U.S. INTELLIGENCE",
+      "date": "MAY 16, 1998",
+      "highlight": "SATELLITES MISSED FIVE DESERT BLASTS",
+      "subhead": "CIA launches Jeremiah inquiry after night deception blinds orbital cameras"
+    },
+    "stamps": [
+      [
+        "TOP SECRET",
+        "OPERATION SHAKTI"
+      ],
+      [
+        "BLINDSIDED",
+        "5 DETONATIONS"
+      ]
+    ],
+    "stat": {
+      "value": 5,
+      "prefix": "",
+      "suffix": " BLASTS",
+      "label": "HIDDEN FROM ORBIT"
+    },
+    "timeline_years": [
+      "1995",
+      "MAY 1998",
+      "JUN 1998"
+    ],
+    "script": "[VOICE:dossier_thriller] Night shifts and camouflage netting once blinded the most advanced spy satellites in orbit. [VOICE:dossier_uk] In nineteen ninety five, American orbital cameras caught India preparing an underground nuclear test in the Rajasthan desert, forcing a sudden delay. [VOICE:dossier_adam] Three years later, Indian army engineers and disguised scientists returned to Pokhran with a daring playbook. [VOICE:dossier_female] Tracking satellite passes, they dug shafts under darkness and parked every vehicle back in its exact daytime spot so space photos showed zero change. [VOICE:dossier_thriller] On May eleventh and thirteenth, nineteen ninety eight, five underground nuclear blasts shook the desert. [VOICE:dossier_uk] Washington learned the news from television, triggering a June inquiry into a historic intelligence failure. Subscribe and follow for daily files.",
+    "spoken_overrides": {},
+    "director_variation": {
+      "visual_style": "TACTICAL_SATELLITE",
+      "caption_style": "CLASSIFIED_TERMINAL",
+      "beat_camera_moves": [
+        "micro_punch_zoom",
+        "dutch_tilt_push",
+        "pendulum_orbit_3d",
+        "whip_snap_left",
+        "rack_focus_drift"
+      ],
+      "beat_photo_layouts": [
+        "ASYMMETRIC_POLAROID",
+        "SPLIT_INSET_DUO",
+        "HERO_FULL_BLEED",
+        "DIAGONAL_PIN_CARD",
+        "TIGHT_MACRO_CROP"
+      ],
+      "signature_vfx_sequence": [
+        "TargetLockReticle",
+        "HighlighterSwipe",
+        "SplitCompareReveal",
+        "RedPenCircle"
+      ],
+      "scale_range_pct": [
+        58,
+        92
+      ],
+      "anti_repetition_verified": true
+    }
+  },
+  {
+    "slug": "1955-operation-gold",
+    "title": "The Spy Tunnel the Enemy Knew About All Along",
+    "thumb_stamp": "DECLASSIFIED MOLE",
+    "voice": "dossier_uk",
+    "map_geo": "world_1960.geojson",
+    "map_cfg": {
+      "lon": 13.405,
+      "lat": 52.52,
+      "w_deg": 24,
+      "highlights": [
+        "East Germany",
+        "West Germany"
+      ]
+    },
+    "images": [
+      [
+        "01_hook.jpg",
+        [
+          "Bundesarchiv Bild 183-37695-0003 Altglienicke Spionagetunnel",
+          "Berlin Tunnel Operation Gold CIA"
+        ]
+      ],
+      [
+        "02_berlin_radar.jpg",
+        [
+          "Berlin Tunnel Altglienicke CIA warehouse",
+          "Cold War East Berlin sector border 1955"
+        ]
+      ],
+      [
+        "03_wiretap_cables.jpg",
+        [
+          "Operation Gold Berlin tunnel wiretap cables",
+          "Cold War telephone tape recorder intelligence"
+        ]
+      ],
+      [
+        "04_george_blake.jpg",
+        [
+          "George Blake spy MI6 KGB",
+          "Allen Dulles CIA director 1950s"
+        ]
+      ],
+      [
+        "05_tunnel_discovery.jpg",
+        [
+          "Bundesarchiv Altglienicke Spionagetunnel 1956",
+          "Soviet soldiers East Berlin 1956"
+        ]
+      ]
+    ],
+    "newspaper": {
+      "headline": "SECRET ALLIED SPY TUNNEL UNCOVERED BENEATH EAST BERLIN",
+      "date": "APRIL 22, 1956",
+      "highlight": "SOVIET MOLE KNEW FROM DAY ONE",
+      "subhead": "Eleven months of tapped Red Army cables end in stunning Cold War counter-espionage twist"
+    },
+    "stamps": [
+      [
+        "OPERATION GOLD",
+        "TOP SECRET"
+      ],
+      [
+        "COMPROMISED",
+        "DOUBLE CROSS"
+      ]
+    ],
+    "stat": {
+      "value": 1476,
+      "prefix": "",
+      "suffix": " FT",
+      "label": "SECRET TUNNEL BENEATH EAST BERLIN"
+    },
+    "timeline_years": [
+      "1954",
+      "1955",
+      "1956"
+    ],
+    "script": "[VOICE:dossier_thriller] Spies dug a secret tunnel beneath an enemy capital while the enemy already held the blueprints. [VOICE:dossier_uk] In nineteen fifty four, American and British intelligence launched Operation Gold in divided Berlin, hauling out three thousand tons of dirt beneath a radar station. By nineteen fifty five, their fourteen hundred seventy six foot tunnel tapped Soviet military cables, capturing ninety thousand real communications over eleven months. [VOICE:dossier_female] The twist? A double agent named George Blake betrayed the plan before digging even began. [VOICE:dossier_uk] Yet Moscow let them listen until April nineteen fifty six to protect their mole. Subscribe and follow for daily files.",
+    "spoken_overrides": {},
+    "director_variation": {
+      "visual_style": "VAULT_BLUEPRINT",
+      "caption_style": "CLASSIFIED_TERMINAL",
+      "beat_camera_moves": [
+        "pendulum_orbit_3d",
+        "rack_focus_drift",
+        "micro_punch_zoom",
+        "crane_drop_in",
+        "whip_snap_left"
+      ],
+      "beat_photo_layouts": [
+        "ASYMMETRIC_POLAROID",
+        "HERO_FULL_BLEED",
+        "SPLIT_INSET_DUO",
+        "TIGHT_MACRO_CROP",
+        "DIAGONAL_PIN_CARD"
+      ],
+      "signature_vfx_sequence": [
+        "RedactionReveal",
+        "MagnifyingLoupe",
+        "RedPenCircle",
+        "StatCalloutCard"
+      ],
+      "scale_range_pct": [
+        58,
+        92
+      ],
+      "anti_repetition_verified": true
+    }
+  },
+  {
+    "slug": "1968-300-million-yen-heist",
+    "title": "How One Road Flare Stole 300 Million Yen in 3 Minutes",
+    "thumb_stamp": "PERFECT HEIST",
+    "voice": "dossier_adam",
+    "map_geo": "world_1960.geojson",
+    "map_cfg": {
+      "lon": 139.48,
+      "lat": 35.67,
+      "w_deg": 22,
+      "highlights": [
+        "Japan"
+      ]
+    },
+    "images": [
+      [
+        "01_hook.jpg",
+        [
+          "300 million yen robbery Tokyo police motorcycle",
+          "Japanese police motorcycle 1960s Tokyo"
+        ]
+      ],
+      [
+        "02_bank_car.jpg",
+        [
+          "Nissan Cedric 130 sedan 1968",
+          "Tokyo street traffic 1968 vintage"
+        ]
+      ],
+      [
+        "03_fuchu_prison.jpg",
+        [
+          "Fuchu prison 1989 air",
+          "Fuchu Tokyo Japan 1960s"
+        ]
+      ],
+      [
+        "04_yen_bonuses.jpg",
+        [
+          "Japanese yen 10000 banknote 1958 Shotoku Taishi",
+          "Tokyo Metropolitan Police Department 1960s"
+        ]
+      ],
+      [
+        "05_unsolved_case.jpg",
+        [
+          "300 million yen robbery suspect montage",
+          "Tokyo skyline Showa era 1968"
+        ]
+      ]
+    ],
+    "newspaper": {
+      "headline": "BOGUS MOTORCYCLE OFFICER VANISHES WITH 294 MILLION YEN",
+      "date": "DECEMBER 10, 1968",
+      "highlight": "FAKE COP VANISHES WITH FORTUNE",
+      "subhead": "Road flare ruse clears bank car near Fuchu Prison in Japan's largest unsolved cash heist"
+    },
+    "stamps": [
+      [
+        "CASE UNSOLVED",
+        "TOKYO MPD"
+      ],
+      [
+        "STATUTE EXPIRED",
+        "ZERO ARRESTS"
+      ]
+    ],
+    "stat": {
+      "value": 170000,
+      "prefix": "",
+      "suffix": "+",
+      "label": "POLICE OFFICERS IN FAILED MANHUNT"
+    },
+    "timeline_years": [
+      "1968",
+      "1975",
+      "1988"
+    ],
+    "script": "[VOICE:dossier_thriller] One smoking road flare convinced four guards to hand over a fortune without a single shot. [VOICE:dossier_adam] In December nineteen sixty eight, a bank car carrying nearly three hundred million yen in bonuses rolled through Tokyo. A man on a police motorcycle stopped them, warning dynamite lay underneath. When smoke erupted below, the terrified crew sprinted for cover. [VOICE:dossier_female] The twist? The bike was fake, the bomb was a road flare, and he vanished in three minutes. [VOICE:dossier_adam] One hundred seventy thousand officers failed to catch him. By nineteen seventy five criminal charges expired, and in nineteen eighty eight he walked free forever. Subscribe and follow for daily files.",
+    "spoken_overrides": {},
+    "director_variation": {
+      "visual_style": "ARCHIVE_NEWSPAPER",
+      "caption_style": "HIGHLIGHT_MARKER_WORD",
+      "beat_camera_moves": [
+        "micro_punch_zoom",
+        "crane_drop_in",
+        "pendulum_orbit_3d",
+        "whip_snap_left",
+        "dutch_tilt_push"
+      ],
+      "beat_photo_layouts": [
+        "DIAGONAL_PIN_CARD",
+        "SPLIT_INSET_DUO",
+        "HERO_FULL_BLEED",
+        "ASYMMETRIC_POLAROID",
+        "TIGHT_MACRO_CROP"
+      ],
+      "signature_vfx_sequence": [
+        "MagnifyingLoupe",
+        "SplitCompareReveal",
+        "TargetLockReticle",
+        "TimelineScrubber"
+      ],
+      "scale_range_pct": [
+        58,
+        92
+      ],
+      "anti_repetition_verified": true
+    }
+  },
+  {
+    "slug": "2003-antwerp-diamond-heist",
+    "title": "How a Salami Sandwich Solved the $100M Diamond Heist",
+    "thumb_stamp": "HEIST OF CENTURY",
+    "voice": "dossier_thriller",
+    "map_geo": "world_1994.geojson",
+    "map_cfg": {
+      "lon": 4.418,
+      "lat": 51.216,
+      "w_deg": 18,
+      "highlights": [
+        "Belgium"
+      ]
+    },
+    "images": [
+      [
+        "01_hook.jpg",
+        [
+          "Antwerpen Hoveniersstraat diamond district",
+          "Antwerp Diamond District street Belgium"
+        ]
+      ],
+      [
+        "02_vault_door.jpg",
+        [
+          "Bank vault combination lock steel door",
+          "Safe deposit boxes bank vault interior"
+        ]
+      ],
+      [
+        "03_diamonds.jpg",
+        [
+          "Cut and rough diamonds parcel Antwerp",
+          "Loose polished diamonds macro"
+        ]
+      ],
+      [
+        "04_forest_clue.jpg",
+        [
+          "Belgian forest roadside E19 motorway",
+          "Forensic DNA evidence bag crime lab"
+        ]
+      ],
+      [
+        "05_antwerp_court.jpg",
+        [
+          "Antwerp Courthouse Belgium Gerechtsgebouw",
+          "Antwerp city skyline Belgium"
+        ]
+      ]
+    ],
+    "newspaper": {
+      "headline": "THIEVES EMPTY 109 VAULT BOXES IN ANTWERP DIAMOND DISTRICT",
+      "date": "FEBRUARY 17, 2003",
+      "highlight": "SALAMI SANDWICH CRACKS DIAMOND HEIST",
+      "subhead": "Over $100 million in gems vanish from underground fortress before highway trash betrays mastermind"
+    },
+    "stamps": [
+      [
+        "VAULT BREACHED",
+        "ANTWERP"
+      ],
+      [
+        "DNA MATCH",
+        "LOOT MISSING"
+      ]
+    ],
+    "stat": {
+      "value": 100,
+      "prefix": "$",
+      "suffix": "M+",
+      "label": "STOLEN DIAMONDS STILL MISSING"
+    },
+    "timeline_years": [
+      "2000",
+      "2003",
+      "2005"
+    ],
+    "script": "[VOICE:dossier_thriller] A half eaten salami sandwich brought down the crew that cracked the most impenetrable diamond vault on earth. [VOICE:dossier_adam] Starting in two thousand, Leonardo Notarbartolo rented an office inside the Antwerp Diamond Center, studying its underground vault for over two years. In February two thousand three, his crew bypassed heat sensors, radar, magnetic locks, and one hundred million combinations to empty one hundred nine boxes worth over one hundred million dollars. [VOICE:dossier_female] Their fatal mistake? Dumping trash near a highway, including a half eaten salami sandwich carrying his genetic trace. [VOICE:dossier_thriller] Sentenced to ten years in two thousand five, he went to prison, yet the diamonds vanished forever. Subscribe and follow for daily files.",
+    "spoken_overrides": {},
+    "director_variation": {
+      "visual_style": "CIA_MICROFILM",
+      "caption_style": "HIGHLIGHT_MARKER_WORD",
+      "beat_camera_moves": [
+        "dutch_tilt_push",
+        "pendulum_orbit_3d",
+        "rack_focus_drift",
+        "micro_punch_zoom",
+        "crane_drop_in"
+      ],
+      "beat_photo_layouts": [
+        "TIGHT_MACRO_CROP",
+        "DIAGONAL_PIN_CARD",
+        "SPLIT_INSET_DUO",
+        "ASYMMETRIC_POLAROID",
+        "HERO_FULL_BLEED"
+      ],
+      "signature_vfx_sequence": [
+        "TargetLockReticle",
+        "StatCalloutCard",
+        "SplitCompareReveal",
+        "MagnifyingLoupe"
+      ],
+      "scale_range_pct": [
+        58,
+        92
+      ],
+      "anti_repetition_verified": true
+    }
+  }
+]

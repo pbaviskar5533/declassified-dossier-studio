@@ -1,0 +1,497 @@
+[
+ {
+  "word": "Spies",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "dug",
+  "start": 0.54,
+  "end": 0.82
+ },
+ {
+  "word": "a",
+  "start": 0.82,
+  "end": 0.86
+ },
+ {
+  "word": "secret",
+  "start": 0.86,
+  "end": 1.37
+ },
+ {
+  "word": "tunnel",
+  "start": 1.37,
+  "end": 1.74
+ },
+ {
+  "word": "beneath",
+  "start": 1.74,
+  "end": 2.12
+ },
+ {
+  "word": "an",
+  "start": 2.12,
+  "end": 2.21
+ },
+ {
+  "word": "enemy",
+  "start": 2.21,
+  "end": 2.6
+ },
+ {
+  "word": "capital",
+  "start": 2.6,
+  "end": 3.28
+ },
+ {
+  "word": "while",
+  "start": 3.28,
+  "end": 3.43
+ },
+ {
+  "word": "the",
+  "start": 3.43,
+  "end": 3.57
+ },
+ {
+  "word": "enemy",
+  "start": 3.57,
+  "end": 4.04
+ },
+ {
+  "word": "already",
+  "start": 4.04,
+  "end": 4.43
+ },
+ {
+  "word": "held",
+  "start": 4.43,
+  "end": 4.7
+ },
+ {
+  "word": "the",
+  "start": 4.7,
+  "end": 4.76
+ },
+ {
+  "word": "blueprints",
+  "start": 4.76,
+  "end": 5.5
+ },
+ {
+  "word": "In",
+  "start": 5.68,
+  "end": 5.8
+ },
+ {
+  "word": "nineteen",
+  "start": 5.8,
+  "end": 6.17
+ },
+ {
+  "word": "fifty",
+  "start": 6.17,
+  "end": 6.48
+ },
+ {
+  "word": "four",
+  "start": 6.48,
+  "end": 6.99
+ },
+ {
+  "word": "American",
+  "start": 7.13,
+  "end": 7.71
+ },
+ {
+  "word": "and",
+  "start": 7.71,
+  "end": 7.86
+ },
+ {
+  "word": "British",
+  "start": 7.86,
+  "end": 8.17
+ },
+ {
+  "word": "intelligence",
+  "start": 8.17,
+  "end": 9.04
+ },
+ {
+  "word": "launched",
+  "start": 9.04,
+  "end": 9.45
+ },
+ {
+  "word": "Operation",
+  "start": 9.45,
+  "end": 10.15
+ },
+ {
+  "word": "Gold",
+  "start": 10.15,
+  "end": 10.63
+ },
+ {
+  "word": "in",
+  "start": 10.63,
+  "end": 10.79
+ },
+ {
+  "word": "divided",
+  "start": 10.79,
+  "end": 11.34
+ },
+ {
+  "word": "Berlin",
+  "start": 11.34,
+  "end": 12.1
+ },
+ {
+  "word": "hauling",
+  "start": 12.1,
+  "end": 12.55
+ },
+ {
+  "word": "out",
+  "start": 12.55,
+  "end": 12.73
+ },
+ {
+  "word": "three",
+  "start": 12.73,
+  "end": 13.09
+ },
+ {
+  "word": "thousand",
+  "start": 13.09,
+  "end": 13.67
+ },
+ {
+  "word": "tons",
+  "start": 13.67,
+  "end": 14.09
+ },
+ {
+  "word": "of",
+  "start": 14.09,
+  "end": 14.19
+ },
+ {
+  "word": "dirt",
+  "start": 14.19,
+  "end": 14.55
+ },
+ {
+  "word": "beneath",
+  "start": 14.55,
+  "end": 14.95
+ },
+ {
+  "word": "a",
+  "start": 14.95,
+  "end": 15.0
+ },
+ {
+  "word": "radar",
+  "start": 15.0,
+  "end": 15.55
+ },
+ {
+  "word": "station",
+  "start": 15.55,
+  "end": 16.08
+ },
+ {
+  "word": "By",
+  "start": 16.18,
+  "end": 16.28
+ },
+ {
+  "word": "nineteen",
+  "start": 16.28,
+  "end": 16.66
+ },
+ {
+  "word": "fifty",
+  "start": 16.66,
+  "end": 16.96
+ },
+ {
+  "word": "five",
+  "start": 16.96,
+  "end": 17.58
+ },
+ {
+  "word": "their",
+  "start": 17.58,
+  "end": 17.7
+ },
+ {
+  "word": "fourteen",
+  "start": 17.7,
+  "end": 18.21
+ },
+ {
+  "word": "hundred",
+  "start": 18.21,
+  "end": 18.56
+ },
+ {
+  "word": "seventy",
+  "start": 18.56,
+  "end": 18.92
+ },
+ {
+  "word": "six",
+  "start": 18.92,
+  "end": 19.23
+ },
+ {
+  "word": "foot",
+  "start": 19.23,
+  "end": 19.47
+ },
+ {
+  "word": "tunnel",
+  "start": 19.47,
+  "end": 19.85
+ },
+ {
+  "word": "tapped",
+  "start": 19.85,
+  "end": 20.2
+ },
+ {
+  "word": "Soviet",
+  "start": 20.2,
+  "end": 20.75
+ },
+ {
+  "word": "military",
+  "start": 20.75,
+  "end": 21.3
+ },
+ {
+  "word": "cables",
+  "start": 21.3,
+  "end": 22.05
+ },
+ {
+  "word": "capturing",
+  "start": 22.05,
+  "end": 22.65
+ },
+ {
+  "word": "ninety",
+  "start": 22.65,
+  "end": 23.02
+ },
+ {
+  "word": "thousand",
+  "start": 23.02,
+  "end": 23.59
+ },
+ {
+  "word": "real",
+  "start": 23.59,
+  "end": 23.98
+ },
+ {
+  "word": "communications",
+  "start": 23.98,
+  "end": 24.93
+ },
+ {
+  "word": "over",
+  "start": 24.93,
+  "end": 25.21
+ },
+ {
+  "word": "eleven",
+  "start": 25.21,
+  "end": 25.57
+ },
+ {
+  "word": "months",
+  "start": 25.57,
+  "end": 26.07
+ },
+ {
+  "word": "The",
+  "start": 26.23,
+  "end": 26.33
+ },
+ {
+  "word": "twist",
+  "start": 26.33,
+  "end": 27.06
+ },
+ {
+  "word": "A",
+  "start": 27.06,
+  "end": 27.12
+ },
+ {
+  "word": "double",
+  "start": 27.12,
+  "end": 27.54
+ },
+ {
+  "word": "agent",
+  "start": 27.54,
+  "end": 27.97
+ },
+ {
+  "word": "named",
+  "start": 27.97,
+  "end": 28.26
+ },
+ {
+  "word": "George",
+  "start": 28.26,
+  "end": 28.71
+ },
+ {
+  "word": "Blake",
+  "start": 28.71,
+  "end": 29.06
+ },
+ {
+  "word": "betrayed",
+  "start": 29.06,
+  "end": 29.53
+ },
+ {
+  "word": "the",
+  "start": 29.53,
+  "end": 29.6
+ },
+ {
+  "word": "plan",
+  "start": 29.6,
+  "end": 30.1
+ },
+ {
+  "word": "before",
+  "start": 30.1,
+  "end": 30.42
+ },
+ {
+  "word": "digging",
+  "start": 30.42,
+  "end": 30.84
+ },
+ {
+  "word": "even",
+  "start": 30.84,
+  "end": 31.21
+ },
+ {
+  "word": "began",
+  "start": 31.21,
+  "end": 31.8
+ },
+ {
+  "word": "Yet",
+  "start": 31.93,
+  "end": 32.09
+ },
+ {
+  "word": "Moscow",
+  "start": 32.09,
+  "end": 32.67
+ },
+ {
+  "word": "let",
+  "start": 32.67,
+  "end": 32.88
+ },
+ {
+  "word": "them",
+  "start": 32.88,
+  "end": 33.05
+ },
+ {
+  "word": "listen",
+  "start": 33.05,
+  "end": 33.43
+ },
+ {
+  "word": "until",
+  "start": 33.43,
+  "end": 33.91
+ },
+ {
+  "word": "April",
+  "start": 33.91,
+  "end": 34.24
+ },
+ {
+  "word": "nineteen",
+  "start": 34.24,
+  "end": 34.65
+ },
+ {
+  "word": "fifty",
+  "start": 34.65,
+  "end": 34.97
+ },
+ {
+  "word": "six",
+  "start": 34.97,
+  "end": 35.35
+ },
+ {
+  "word": "to",
+  "start": 35.35,
+  "end": 35.45
+ },
+ {
+  "word": "protect",
+  "start": 35.45,
+  "end": 35.86
+ },
+ {
+  "word": "their",
+  "start": 35.86,
+  "end": 36.03
+ },
+ {
+  "word": "mole",
+  "start": 36.03,
+  "end": 36.53
+ },
+ {
+  "word": "Subscribe",
+  "start": 36.7,
+  "end": 37.48
+ },
+ {
+  "word": "and",
+  "start": 37.48,
+  "end": 37.62
+ },
+ {
+  "word": "follow",
+  "start": 37.62,
+  "end": 38.12
+ },
+ {
+  "word": "for",
+  "start": 38.12,
+  "end": 38.28
+ },
+ {
+  "word": "daily",
+  "start": 38.28,
+  "end": 38.61
+ },
+ {
+  "word": "files",
+  "start": 38.61,
+  "end": 39.31
+ }
+]

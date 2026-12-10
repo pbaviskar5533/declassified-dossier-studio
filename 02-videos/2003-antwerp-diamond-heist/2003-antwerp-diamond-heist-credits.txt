@@ -1,0 +1,6 @@
+=== 2003-antwerp-diamond-heist — Verified Wikimedia Commons Attribution ===
+01_hook.jpg | CC BY 4.0 | Vlaamse Gemeenschap | https://commons.wikimedia.org/wiki/File:Antwerpen_Hoveniersstraat_2-4_-_186073_-_onroerenderfgoed.jpg
+02_vault_door.jpg | CC BY-SA 4.0 | Photo by Joe Mabel | https://commons.wikimedia.org/wiki/File:University_National_Bank_building_-_door_to_safe_deposit_room_02.jpg
+03_diamonds.jpg | Public domain | R. L. Polk &amp; Co. | https://commons.wikimedia.org/wiki/File:Polk%27s_Astoria_City_and_Clatsop_County_Directory_1920-1921,_volume_X.djvu
+04_forest_clue.jpg | Public domain | Comte de Ferraris | https://commons.wikimedia.org/wiki/File:Forest_-_Abbaye_de_Forest_-_Carte_de_Ferraris.jpg
+05_antwerp_court.jpg | CC BY-SA 4.0 | Katelijn | https://commons.wikimedia.org/wiki/File:Gerechtsgebouw_Antwerpen.jpg

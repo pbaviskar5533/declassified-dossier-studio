@@ -1,0 +1,118 @@
+{
+  "duration": 39.201,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.3,
+      "text": "CASE UNSOLVED",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.2,
+      "text": "TOKYO MPD",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 14.11,
+      "text": "STATUTE EXPIRED",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 26.66,
+      "text": "ZERO ARRESTS",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 21.56
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 33.32
+    }
+  },
+  "sfx": [
+    {
+      "name": "drone",
+      "t": 0.0,
+      "gain": -28,
+      "loop": true
+    },
+    {
+      "name": "subhit",
+      "t": 0.05,
+      "gain": -10
+    },
+    {
+      "name": "redaction",
+      "t": 4.2,
+      "gain": -11
+    },
+    {
+      "name": "shutter",
+      "t": 7.84,
+      "gain": -12
+    },
+    {
+      "name": "whoosh_deep",
+      "t": 8.62,
+      "gain": -11
+    },
+    {
+      "name": "paper",
+      "t": 14.11,
+      "gain": -14
+    },
+    {
+      "name": "marker",
+      "t": 19.17,
+      "gain": -12
+    },
+    {
+      "name": "shutter",
+      "t": 20.38,
+      "gain": -12
+    },
+    {
+      "name": "riser",
+      "t": 19.96,
+      "gain": -13
+    },
+    {
+      "name": "stamp",
+      "t": 21.56,
+      "gain": -8
+    },
+    {
+      "name": "string",
+      "t": 21.56,
+      "gain": -14
+    },
+    {
+      "name": "tick",
+      "t": 24.3,
+      "gain": -13
+    },
+    {
+      "name": "whip",
+      "t": 28.22,
+      "gain": -12
+    },
+    {
+      "name": "subhit",
+      "t": 33.32,
+      "gain": -9
+    }
+  ],
+  "silences": [
+    {
+      "t": 21.31,
+      "dur": 0.22
+    }
+  ]
+}

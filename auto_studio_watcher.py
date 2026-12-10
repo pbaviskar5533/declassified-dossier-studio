@@ -67,9 +67,13 @@ def process_batch(
         raise FileNotFoundError(f"Missing {builder}. Run from inside declassified-dossier-studio repo.")
     run_cmd([sys.executable, str(builder), str(work_json), "--scale", "1", "--crf", "18"], cwd=repo_root)
 
-    # 3. Copy full 60-120 MB 1080p outputs to 01_Ready_To_Post/<slug>/
+    # 3. Copy full 60-120 MB 1080p outputs to 01_Ready_To_Post/<slug>/ and YouTube Daily Queue/
     episodes = json.loads(work_json.read_text(encoding="utf-8"))
     exports_root = repo_root / "99-exports"
+    queue_dir = ready_dir.parent.parent / "YouTube Daily Queue"
+    published_dir = ready_dir.parent.parent / "YouTube Published"
+    queue_dir.mkdir(parents=True, exist_ok=True)
+    published_dir.mkdir(parents=True, exist_ok=True)
     rendered_dirs = []
 
     for idx, ep in enumerate(episodes):
@@ -84,7 +88,9 @@ def process_batch(
         for item in src_dir.iterdir():
             if item.is_file():
                 shutil.copy2(item, dst_dir / item.name)
-        print(f"[OK] Synced full-HD 1080p package to {dst_dir}")
+                if item.suffix.lower() in (".mp4", ".jpg", ".json") or item.name.endswith("-credits.txt"):
+                    shutil.copy2(item, queue_dir / item.name)
+        print(f"[OK] Synced full-HD 1080p package to {dst_dir} and {queue_dir}")
         rendered_dirs.append((idx, slug, dst_dir, ep))
 
     # Optional rclone push for headless PCs without Google Drive for Desktop
@@ -115,6 +121,11 @@ def process_batch(
                 "--slot-index", str(slot_idx),
                 "--publish-mode", publish_mode,
             ], cwd=repo_root)
+            for fname in (mp4s[0].name, f"{slug}_thumb.jpg"):
+                q_item = queue_dir / fname
+                if q_item.exists():
+                    shutil.move(str(q_item), str(published_dir / fname))
+                    print(f"[OK] Moved {fname} -> {published_dir}")
 
 
 def main() -> None:

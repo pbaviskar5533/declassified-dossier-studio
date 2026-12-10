@@ -1,6 +1,6 @@
 === 1965-nanda-devi-plutonium — Verified Wikimedia Commons Attribution ===
-01_hook.jpg | cached
-02_mission.jpg | cached
-03_device.jpg | cached
-04_blizzard.jpg | cached
-05_aftermath.jpg | cached
+01_hook.jpg | CC BY-SA 4.0 | Ashutosh Mohan | https://commons.wikimedia.org/wiki/File:Nanda_Devi_Peak.jpg
+02_mission.jpg | CC BY-SA 2.5 | Spireguy | https://commons.wikimedia.org/wiki/File:Nanda-region-map-annotated.jpg
+03_device.jpg | Public domain | U.S. Federal Government | https://commons.wikimedia.org/wiki/File:SNAP19_RTG_Labeled_Cutaway_(English).jpg
+04_blizzard.jpg | Public domain | Waddell, L. A. (Laurence Austine), 1854-1938 | https://commons.wikimedia.org/wiki/File:Among_the_Himalayas.djvu
+05_aftermath.jpg | CC BY-SA 3.0 | Fowler&amp;fowler«Talk» | https://commons.wikimedia.org/wiki/File:Upper_headwaters_Ganges.jpg

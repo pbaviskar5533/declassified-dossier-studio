@@ -18,6 +18,8 @@ One-time setup:
 import argparse
 import datetime as dt
 import json
+import re
+import subprocess
 from pathlib import Path
 
 from google.auth.transport.requests import Request
@@ -59,26 +61,117 @@ def compute_publish_at_iso(slot_index: int) -> str:
     return target.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def build_metadata(batch_json: Path, slug: str, ep_dir: Path) -> tuple[str, str, list[str]]:
+def _load_real_credits(ep_dir: Path, slug: str) -> list[str]:
+    candidates = [
+        ep_dir / f"{slug}_credits.json",
+        Path("99-exports") / slug / f"{slug}_credits.json",
+        Path("02-videos") / slug / f"{slug}_credits.json",
+        Path("00-setup/engine/public") / slug / "credits.json",
+    ]
+    for cpath in candidates:
+        if cpath.exists():
+            try:
+                rows = json.loads(cpath.read_text(encoding="utf-8"))
+                out = []
+                for r in rows:
+                    author = str(r.get("author", "Wikimedia Commons contributor")).strip()
+                    lic = str(r.get("license", "Public Domain / CC")).strip()
+                    url = str(r.get("url", "https://commons.wikimedia.org")).strip()
+                    fname = str(r.get("file", "")).strip()
+                    if "cached" in (author + lic + url).lower():
+                        continue
+                    out.append(f"- {fname}: {author} ({lic}) — {url}")
+                if out:
+                    return out
+            except Exception:
+                pass
+
+    txt_candidates = list(ep_dir.glob("*credits*.txt")) + [
+        Path("99-exports") / slug / f"{slug}-credits.txt",
+        Path("02-videos") / slug / f"{slug}-credits.txt",
+    ]
+    for tpath in txt_candidates:
+        if tpath.exists():
+            raw = tpath.read_text(encoding="utf-8")
+            if "cached" in raw.lower():
+                continue
+            lines = [ln.strip() for ln in raw.splitlines() if "|" in ln and not ln.startswith("===")]
+            if lines:
+                return [f"- {ln}" for ln in lines]
+    return []
+
+
+def build_metadata(batch_json: Path, slug: str, ep_dir: Path, slot_index: int = 0) -> tuple[str, str, list[str]]:
     title = slug.replace("-", " ").title() + " #Shorts"
-    desc = "Declassified true-story archive. Subscribe for daily dossiers.\n\n#Shorts #History #Declassified"
-    tags = ["Shorts", "Declassified", "History", "TrueStory", "Documentary"]
+    tags = ["Shorts", "Declassified", "History", "UntoldHistory", "Documentary", "Mystery", "RedactedDossier"]
+    ep: dict = {}
 
     if batch_json.exists():
         episodes = json.loads(batch_json.read_text(encoding="utf-8"))
-        for ep in episodes:
-            if ep.get("slug") == slug:
+        for idx, item in enumerate(episodes):
+            if item.get("slug") == slug:
+                ep = item
+                slot_index = idx
                 raw_title = ep.get("title") or ep.get("youtube_title") or title
-                title = (raw_title[:90] + " #Shorts") if "#Shorts" not in raw_title else raw_title[:100]
+                title = (raw_title[:88] + " #Shorts") if "#Shorts" not in raw_title else raw_title[:100]
                 if ep.get("tags"):
-                    tags = list(dict.fromkeys(ep["tags"] + ["Shorts"]))[:15]
+                    tags = list(dict.fromkeys(ep["tags"] + ["Shorts", "RedactedDossier"]))[:15]
                 break
 
-    meta_txts = list(ep_dir.glob("*Metadata*.txt")) + list(ep_dir.glob("*credits*.txt"))
-    if meta_txts:
-        desc = meta_txts[0].read_text(encoding="utf-8")[:4800]
+    raw_script = re.sub(r"\[(?:VOICE|SFX):[^\]]+\]\s*", "", str(ep.get("script", ""))).strip()
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", raw_script) if s.strip() and "subscribe" not in s.lower()]
+    hook_line = sentences[0] if sentences else f"Inside the classified file on {ep.get('title', slug)}."
+    body_lines = " ".join(sentences[1:5]) if len(sentences) > 1 else raw_script
+    case_name = str(ep.get("title") or slug.replace("-", " ").title())
+    case_date = str((ep.get("newspaper") or {}).get("date") or (ep.get("timeline_years") or ["DECLASSIFIED"])[0])
+    file_num = f"{slot_index + 1:02d}"
+    question = str(ep.get("comment_question") or f"Was this cover-up justified, or should the full {case_name} file have been released decades ago?")
 
-    return title, desc, tags
+    credit_lines = _load_real_credits(ep_dir, slug)
+    if not credit_lines:
+        raise RuntimeError(f"Missing real Wikimedia Commons attributions (non-cached) for {slug} in {ep_dir}")
+    credits_block = "\n".join(credit_lines)
+
+    desc = (
+        f"{hook_line} File {file_num}: {case_name} ({case_date}).\n\n"
+        f"THE DECLASSIFIED FILE:\n"
+        f"{body_lines}\n\n"
+        f"{question}\n"
+        f"--------------------------------------------------\n"
+        f"Subscribe to Redacted_Dossier on YouTube for daily declassified true stories & viral mini-documentaries.\n"
+        f"Follow on Instagram for daily Reels, case files & upcoming episodes.\n"
+        f"Comment your verdict below — what case should we investigate next?\n"
+        f"--------------------------------------------------\n\n"
+        f"ARCHIVAL CREDITS & LICENSES (Public Domain / Creative Commons):\n"
+        f"{credits_block}\n\n"
+        f"Educational historical documentary. Visuals sourced from Public Domain & Creative Commons Wikimedia Commons archives.\n\n"
+        f"#shorts #documentary #untoldhistory #history #declassified #mystery"
+    )
+    return title, desc[:4900], tags
+
+
+def validate_pre_upload(video_path: Path, description: str) -> None:
+    if not video_path.exists():
+        raise FileNotFoundError(f"Video not found: {video_path}")
+    size_mb = video_path.stat().st_size / (1024 * 1024)
+    if size_mb < 30.0:
+        raise RuntimeError(f"PRE-UPLOAD GATE FAILED: {video_path.name} is {size_mb:.2f} MB (< 30 MB floor).")
+    probe = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(video_path)],
+        text=True,
+    ).strip()
+    dims = "x".join(probe.split(",")[:2])
+    if dims != "1080x1920":
+        raise RuntimeError(f"PRE-UPLOAD GATE FAILED: {video_path.name} resolution is '{dims}', expected '1080x1920'.")
+    low = description.lower()
+    if "cached" in low:
+        raise RuntimeError("PRE-UPLOAD GATE FAILED: description contains 'cached'.")
+    if "[voice:" in low:
+        raise RuntimeError("PRE-UPLOAD GATE FAILED: description contains '[VOICE:' tag.")
+    if len(description) < 250:
+        raise RuntimeError(f"PRE-UPLOAD GATE FAILED: description too short ({len(description)} < 250 chars).")
+    if "#shorts" not in low or "ARCHIVAL CREDITS" not in description:
+        raise RuntimeError("PRE-UPLOAD GATE FAILED: description missing '#shorts' or 'ARCHIVAL CREDITS'.")
 
 
 def main() -> None:
@@ -101,7 +194,8 @@ def main() -> None:
 
     video_path = Path(args.video).resolve()
     ep_dir = Path(args.episode_dir).resolve()
-    title, description, tags = build_metadata(Path(args.batch_json), args.slug, ep_dir)
+    title, description, tags = build_metadata(Path(args.batch_json), args.slug, ep_dir, args.slot_index)
+    validate_pre_upload(video_path, description)
 
     status_block: dict = {"selfDeclaredMadeForKids": False}
     if args.publish_mode == "scheduled":
