@@ -150,9 +150,11 @@ def build_metadata(batch_json: Path, slug: str, ep_dir: Path, slot_index: int = 
     return title, desc[:4900], tags
 
 
-def validate_pre_upload(video_path: Path, description: str) -> None:
+def validate_pre_upload(video_path: Path, description: str, status_block: dict | None = None) -> None:
     if not video_path.exists():
         raise FileNotFoundError(f"Video not found: {video_path}")
+    if status_block is not None and status_block.get("selfDeclaredMadeForKids") is not False:
+        raise RuntimeError("PRE-UPLOAD GATE FAILED: selfDeclaredMadeForKids must be False.")
     size_mb = video_path.stat().st_size / (1024 * 1024)
     if size_mb < 30.0:
         raise RuntimeError(f"PRE-UPLOAD GATE FAILED: {video_path.name} is {size_mb:.2f} MB (< 30 MB floor).")
@@ -195,14 +197,13 @@ def main() -> None:
     video_path = Path(args.video).resolve()
     ep_dir = Path(args.episode_dir).resolve()
     title, description, tags = build_metadata(Path(args.batch_json), args.slug, ep_dir, args.slot_index)
-    validate_pre_upload(video_path, description)
-
     status_block: dict = {"selfDeclaredMadeForKids": False}
     if args.publish_mode == "scheduled":
         status_block["privacyStatus"] = "private"
         status_block["publishAt"] = compute_publish_at_iso(args.slot_index)
     else:
         status_block["privacyStatus"] = args.publish_mode
+    validate_pre_upload(video_path, description, status_block)
 
     body = {
         "snippet": {

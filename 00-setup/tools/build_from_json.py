@@ -55,32 +55,99 @@ def load_thumb_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     return ImageFont.load_default()
 
 
-def generate_thumb(slug: str, src_img: Path, stamp_text: str) -> Path:
+def _hex_to_rgb(hx: str, default: tuple[int, int, int] = (195, 32, 38)) -> tuple[int, int, int]:
+    hx = hx.strip().lstrip("#")
+    if len(hx) == 6:
+        try:
+            return (int(hx[0:2], 16), int(hx[2:4], 16), int(hx[4:6], 16))
+        except ValueError:
+            pass
+    return default
+
+
+def generate_thumb(
+    slug: str,
+    src_img: Path,
+    stamp_text: str,
+    ep: dict[str, Any] | None = None,
+    second_img: Path | None = None,
+) -> Path:
+    ep = ep or {}
+    sv3 = ep.get("style_v3") or {}
+    arch = str(sv3.get("thumb_archetype") or "REDACTED_FOLDER_STRING")
+    pal = sv3.get("palette") or {}
+    accent = _hex_to_rgb(str(pal.get("accent", "#c32026")))
+    ink = _hex_to_rgb(str(pal.get("ink", "#f8f3e8")), (248, 243, 232))
+
     img = Image.open(src_img).convert("RGB").resize((1280, 720), Image.Resampling.LANCZOS)
-    img = ImageEnhance.Contrast(img).enhance(1.18)
+    img = ImageEnhance.Contrast(img).enhance(1.20)
     img = ImageEnhance.Color(img).enhance(1.12)
+
+    if arch == "SPLIT_EVIDENCE_CONTRAST" and second_img and second_img.exists():
+        img2 = Image.open(second_img).convert("RGB").resize((640, 720), Image.Resampling.LANCZOS)
+        left = ImageEnhance.Color(img.crop((0, 0, 640, 720))).enhance(0.25)
+        img.paste(left, (0, 0))
+        img.paste(img2, (640, 0))
+    elif arch in ("MICROFILM_STRIP", "NOIR_PORTRAIT_STAT"):
+        img = ImageEnhance.Color(img).enhance(0.22)
 
     overlay = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
     odraw = ImageDraw.Draw(overlay)
-    for y in range(440, 720):
-        alpha = int(195 * ((y - 440) / 280.0))
+    for y in range(410, 720):
+        alpha = int(205 * ((y - 410) / 310.0))
         odraw.line([(0, y), (1280, y)], fill=(12, 10, 8, alpha))
-    odraw.rectangle([16, 16, 1264, 704], outline=(184, 38, 43, 210), width=6)
-    composed = Image.alpha_composite(img.convert("RGBA"), overlay)
 
+    if arch == "SPLIT_EVIDENCE_CONTRAST":
+        odraw.line([(640, 0), (640, 720)], fill=(*accent, 245), width=10)
+    elif arch == "MAGNIFYING_LOUPE_ZOOM":
+        odraw.ellipse([430, 110, 850, 530], outline=(*accent, 235), width=10)
+        odraw.line([(790, 470), (960, 640)], fill=(*accent, 235), width=16)
+    elif arch == "TORN_NEWSPAPER_HIGHLIGHT":
+        odraw.rectangle([0, 0, 1280, 88], fill=(232, 223, 200, 235))
+        odraw.rectangle([40, 110, 560, 168], fill=(255, 213, 79, 215))
+    elif arch == "MAP_TARGET_LOCK":
+        cx, cy = 640, 320
+        for r in (95, 165):
+            odraw.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(*accent, 225), width=4)
+        odraw.line([(cx - 210, cy), (cx + 210, cy)], fill=(*accent, 200), width=3)
+        odraw.line([(cx, cy - 210), (cx, cy + 210)], fill=(*accent, 200), width=3)
+    elif arch == "MICROFILM_STRIP":
+        for x in range(28, 1260, 68):
+            odraw.rectangle([x, 14, x + 36, 38], fill=(12, 10, 8, 235), outline=(*accent, 210), width=2)
+            odraw.rectangle([x, 682, x + 36, 706], fill=(12, 10, 8, 235), outline=(*accent, 210), width=2)
+    elif arch == "POLAROID_STACK":
+        odraw.rectangle([86, 48, 1194, 672], outline=(241, 233, 214, 230), width=18)
+    else:
+        odraw.rectangle([16, 16, 1264, 704], outline=(*accent, 220), width=7)
+        odraw.line([(40, 40), (1240, 180)], fill=(*accent, 200), width=4)
+
+    composed = Image.alpha_composite(img.convert("RGBA"), overlay)
     draw = ImageDraw.Draw(composed)
-    font = load_thumb_font(92)
-    bbox = draw.textbbox((0, 0), stamp_text.upper(), font=font)
+
+    stat_raw = ep.get("stat") or {}
+    if arch == "NOIR_PORTRAIT_STAT" and isinstance(stat_raw, dict) and "value" in stat_raw:
+        stat_txt = f"{stat_raw.get('prefix', '')}{stat_raw.get('value', '')}{stat_raw.get('suffix', '')}".strip()
+        sfont = load_thumb_font(124)
+        draw.text((54, 46), stat_txt, font=sfont, fill=(*accent, 255))
+
+    font = load_thumb_font(88)
+    label = stamp_text.upper()
+    bbox = draw.textbbox((0, 0), label, font=font)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    pad_x, pad_y = 34, 20
+    pad_x, pad_y = 32, 18
     box_w, box_h = tw + pad_x * 2, th + pad_y * 2
-    bx, by = (1280 - box_w) // 2, 720 - box_h - 48
+    if arch in ("TORN_NEWSPAPER_HIGHLIGHT", "POLAROID_STACK"):
+        bx, by = 52, 720 - box_h - 52
+    elif arch == "MAP_TARGET_LOCK":
+        bx, by = 1280 - box_w - 52, 720 - box_h - 52
+    else:
+        bx, by = (1280 - box_w) // 2, 720 - box_h - 48
 
     badge = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
     bdraw = ImageDraw.Draw(badge)
-    bdraw.rounded_rectangle([bx - 4, by - 4, bx + box_w + 4, by + box_h + 4], radius=12, fill=(10, 8, 6, 235))
-    bdraw.rounded_rectangle([bx, by, bx + box_w, by + box_h], radius=10, fill=(195, 32, 38, 248), outline=(241, 233, 214, 240), width=4)
-    bdraw.text((bx + pad_x, by + pad_y - 6), stamp_text.upper(), font=font, fill=(248, 243, 232, 255))
+    bdraw.rounded_rectangle([bx - 4, by - 4, bx + box_w + 4, by + box_h + 4], radius=12, fill=(10, 8, 6, 238))
+    bdraw.rounded_rectangle([bx, by, bx + box_w, by + box_h], radius=10, fill=(*accent, 248), outline=(*ink, 240), width=4)
+    bdraw.text((bx + pad_x, by + pad_y - 6), label, font=font, fill=(*ink, 255))
 
     final_img = Image.alpha_composite(composed, badge).convert("RGB")
     out_path = EXPORTS / slug / f"{slug}_thumb.jpg"
@@ -473,8 +540,18 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
     if not (sfx_dir / "marker.wav").exists():
         subprocess.run([sys.executable, str(TOOLS / "make_sfx_dossier.py"), str(sfx_dir)], check=True)
     subprocess.run([sys.executable, str(TOOLS / "mix.py"), str(eng_vid / "timeline.json"), str(trimmed_wav), str(sfx_dir), str(pub / "mix.wav")], check=True)
+    master_wav = pub / "mix_master.wav"
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-v", "error", "-i", str(pub / "mix.wav"),
+            "-af", "highpass=f=75,equalizer=f=180:t=q:w=1.2:g=2.2,equalizer=f=3200:t=q:w=1.5:g=1.6,loudnorm=I=-14:TP=-1.5:LRA=9",
+            "-ar", "48000", "-ac", "1", str(master_wav),
+        ],
+        check=True,
+    )
+    shutil.move(str(master_wav), str(pub / "mix.wav"))
 
-    # 4. 2.5D AI foreground cutouts (rembg, 0 API cost) + Write World.tsx & register in Root.tsx
+    # 4. 2.5D AI foreground cutouts (rembg -m u2net, Apache-2.0, 0 API cost) + Write World.tsx & register in Root.tsx
     fg_map: dict[str, str] = {}
     for hero_name in (img_names[0], img_names[2] if len(img_names) > 2 else img_names[0]):
         fg_name = f"{Path(hero_name).stem}_fg.png"
@@ -483,8 +560,9 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
     write_world_tsx(ep, comp_name, img_names, fg_map)
     register_in_root_tsx(slug, comp_name)
 
-    # 5. Thumbnail
-    thumb_path = generate_thumb(slug, pub / img_names[0], ep.get("thumb_stamp", "DECLASSIFIED"))
+    # 5. Dynamic 8-Archetype Thumbnail
+    second_img = (pub / img_names[1]) if len(img_names) > 1 else None
+    thumb_path = generate_thumb(slug, pub / img_names[0], ep.get("thumb_stamp", "DECLASSIFIED"), ep=ep, second_img=second_img)
     return {"slug": slug, "comp": f"{comp_name}9x16", "duration": round(dur, 2), "thumb": str(thumb_path)}
 
 

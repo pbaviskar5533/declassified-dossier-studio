@@ -1,0 +1,8 @@
+# Redacted_Dossier — Reference Editing Inspirations (Timestamped Notes)
+
+Add timestamped pacing, transition, hook, and sound-design notes from reference documentaries here:
+
+- [00:00-00:03] Frame-0 high-contrast evidence drop + instant micro-punch zoom + subhit SFX
+- [00:08-00:12] RedactionReveal peel synced with redaction.wav before revealing classified date/number
+- [00:18-00:24] 2.5D rembg (-m u2net) subject separation + 3D perspective tilt (WorldCam3D)
+- [00:26-00:30] 0.4s micro-silence drop right before the twist/aftermath stamp

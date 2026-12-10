@@ -7,6 +7,7 @@ youtube_token.json
 
 # Runtime state & logs
 .processed_batches.json
+.style_history.json
 logs/
 *.log
 

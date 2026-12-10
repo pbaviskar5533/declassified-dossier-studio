@@ -51,13 +51,21 @@ def process_batch(
 ) -> None:
     print(f"\n=== Processing New Daily Batch: {batch_json.name} ===")
 
-    # 1. Copy batch locally and apply v2.5 Anti-Repetition Director Presets
+    # 1. Copy batch locally, enforce anti-factory cap (max 5/day), and apply v2.5 + v3.0 styles
     work_json = repo_root / "00-setup" / batch_json.name
-    shutil.copy2(batch_json, work_json)
+    raw_eps = json.loads(batch_json.read_text(encoding="utf-8"))
+    if isinstance(raw_eps, list) and len(raw_eps) > 5:
+        print(f"[ANTI-FACTORY CAP] Trimming {len(raw_eps)} episodes -> 5/day max for channel safety.")
+        raw_eps = raw_eps[:5]
+    work_json.write_text(json.dumps(raw_eps, indent=2, ensure_ascii=False), encoding="utf-8")
 
     variation_script = repo_root / "00-setup" / "director_variation_v25.py"
     if variation_script.exists():
         run_cmd([sys.executable, str(variation_script), str(work_json)], cwd=repo_root)
+
+    style_v3_script = repo_root / "00-setup" / "style_generator_v3.py"
+    if style_v3_script.exists():
+        run_cmd([sys.executable, str(style_v3_script), str(work_json)], cwd=repo_root)
 
     # 2. Run local studio builder at FULL NATIVE 1080x1920 (CRF 18, zero downscaling)
     builder = repo_root / "00-setup" / "tools" / "build_from_json.py"
@@ -102,7 +110,17 @@ def process_batch(
             "--drive-chunk-size", "64M", "--transfers", "4",
         ])
 
-    # 4. Auto-upload & schedule to YouTube Shorts (staggered IST slots)
+    # 4. Run 9.7+/10 Critic QA Gate & Auto-upload to YouTube Shorts (staggered IST slots)
+    critic = repo_root / "critic_qa.py"
+    if critic.exists():
+        for _, slug, ep_dir, _ in rendered_dirs:
+            run_cmd([
+                sys.executable, str(critic),
+                "--slug", slug,
+                "--export-dir", str(ep_dir),
+                "--batch-json", str(work_json),
+            ], cwd=repo_root)
+
     if upload_youtube and rendered_dirs:
         uploader = repo_root / "youtube_auto_uploader.py"
         if not uploader.exists():
