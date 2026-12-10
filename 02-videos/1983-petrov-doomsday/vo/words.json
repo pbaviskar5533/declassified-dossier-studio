@@ -1,0 +1,497 @@
+[
+ {
+  "word": "At",
+  "start": 0.0,
+  "end": 0.15
+ },
+ {
+  "word": "midnight",
+  "start": 0.15,
+  "end": 0.7
+ },
+ {
+  "word": "inside",
+  "start": 0.7,
+  "end": 1.3
+ },
+ {
+  "word": "a",
+  "start": 1.3,
+  "end": 1.34
+ },
+ {
+  "word": "secret",
+  "start": 1.34,
+  "end": 1.82
+ },
+ {
+  "word": "Moscow",
+  "start": 1.82,
+  "end": 2.37
+ },
+ {
+  "word": "bunker",
+  "start": 2.37,
+  "end": 2.95
+ },
+ {
+  "word": "sirens",
+  "start": 2.95,
+  "end": 3.44
+ },
+ {
+  "word": "screamed",
+  "start": 3.44,
+  "end": 3.98
+ },
+ {
+  "word": "that",
+  "start": 3.98,
+  "end": 4.14
+ },
+ {
+  "word": "five",
+  "start": 4.14,
+  "end": 4.62
+ },
+ {
+  "word": "American",
+  "start": 4.62,
+  "end": 5.12
+ },
+ {
+  "word": "nuclear",
+  "start": 5.12,
+  "end": 5.59
+ },
+ {
+  "word": "missiles",
+  "start": 5.59,
+  "end": 6.05
+ },
+ {
+  "word": "were",
+  "start": 6.05,
+  "end": 6.16
+ },
+ {
+  "word": "flying",
+  "start": 6.16,
+  "end": 6.67
+ },
+ {
+  "word": "straight",
+  "start": 6.67,
+  "end": 7.11
+ },
+ {
+  "word": "toward",
+  "start": 7.11,
+  "end": 7.47
+ },
+ {
+  "word": "Soviet",
+  "start": 7.47,
+  "end": 7.96
+ },
+ {
+  "word": "cities",
+  "start": 7.96,
+  "end": 8.56
+ },
+ {
+  "word": "September",
+  "start": 8.65,
+  "end": 9.15
+ },
+ {
+  "word": "twenty",
+  "start": 9.15,
+  "end": 9.48
+ },
+ {
+  "word": "sixth",
+  "start": 9.48,
+  "end": 10.07
+ },
+ {
+  "word": "nineteen",
+  "start": 10.07,
+  "end": 10.47
+ },
+ {
+  "word": "eighty",
+  "start": 10.47,
+  "end": 10.72
+ },
+ {
+  "word": "three",
+  "start": 10.72,
+  "end": 11.2
+ },
+ {
+  "word": "Lieutenant",
+  "start": 11.34,
+  "end": 11.91
+ },
+ {
+  "word": "Colonel",
+  "start": 11.91,
+  "end": 12.4
+ },
+ {
+  "word": "Stanislav",
+  "start": 12.4,
+  "end": 13.15
+ },
+ {
+  "word": "Petrov",
+  "start": 13.15,
+  "end": 13.73
+ },
+ {
+  "word": "Protocol",
+  "start": 13.88,
+  "end": 14.48
+ },
+ {
+  "word": "ordered",
+  "start": 14.48,
+  "end": 14.78
+ },
+ {
+  "word": "him",
+  "start": 14.78,
+  "end": 14.95
+ },
+ {
+  "word": "to",
+  "start": 14.95,
+  "end": 15.06
+ },
+ {
+  "word": "report",
+  "start": 15.06,
+  "end": 15.57
+ },
+ {
+  "word": "an",
+  "start": 15.57,
+  "end": 15.67
+ },
+ {
+  "word": "immediate",
+  "start": 15.67,
+  "end": 16.17
+ },
+ {
+  "word": "attack",
+  "start": 16.17,
+  "end": 16.81
+ },
+ {
+  "word": "which",
+  "start": 16.81,
+  "end": 16.97
+ },
+ {
+  "word": "would",
+  "start": 16.97,
+  "end": 17.1
+ },
+ {
+  "word": "have",
+  "start": 17.1,
+  "end": 17.21
+ },
+ {
+  "word": "triggered",
+  "start": 17.21,
+  "end": 17.6
+ },
+ {
+  "word": "a",
+  "start": 17.6,
+  "end": 17.66
+ },
+ {
+  "word": "full",
+  "start": 17.66,
+  "end": 18.05
+ },
+ {
+  "word": "nuclear",
+  "start": 18.05,
+  "end": 18.61
+ },
+ {
+  "word": "retaliation",
+  "start": 18.61,
+  "end": 19.56
+ },
+ {
+  "word": "within",
+  "start": 19.56,
+  "end": 19.86
+ },
+ {
+  "word": "minutes",
+  "start": 19.86,
+  "end": 20.35
+ },
+ {
+  "word": "Yet",
+  "start": 20.49,
+  "end": 20.63
+ },
+ {
+  "word": "ground",
+  "start": 20.63,
+  "end": 21.01
+ },
+ {
+  "word": "radar",
+  "start": 21.01,
+  "end": 21.41
+ },
+ {
+  "word": "showed",
+  "start": 21.41,
+  "end": 21.72
+ },
+ {
+  "word": "zero",
+  "start": 21.72,
+  "end": 22.25
+ },
+ {
+  "word": "incoming",
+  "start": 22.25,
+  "end": 22.83
+ },
+ {
+  "word": "warheads",
+  "start": 22.83,
+  "end": 23.47
+ },
+ {
+  "word": "and",
+  "start": 23.47,
+  "end": 23.63
+ },
+ {
+  "word": "Petrov",
+  "start": 23.63,
+  "end": 24.1
+ },
+ {
+  "word": "trusted",
+  "start": 24.1,
+  "end": 24.53
+ },
+ {
+  "word": "his",
+  "start": 24.53,
+  "end": 24.68
+ },
+ {
+  "word": "gut",
+  "start": 24.68,
+  "end": 24.99
+ },
+ {
+  "word": "over",
+  "start": 24.99,
+  "end": 25.16
+ },
+ {
+  "word": "the",
+  "start": 25.16,
+  "end": 25.24
+ },
+ {
+  "word": "computer",
+  "start": 25.24,
+  "end": 25.65
+ },
+ {
+  "word": "screen",
+  "start": 25.65,
+  "end": 26.08
+ },
+ {
+  "word": "He",
+  "start": 26.2,
+  "end": 26.31
+ },
+ {
+  "word": "logged",
+  "start": 26.31,
+  "end": 26.7
+ },
+ {
+  "word": "the",
+  "start": 26.7,
+  "end": 26.84
+ },
+ {
+  "word": "alert",
+  "start": 26.84,
+  "end": 27.18
+ },
+ {
+  "word": "as",
+  "start": 27.18,
+  "end": 27.33
+ },
+ {
+  "word": "a",
+  "start": 27.33,
+  "end": 27.36
+ },
+ {
+  "word": "false",
+  "start": 27.36,
+  "end": 27.73
+ },
+ {
+  "word": "alarm",
+  "start": 27.73,
+  "end": 28.19
+ },
+ {
+  "word": "caused",
+  "start": 28.19,
+  "end": 28.63
+ },
+ {
+  "word": "by",
+  "start": 28.63,
+  "end": 28.78
+ },
+ {
+  "word": "sunlight",
+  "start": 28.78,
+  "end": 29.32
+ },
+ {
+  "word": "bouncing",
+  "start": 29.32,
+  "end": 29.84
+ },
+ {
+  "word": "off",
+  "start": 29.84,
+  "end": 30.04
+ },
+ {
+  "word": "high",
+  "start": 30.04,
+  "end": 30.4
+ },
+ {
+  "word": "altitude",
+  "start": 30.4,
+  "end": 30.96
+ },
+ {
+  "word": "clouds",
+  "start": 30.96,
+  "end": 31.48
+ },
+ {
+  "word": "above",
+  "start": 31.48,
+  "end": 31.71
+ },
+ {
+  "word": "Montana",
+  "start": 31.71,
+  "end": 32.38
+ },
+ {
+  "word": "Would",
+  "start": 32.54,
+  "end": 32.66
+ },
+ {
+  "word": "you",
+  "start": 32.66,
+  "end": 32.77
+ },
+ {
+  "word": "have",
+  "start": 32.77,
+  "end": 32.86
+ },
+ {
+  "word": "bet",
+  "start": 32.86,
+  "end": 33.13
+ },
+ {
+  "word": "every",
+  "start": 33.13,
+  "end": 33.4
+ },
+ {
+  "word": "human",
+  "start": 33.4,
+  "end": 33.73
+ },
+ {
+  "word": "life",
+  "start": 33.73,
+  "end": 34.04
+ },
+ {
+  "word": "on",
+  "start": 34.04,
+  "end": 34.15
+ },
+ {
+  "word": "a",
+  "start": 34.15,
+  "end": 34.19
+ },
+ {
+  "word": "hunch",
+  "start": 34.19,
+  "end": 34.6
+ },
+ {
+  "word": "Subscribe",
+  "start": 34.72,
+  "end": 35.41
+ },
+ {
+  "word": "and",
+  "start": 35.41,
+  "end": 35.54
+ },
+ {
+  "word": "follow",
+  "start": 35.54,
+  "end": 36.0
+ },
+ {
+  "word": "for",
+  "start": 36.0,
+  "end": 36.15
+ },
+ {
+  "word": "more",
+  "start": 36.15,
+  "end": 36.36
+ },
+ {
+  "word": "declassified",
+  "start": 36.36,
+  "end": 37.14
+ },
+ {
+  "word": "files",
+  "start": 37.14,
+  "end": 37.78
+ }
+]

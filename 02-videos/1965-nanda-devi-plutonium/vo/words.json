@@ -1,0 +1,572 @@
+[
+ {
+  "word": "Porters",
+  "start": 0.0,
+  "end": 0.44
+ },
+ {
+  "word": "fought",
+  "start": 0.44,
+  "end": 0.71
+ },
+ {
+  "word": "to",
+  "start": 0.71,
+  "end": 0.82
+ },
+ {
+  "word": "carry",
+  "start": 0.82,
+  "end": 1.21
+ },
+ {
+  "word": "the",
+  "start": 1.21,
+  "end": 1.29
+ },
+ {
+  "word": "heaviest",
+  "start": 1.29,
+  "end": 1.85
+ },
+ {
+  "word": "metal",
+  "start": 1.85,
+  "end": 2.19
+ },
+ {
+  "word": "backpack",
+  "start": 2.19,
+  "end": 2.75
+ },
+ {
+  "word": "on",
+  "start": 2.75,
+  "end": 2.9
+ },
+ {
+  "word": "a",
+  "start": 2.9,
+  "end": 2.94
+ },
+ {
+  "word": "freezing",
+  "start": 2.94,
+  "end": 3.47
+ },
+ {
+  "word": "climb",
+  "start": 3.47,
+  "end": 4.01
+ },
+ {
+  "word": "because",
+  "start": 4.01,
+  "end": 4.29
+ },
+ {
+  "word": "it",
+  "start": 4.29,
+  "end": 4.39
+ },
+ {
+  "word": "radiated",
+  "start": 4.39,
+  "end": 5.11
+ },
+ {
+  "word": "strange",
+  "start": 5.11,
+  "end": 5.69
+ },
+ {
+  "word": "warmth",
+  "start": 5.69,
+  "end": 6.23
+ },
+ {
+  "word": "In",
+  "start": 6.33,
+  "end": 6.42
+ },
+ {
+  "word": "October",
+  "start": 6.42,
+  "end": 6.86
+ },
+ {
+  "word": "nineteen",
+  "start": 6.86,
+  "end": 7.26
+ },
+ {
+  "word": "sixty",
+  "start": 7.26,
+  "end": 7.64
+ },
+ {
+  "word": "five",
+  "start": 7.64,
+  "end": 8.13
+ },
+ {
+  "word": "American",
+  "start": 8.29,
+  "end": 8.79
+ },
+ {
+  "word": "spies",
+  "start": 8.79,
+  "end": 9.53
+ },
+ {
+  "word": "and",
+  "start": 9.53,
+  "end": 9.65
+ },
+ {
+  "word": "Indian",
+  "start": 9.65,
+  "end": 10.12
+ },
+ {
+  "word": "mountaineers",
+  "start": 10.12,
+  "end": 10.88
+ },
+ {
+  "word": "secretly",
+  "start": 11.02,
+  "end": 11.58
+ },
+ {
+  "word": "scaled",
+  "start": 11.58,
+  "end": 12.07
+ },
+ {
+  "word": "Nanda",
+  "start": 12.07,
+  "end": 12.45
+ },
+ {
+  "word": "Devi",
+  "start": 12.45,
+  "end": 12.78
+ },
+ {
+  "word": "to",
+  "start": 12.98,
+  "end": 13.06
+ },
+ {
+  "word": "monitor",
+  "start": 13.06,
+  "end": 13.51
+ },
+ {
+  "word": "nuclear",
+  "start": 13.51,
+  "end": 14.01
+ },
+ {
+  "word": "missile",
+  "start": 14.01,
+  "end": 14.48
+ },
+ {
+  "word": "tests",
+  "start": 14.48,
+  "end": 14.99
+ },
+ {
+  "word": "across",
+  "start": 15.14,
+  "end": 15.51
+ },
+ {
+  "word": "the",
+  "start": 15.51,
+  "end": 15.61
+ },
+ {
+  "word": "Chinese",
+  "start": 15.61,
+  "end": 16.16
+ },
+ {
+  "word": "border",
+  "start": 16.16,
+  "end": 16.56
+ },
+ {
+  "word": "Their",
+  "start": 16.74,
+  "end": 16.85
+ },
+ {
+  "word": "one",
+  "start": 16.85,
+  "end": 17.06
+ },
+ {
+  "word": "hundred",
+  "start": 17.06,
+  "end": 17.4
+ },
+ {
+  "word": "twenty",
+  "start": 17.4,
+  "end": 17.66
+ },
+ {
+  "word": "five",
+  "start": 17.66,
+  "end": 18.04
+ },
+ {
+  "word": "pound",
+  "start": 18.04,
+  "end": 18.47
+ },
+ {
+  "word": "listening",
+  "start": 18.47,
+  "end": 18.83
+ },
+ {
+  "word": "station",
+  "start": 18.83,
+  "end": 19.36
+ },
+ {
+  "word": "was",
+  "start": 19.49,
+  "end": 19.63
+ },
+ {
+  "word": "powered",
+  "start": 19.63,
+  "end": 20.12
+ },
+ {
+  "word": "by",
+  "start": 20.12,
+  "end": 20.29
+ },
+ {
+  "word": "seven",
+  "start": 20.29,
+  "end": 20.71
+ },
+ {
+  "word": "capsules",
+  "start": 20.71,
+  "end": 21.46
+ },
+ {
+  "word": "of",
+  "start": 21.46,
+  "end": 21.6
+ },
+ {
+  "word": "radioactive",
+  "start": 21.6,
+  "end": 22.47
+ },
+ {
+  "word": "plutonium",
+  "start": 22.47,
+  "end": 23.14
+ },
+ {
+  "word": "When",
+  "start": 23.24,
+  "end": 23.34
+ },
+ {
+  "word": "a",
+  "start": 23.34,
+  "end": 23.39
+ },
+ {
+  "word": "brutal",
+  "start": 23.39,
+  "end": 23.86
+ },
+ {
+  "word": "blizzard",
+  "start": 23.86,
+  "end": 24.29
+ },
+ {
+  "word": "struck",
+  "start": 24.29,
+  "end": 24.64
+ },
+ {
+  "word": "short",
+  "start": 24.64,
+  "end": 24.93
+ },
+ {
+  "word": "of",
+  "start": 24.93,
+  "end": 25.01
+ },
+ {
+  "word": "the",
+  "start": 25.01,
+  "end": 25.08
+ },
+ {
+  "word": "summit",
+  "start": 25.08,
+  "end": 25.6
+ },
+ {
+  "word": "the",
+  "start": 25.6,
+  "end": 25.72
+ },
+ {
+  "word": "team",
+  "start": 25.72,
+  "end": 26.11
+ },
+ {
+  "word": "anchored",
+  "start": 26.11,
+  "end": 26.52
+ },
+ {
+  "word": "the",
+  "start": 26.52,
+  "end": 26.58
+ },
+ {
+  "word": "nuclear",
+  "start": 26.58,
+  "end": 26.99
+ },
+ {
+  "word": "pack",
+  "start": 26.99,
+  "end": 27.33
+ },
+ {
+  "word": "to",
+  "start": 27.33,
+  "end": 27.5
+ },
+ {
+  "word": "a",
+  "start": 27.5,
+  "end": 27.53
+ },
+ {
+  "word": "ledge",
+  "start": 27.53,
+  "end": 28.05
+ },
+ {
+  "word": "and",
+  "start": 28.05,
+  "end": 28.16
+ },
+ {
+  "word": "retreated",
+  "start": 28.16,
+  "end": 28.82
+ },
+ {
+  "word": "Returning",
+  "start": 28.91,
+  "end": 29.46
+ },
+ {
+  "word": "in",
+  "start": 29.46,
+  "end": 29.55
+ },
+ {
+  "word": "nineteen",
+  "start": 29.55,
+  "end": 29.94
+ },
+ {
+  "word": "sixty",
+  "start": 29.94,
+  "end": 30.32
+ },
+ {
+  "word": "six",
+  "start": 30.32,
+  "end": 30.77
+ },
+ {
+  "word": "they",
+  "start": 30.77,
+  "end": 30.98
+ },
+ {
+  "word": "found",
+  "start": 30.98,
+  "end": 31.49
+ },
+ {
+  "word": "empty",
+  "start": 31.49,
+  "end": 31.86
+ },
+ {
+  "word": "rock",
+  "start": 31.86,
+  "end": 32.3
+ },
+ {
+  "word": "An",
+  "start": 32.49,
+  "end": 32.61
+ },
+ {
+  "word": "avalanche",
+  "start": 32.61,
+  "end": 33.21
+ },
+ {
+  "word": "had",
+  "start": 33.21,
+  "end": 33.37
+ },
+ {
+  "word": "swallowed",
+  "start": 33.37,
+  "end": 33.89
+ },
+ {
+  "word": "the",
+  "start": 33.89,
+  "end": 33.95
+ },
+ {
+  "word": "plutonium",
+  "start": 33.95,
+  "end": 34.61
+ },
+ {
+  "word": "above",
+  "start": 34.61,
+  "end": 34.89
+ },
+ {
+  "word": "rivers",
+  "start": 34.89,
+  "end": 35.37
+ },
+ {
+  "word": "feeding",
+  "start": 35.37,
+  "end": 35.66
+ },
+ {
+  "word": "the",
+  "start": 35.66,
+  "end": 35.73
+ },
+ {
+  "word": "Ganges",
+  "start": 35.73,
+  "end": 36.5
+ },
+ {
+  "word": "sparking",
+  "start": 36.5,
+  "end": 37.03
+ },
+ {
+  "word": "a",
+  "start": 37.03,
+  "end": 37.07
+ },
+ {
+  "word": "nineteen",
+  "start": 37.07,
+  "end": 37.49
+ },
+ {
+  "word": "seventy",
+  "start": 37.49,
+  "end": 37.93
+ },
+ {
+  "word": "eight",
+  "start": 37.93,
+  "end": 38.15
+ },
+ {
+  "word": "scandal",
+  "start": 38.15,
+  "end": 38.67
+ },
+ {
+  "word": "The",
+  "start": 38.77,
+  "end": 38.84
+ },
+ {
+  "word": "nuclear",
+  "start": 38.84,
+  "end": 39.27
+ },
+ {
+  "word": "core",
+  "start": 39.27,
+  "end": 39.65
+ },
+ {
+  "word": "was",
+  "start": 39.8,
+  "end": 39.96
+ },
+ {
+  "word": "never",
+  "start": 39.96,
+  "end": 40.29
+ },
+ {
+  "word": "recovered",
+  "start": 40.29,
+  "end": 40.84
+ },
+ {
+  "word": "Subscribe",
+  "start": 40.99,
+  "end": 41.69
+ },
+ {
+  "word": "and",
+  "start": 41.69,
+  "end": 41.86
+ },
+ {
+  "word": "follow",
+  "start": 41.86,
+  "end": 42.34
+ },
+ {
+  "word": "for",
+  "start": 42.34,
+  "end": 42.47
+ },
+ {
+  "word": "daily",
+  "start": 42.47,
+  "end": 42.82
+ },
+ {
+  "word": "files",
+  "start": 42.82,
+  "end": 43.52
+ }
+]

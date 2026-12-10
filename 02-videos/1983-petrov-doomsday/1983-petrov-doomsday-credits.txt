@@ -1,0 +1,6 @@
+=== 1983-petrov-doomsday — Verified Wikimedia Commons Attribution ===
+01_petrov.jpg | Public domain | User:Brandmeister (Togrul Safarov) | https://commons.wikimedia.org/wiki/File:Stanislav_Petrov_memorial_stone.jpg
+02_radar_bunker.jpg | Public domain | Unknown | https://commons.wikimedia.org/wiki/File:Cheyenne_Mountain_NORAD_entrance_1968.jpg
+03_icbm_launch.jpg | Public domain | Stephen DeLoriea | https://commons.wikimedia.org/wiki/File:Minuteman_III_Launch_(2000550566).jpg
+04_moscow_1983.jpg | CC BY-SA 4.0 | Diego Delso | https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg
+05_satellite.jpg | CC BY-SA 4.0 | Pierre André Leclercq | https://commons.wikimedia.org/wiki/File:TYCHE_(cargo)_ENI_1821416.jpg

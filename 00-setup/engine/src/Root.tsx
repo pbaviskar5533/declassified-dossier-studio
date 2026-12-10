@@ -22,6 +22,9 @@ import tl9 from "./videos/1911-mona-lisa-heist/timeline.json";
 import { PetrovDoomsday } from "./videos/1983-petrov-doomsday/World";
 import tl10 from "./videos/1983-petrov-doomsday/timeline.json";
 
+import { NandaDeviPlutonium } from "./videos/1965-nanda-devi-plutonium/World";
+import tl_1965_nanda_devi_plutonium from "./videos/1965-nanda-devi-plutonium/timeline.json";
+
 const EPISODES = [
   { id: "ArkhipovB59", component: ArkhipovB59, dur: tl1.duration },
   { id: "NagarwalaHeist", component: NagarwalaHeist, dur: tl2.duration },
@@ -33,6 +36,7 @@ const EPISODES = [
   { id: "DbCooper", component: DbCooper, dur: tl8.duration },
   { id: "MonaLisaHeist", component: MonaLisaHeist, dur: tl9.duration },
   { id: "PetrovDoomsday", component: PetrovDoomsday, dur: tl10.duration },
+  { id: "NandaDeviPlutonium", component: NandaDeviPlutonium, dur: tl_1965_nanda_devi_plutonium.duration },
 ];
 
 export const Root: React.FC = () => (

@@ -72,4 +72,18 @@ save('riser', riser)
 # sub-bass impact drop (0.8s)
 x = t(0.8); f = 34 + 90 * np.exp(-x * 22); ph = 2 * np.pi * np.cumsum(f) / SR
 save('subhit', np.sin(ph) * np.exp(-x * 4.5) + 0.35 * bp(rng.standard_normal(len(x)), 40, 450) * np.exp(-x * 16))
+# felt-tip marker swipe (highlighter sweep, 0.45s)
+x = t(0.45); env = np.sin(np.pi * np.clip(x / 0.45, 0, 1)) ** 0.7
+save('marker', bp(rng.standard_normal(len(x)), 1800, 5600) * env * (0.75 + 0.25 * np.sin(2 * np.pi * 19 * x)))
+# mechanical camera shutter click-clack (0.14s)
+x = t(0.14); c1 = bp(rng.standard_normal(len(x)), 1800, 8500) * np.exp(-x * 140)
+sh = np.zeros_like(x); off = int(0.045 * SR); sh[off:] = bp(rng.standard_normal(len(x) - off), 1400, 7000) * np.exp(-np.arange(len(x) - off) / SR * 120) * 0.7
+save('shutter', c1 + sh)
+# redaction tape peel / snap (0.32s)
+x = t(0.32); peel = bp(rng.standard_normal(len(x)), 1200, 6500) * np.sin(np.pi * x / 0.32) ** 1.2 * (0.7 + 0.3 * np.sin(2 * np.pi * 34 * x))
+snap = np.sin(2 * np.pi * 240 * x) * np.exp(-x * 45) * 0.4
+save('redaction', peel + snap)
+# deep cinematic camera whoosh (0.45s)
+x = t(0.45); f = 60 + 220 * np.sin(np.pi * x / 0.45); ph = 2 * np.pi * np.cumsum(f) / SR
+save('whoosh_deep', (0.4 * np.sin(ph) + 0.7 * bp(rng.standard_normal(len(x)), 140, 1400)) * (np.sin(np.pi * x / 0.45) ** 1.8))
 print('extra sfx ok')

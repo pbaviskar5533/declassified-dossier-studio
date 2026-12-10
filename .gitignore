@@ -1,52 +1,29 @@
-# Large media renders & generated audio (keep repo fast & under GitHub size limits)
-99-exports/**/*.mp4
-99-exports/**/*.mov
-99-exports/**/*.mkv
-*.mp4
-*.mov
-*.mkv
-*.avi
-*.wav
-*.mp3
-*.flac
+# OAuth & API secrets (NEVER commit)
+client_secret.json
+youtube_token.json
+*.env
+.env*
 
-# Dependencies & virtual environments
-node_modules/
-**/node_modules/
-.venv/
-venv/
-env/
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
 
-# Remotion / build caches
-.remotion/
-00-setup/engine/bundle_prod/
-00-setup/engine/dist/
-01-assets/models/kokoro/*.onnx
-01-assets/models/kokoro/*.bin
-00-setup/engine/build/
-00-setup/engine/.cache/
-bundle/
-
-# Local dashboard runtime & caches
-dashboard/.drive_cache.json
-dashboard/*.log
+# Runtime state & logs
+.processed_batches.json
+logs/
 *.log
 
-# Secrets, tokens & credentials (never commit)
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*credentials*.json
-*client_secret*.json
-*token*.json
 
-# OS artifacts
+# Large rendered media & build caches
+99-exports/
+*.mp4
+*.mov
+*.wav
+*.mp3
+node_modules/
+**/node_modules/
+00-setup/engine/build/
+00-setup/engine/bundle_prod/
+01-assets/models/
+dashboard/.drive_cache.json
+drive_mirror/
+__pycache__/
+*.pyc
 .DS_Store
-Thumbs.db
-desktop.ini

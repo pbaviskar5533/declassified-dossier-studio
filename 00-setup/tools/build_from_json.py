@@ -89,7 +89,56 @@ def generate_thumb(slug: str, src_img: Path, stamp_text: str) -> Path:
     return out_path
 
 
-def write_world_tsx(ep: dict[str, Any], comp_name: str, images: list[str]) -> Path:
+_REMBG_SESSION: Any = None
+
+
+def generate_fg_cutout(src_img: Path, dst_fg: Path) -> bool:
+    """Create a 2.5D foreground cutout PNG using local rembg (0 API cost). Returns True if usable."""
+    if dst_fg.exists() and dst_fg.stat().st_size > 4000:
+        return True
+    try:
+        global _REMBG_SESSION
+        from rembg import new_session, remove  # type: ignore
+        import numpy as np
+
+        if _REMBG_SESSION is None:
+            _REMBG_SESSION = new_session("u2net")
+        with Image.open(src_img) as im:
+            im_rgba = im.convert("RGBA")
+            im_rgba.thumbnail((960, 960), Image.Resampling.LANCZOS)
+            cut = remove(im_rgba, session=_REMBG_SESSION)
+        arr = np.array(cut)
+        alpha_ratio = float((arr[:, :, 3] > 28).mean())
+        if alpha_ratio < 0.05 or alpha_ratio > 0.90:
+            return False
+        cut.save(dst_fg, format="PNG", optimize=True)
+        return True
+    except Exception as exc:
+        print(f"[2.5D CUTOUT SKIP] {src_img.name}: {exc}", flush=True)
+        return False
+
+
+def extract_stat_callout(script: str, stamps: list[Any]) -> dict[str, str]:
+    """Extract the punchiest number/stat/year from the script for a Vox-style StatCallout."""
+    clean = re.sub(r"\[VOICE:[^\]]+\]\s*", "", script)
+    m_money = re.search(r"\$\s?\d+(?:[.,]\d+)?\s*(?:billion|million|thousand|[BMK])?", clean, re.IGNORECASE)
+    if m_money:
+        return {"label": "DOCUMENTED FIGURE", "valueText": m_money.group(0).upper(), "sublabel": str(stamps[0][0])}
+    m_pct = re.search(r"\b\d+(?:\.\d+)?\s*(?:percent|%)\b", clean, re.IGNORECASE)
+    if m_pct:
+        return {"label": "VERIFIED STATISTIC", "valueText": m_pct.group(0).upper(), "sublabel": str(stamps[0][0])}
+    m_num = re.search(r"\b(\d+(?:,\d{3})+|\d+\s+(?:minutes?|hours?|days?|years?|miles?|kilometers?))\b", clean, re.IGNORECASE)
+    if m_num:
+        return {"label": "CASE RECORD", "valueText": m_num.group(0).upper(), "sublabel": str(stamps[0][0])}
+    m_year = re.search(r"\b(1[89]\d{2}|20[0-2]\d)\b", clean)
+    return {
+        "label": "ARCHIVE TIMESTAMP",
+        "valueText": m_year.group(1) if m_year else "DECLASSIFIED",
+        "sublabel": str(stamps[0][0]),
+    }
+
+
+def write_world_tsx(ep: dict[str, Any], comp_name: str, images: list[str], fg_map: dict[str, str]) -> Path:
     slug = ep["slug"]
     eng_vid = ENGINE / "src" / "videos" / slug
     mc = ep.get("map_cfg", {"lon": 0.0, "lat": 20.0, "w_deg": 30.0, "highlights": []})
@@ -100,17 +149,41 @@ def write_world_tsx(ep: dict[str, Any], comp_name: str, images: list[str]) -> Pa
         "subhead": "Verified historical dossier record",
     }
     stamps = ep.get("stamps") or [["FILE", "OPEN"], ["CASE", "CLOSED"]]
+    stat_raw = ep.get("stat")
+    if isinstance(stat_raw, dict) and "value" in stat_raw:
+        stat = {
+            "value": int(stat_raw.get("value", 100)),
+            "prefix": str(stat_raw.get("prefix", "")),
+            "suffix": str(stat_raw.get("suffix", "")),
+            "label": str(stat_raw.get("label", "CASE RECORD")),
+        }
+    else:
+        ext = extract_stat_callout(ep.get("script", ""), stamps)
+        m_int = re.search(r"\d+", ext["valueText"])
+        stat = {
+            "value": int(m_int.group(0)) if m_int else 100,
+            "prefix": "$" if "$" in ext["valueText"] else "",
+            "suffix": "%" if "%" in ext["valueText"] else "",
+            "label": ext["label"],
+        }
+    timeline_years = [str(y) for y in (ep.get("timeline_years") or [])][:4]
     hl_countries = json.dumps(mc.get("highlights", []))
 
     img0, img1, img2, img3, img4 = (images + images[:5])[:5]
+    fg0_prop = f' fgSrc={{`${{SLUG}}/{fg_map[img0]}`}}' if img0 in fg_map else ""
+    fg2_prop = f' fgSrc={{`${{SLUG}}/{fg_map[img2]}`}}' if img2 in fg_map else ""
     tsx = f'''import React from "react";
 import {{ AbsoluteFill, Audio, interpolate, staticFile }} from "remotion";
 import {{ T }} from "../../styles/dossier/tokens";
 import {{
   BurnFlash, clamp, CountryFocus, DossierCaptionStrip,
   FilmLayer, Gate, K, MapBase, MapText, mapXY, NATION, NewspaperClip,
-  ParallaxCard, PulseMarker, Stamp, StringLine, TypeLabel, useSec, WorldCam, WorldDesk, pinAt,
+  PulseMarker, Stamp, StringLine,
+  TypeLabel, useSec, WorldDesk, pinAt,
 }} from "../../styles/dossier/kit";
+import {{
+  K3D, ParallaxCard25D, RedactionReveal, StatCalloutCard, TimelineScrubber, WorldCam3D,
+}} from "../../styles/dossier/kit_v2_upgrades";
 import TL from "./timeline.json";
 import WORDS from "./words.json";
 import ASP from "./aspects.json";
@@ -132,15 +205,15 @@ const P3 = {{ w: 840, a: ASP["{img2}"] ?? 1.5, keys: [{{ t: D * 0.36, x: 4160, y
 const P4 = {{ w: 820, a: ASP["{img3}"] ?? 1.5, keys: [{{ t: D * 0.52, x: 1850, y: 1960, s: 1, r: 2.2 }}] as K[] }};
 const P5 = {{ w: 780, a: ASP["{img4}"] ?? 1.5, keys: [{{ t: D * 0.72, x: 3420, y: 2180, s: 1, r: -2.0 }}] as K[] }};
 
-const CAM: K[] = [
-  {{ t: 0, x: 960, y: 540, z: 1.06, vx: 960, vy: 540, vz: 0.82 }},
-  {{ t: D * 0.16, x: 960, y: 530, z: 1.02, vx: 960, vy: 535, vz: 0.80 }},
-  {{ t: D * 0.22, x: 2550, y: 1480, z: 0.65, r: -1.6, vx: 2550, vy: 1480, vz: 0.58 }},
-  {{ t: D * 0.35, x: 3500, y: 740, z: 1.0, r: 1.0, vx: 3500, vy: 740, vz: 0.80 }},
-  {{ t: D * 0.48, x: 4160, y: 820, z: 1.02, vx: 4160, vy: 820, vz: 0.82 }},
-  {{ t: D * 0.62, x: 1850, y: 1960, z: 1.02, vx: 1850, vy: 1960, vz: 0.84 }},
-  {{ t: D * 0.80, x: 3420, y: 2180, z: 1.04, vx: 3420, vy: 2180, vz: 0.86 }},
-  {{ t: D, x: 3420, y: 2165, z: 1.09, vx: 3420, vy: 2165, vz: 0.90 }},
+const CAM: K3D[] = [
+  {{ t: 0, x: 960, y: 540, z: 1.08, rx: 1.8, ry: -1.8, vx: 960, vy: 540, vz: 0.84 }},
+  {{ t: D * 0.16, x: 960, y: 530, z: 1.02, rx: 0, ry: 0, vx: 960, vy: 535, vz: 0.80 }},
+  {{ t: D * 0.22, x: 2550, y: 1480, z: 0.65, r: -1.6, rx: -2.0, ry: 2.0, vx: 2550, vy: 1480, vz: 0.58 }},
+  {{ t: D * 0.35, x: 3500, y: 740, z: 1.0, r: 1.0, rx: 1.2, ry: -1.4, vx: 3500, vy: 740, vz: 0.80 }},
+  {{ t: D * 0.48, x: 4160, y: 820, z: 1.02, rx: 0, ry: 1.5, vx: 4160, vy: 820, vz: 0.82 }},
+  {{ t: D * 0.62, x: 1850, y: 1960, z: 1.02, rx: -1.4, ry: -1.2, vx: 1850, vy: 1960, vz: 0.84 }},
+  {{ t: D * 0.80, x: 3420, y: 2180, z: 1.04, rx: 0.8, ry: 1.0, vx: 3420, vy: 2180, vz: 0.86 }},
+  {{ t: D, x: 3420, y: 2165, z: 1.09, rx: 0, ry: 0, vx: 3420, vy: 2165, vz: 0.90 }},
 ];
 
 export const {comp_name}: React.FC = () => {{
@@ -155,12 +228,12 @@ export const {comp_name}: React.FC = () => {{
   return (
     <AbsoluteFill style={{{{ background: T.color.desk }}}}>
       <Gate shakes={{[E.stamp1.t, E.stamp2.t]}}>
-        <WorldCam keys={{CAM}} vZoom={{0.78}}>
+        <WorldCam3D keys={{CAM}} vZoom={{0.78}}>
           <WorldDesk w={{5600}} h={{3400}} deskSrc={{`${{SLUG}}/desk.jpg`}} />
-          <ParallaxCard src={{`${{SLUG}}/{img0}`}} aspect={{P1.a}} w={{P1.w}} keys={{P1.keys}} t0={{0}} activeUntil={{D * 0.22}} from={{[-60, 90, 4]}}>
+          <ParallaxCard25D src={{`${{SLUG}}/{img0}`}}{fg0_prop} aspect={{P1.a}} w={{P1.w}} keys={{P1.keys}} t0={{0}} activeUntil={{D * 0.22}} from={{[-60, 90, 4]}}>
             <TypeLabel text={{E.hook_label.text}} t={{E.hook_label.t}} cps={{E.hook_label.cps}} size={{28}} style={{{{ left: -16, top: -44, background: T.color.red, color: "#f6eee0" }}}} />
-            <TypeLabel text={{E.sub_label.text}} t={{E.sub_label.t}} cps={{E.sub_label.cps}} size={{26}} style={{{{ left: -16, top: 8 }}}} />
-          </ParallaxCard>
+            <RedactionReveal text={{E.sub_label.text}} t0={{E.sub_label.t}} size={{26}} style={{{{ left: -16, top: 8 }}}} />
+          </ParallaxCard25D>
           <MapBase
             map={{MAP}} x={{M.x}} y={{M.y}} s={{M.s}} rot={{-0.6}}
             land={{() => "rgba(214,196,150,0.48)"}}
@@ -174,10 +247,10 @@ export const {comp_name}: React.FC = () => {{
               </>
             }}
           />
-          <ParallaxCard src={{`${{SLUG}}/{img1}`}} aspect={{P2.a}} w={{P2.w}} keys={{P2.keys}} t0={{D * 0.2}} activeUntil={{D * 0.4}} from={{[280, -80, 6]}} />
-          <ParallaxCard src={{`${{SLUG}}/{img2}`}} aspect={{P3.a}} w={{P3.w}} keys={{P3.keys}} t0={{D * 0.36}} activeUntil={{D * 0.56}} from={{[320, 70, -6]}}>
+          <ParallaxCard25D src={{`${{SLUG}}/{img1}`}} aspect={{P2.a}} w={{P2.w}} keys={{P2.keys}} t0={{D * 0.2}} activeUntil={{D * 0.4}} from={{[280, -80, 6]}} />
+          <ParallaxCard25D src={{`${{SLUG}}/{img2}`}}{fg2_prop} aspect={{P3.a}} w={{P3.w}} keys={{P3.keys}} t0={{D * 0.36}} activeUntil={{D * 0.56}} from={{[320, 70, -6]}}>
             <TypeLabel text={{E.mid_label.text}} t={{E.mid_label.t}} cps={{E.mid_label.cps}} size={{26}} style={{{{ left: -16, top: -42, background: T.color.red, color: "#f6eee0" }}}} />
-          </ParallaxCard>
+          </ParallaxCard25D>
           <NewspaperClip
             headline={{{json.dumps(str(news.get("headline", "")))}}}
             date={{{json.dumps(str(news.get("date", "ARCHIVE")))}}}
@@ -185,17 +258,27 @@ export const {comp_name}: React.FC = () => {{
             subhead={{{json.dumps(str(news.get("subhead", "")))}}}
             x={{2480}} y={{1920}} t0={{D * 0.48}}
           />
-          <ParallaxCard src={{`${{SLUG}}/{img3}`}} aspect={{P4.a}} w={{P4.w}} keys={{P4.keys}} t0={{D * 0.52}} activeUntil={{D * 0.74}} from={{[-200, 100, 6]}} />
-          <ParallaxCard src={{`${{SLUG}}/{img4}`}} aspect={{P5.a}} w={{P5.w}} keys={{P5.keys}} t0={{D * 0.72}} from={{[200, -70, 5]}}>
+          <ParallaxCard25D src={{`${{SLUG}}/{img3}`}} aspect={{P4.a}} w={{P4.w}} keys={{P4.keys}} t0={{D * 0.52}} activeUntil={{D * 0.74}} from={{[-200, 100, 6]}} />
+          <ParallaxCard25D src={{`${{SLUG}}/{img4}`}} aspect={{P5.a}} w={{P5.w}} keys={{P5.keys}} t0={{D * 0.72}} from={{[200, -70, 5]}}>
             <TypeLabel text={{E.end_label.text}} t={{E.end_label.t}} cps={{E.end_label.cps}} size={{26}} style={{{{ left: -16, top: -42 }}}} />
-          </ParallaxCard>
+          </ParallaxCard25D>
           <svg width={{5600}} height={{3400}} style={{{{ position: "absolute", left: 0, top: 0, overflow: "visible" }}}}>
             <StringLine a={{p4}} b={{FOCUS_PT}} t={{E.stamp1.t}} dur={{0.6}} sag={{55}} />
             <StringLine a={{p5}} b={{p4}} t={{E.stamp2.t - 0.5}} dur={{0.6}} sag={{60}} />
           </svg>
+          <StatCalloutCard
+            value={{{stat["value"]}}}
+            prefix={{{json.dumps(stat["prefix"])}}}
+            suffix={{{json.dumps(stat["suffix"])}}}
+            label={{{json.dumps(stat["label"])}}}
+            t0={{D * 0.62}}
+            x={{1850}}
+            y={{1640}}
+          />
+          {f'<TimelineScrubber years={{{json.dumps(timeline_years)}}} t0={{D * 0.74}} x={{3420}} y={{1840}} />' if len(timeline_years) >= 2 else ''}
           <Stamp text={{{json.dumps(" ".join(stamps[0]))}}} t={{E.stamp1.t}} x={{1850}} y={{2140}} size={{46}} rot={{-6}} />
           <Stamp text={{{json.dumps(" ".join(stamps[1]))}}} t={{E.stamp2.t}} x={{3420}} y={{2360}} size={{44}} rot={{-5}} />
-        </WorldCam>
+        </WorldCam3D>
       </Gate>
       <BurnFlash t={{E.stamp1.t}} dur={{0.35}} />
       <BurnFlash t={{E.stamp2.t}} dur={{0.35}} />
@@ -329,10 +412,16 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
         "sfx": [
             {"name": "drone", "t": 0.0, "gain": -28, "loop": True},
             {"name": "subhit", "t": 0.05, "gain": -10},
-            {"name": "whip", "t": round(dur * 0.22, 2), "gain": -12},
+            {"name": "redaction", "t": 4.2, "gain": -11},
+            {"name": "shutter", "t": round(dur * 0.20, 2), "gain": -12},
+            {"name": "whoosh_deep", "t": round(dur * 0.22, 2), "gain": -11},
             {"name": "paper", "t": round(dur * 0.36, 2), "gain": -14},
+            {"name": "marker", "t": round(dur * 0.48 + 0.35, 2), "gain": -12},
+            {"name": "shutter", "t": round(dur * 0.52, 2), "gain": -12},
             {"name": "riser", "t": max(0.2, round(dur * 0.55 - 1.6, 2)), "gain": -13},
             {"name": "stamp", "t": round(dur * 0.55, 2), "gain": -8},
+            {"name": "string", "t": round(dur * 0.55, 2), "gain": -14},
+            {"name": "tick", "t": round(dur * 0.62, 2), "gain": -13},
             {"name": "whip", "t": round(dur * 0.72, 2), "gain": -12},
             {"name": "subhit", "t": round(dur * 0.85, 2), "gain": -9},
         ],
@@ -341,12 +430,17 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
     (eng_vid / "timeline.json").write_text(json.dumps(tl, indent=2), encoding="utf-8")
 
     sfx_dir = ROOT / "01-assets" / "sfx" / "dossier"
-    if not (sfx_dir / "drone.wav").exists():
+    if not (sfx_dir / "marker.wav").exists():
         subprocess.run([sys.executable, str(TOOLS / "make_sfx_dossier.py"), str(sfx_dir)], check=True)
     subprocess.run([sys.executable, str(TOOLS / "mix.py"), str(eng_vid / "timeline.json"), str(trimmed_wav), str(sfx_dir), str(pub / "mix.wav")], check=True)
 
-    # 4. Write World.tsx & register in Root.tsx
-    write_world_tsx(ep, comp_name, img_names)
+    # 4. 2.5D AI foreground cutouts (rembg, 0 API cost) + Write World.tsx & register in Root.tsx
+    fg_map: dict[str, str] = {}
+    for hero_name in (img_names[0], img_names[2] if len(img_names) > 2 else img_names[0]):
+        fg_name = f"{Path(hero_name).stem}_fg.png"
+        if generate_fg_cutout(pub / hero_name, pub / fg_name):
+            fg_map[hero_name] = fg_name
+    write_world_tsx(ep, comp_name, img_names, fg_map)
     register_in_root_tsx(slug, comp_name)
 
     # 5. Thumbnail
@@ -357,6 +451,8 @@ def build_episode(ep: dict[str, Any]) -> dict[str, Any]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("json_file")
+    ap.add_argument("--scale", type=float, default=1.0, help="Remotion render scale (default 1.0 = native 1080x1920)")
+    ap.add_argument("--crf", type=int, default=18, help="H.264 CRF quality (default 18 = high quality)")
     ap.add_argument("--sync", action="store_true", help="Upload built 9x16 MP4 + thumbnail to Google Drive Queue")
     args = ap.parse_args()
 
@@ -373,9 +469,9 @@ def main() -> None:
 
     for b in built:
         out_mp4 = EXPORTS / b["slug"] / f"{b['slug']}_9x16.mp4"
-        print(f"[RENDER] {b['comp']} -> {out_mp4.name}", flush=True)
+        print(f"[RENDER] {b['comp']} -> {out_mp4.name} (scale={args.scale}, crf={args.crf})", flush=True)
         subprocess.run(
-            f'npx remotion render bundle_prod {b["comp"]} "{out_mp4}" --concurrency=4 --log=error',
+            f'npx remotion render bundle_prod {b["comp"]} "{out_mp4}" --scale={args.scale} --crf={args.crf} --image-format=jpeg --jpeg-quality=95 --concurrency=4 --log=error',
             cwd=str(ENGINE),
             shell=True,
             check=True,

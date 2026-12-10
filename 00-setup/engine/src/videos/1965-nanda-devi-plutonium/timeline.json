@@ -1,0 +1,118 @@
+{
+  "duration": 43.517,
+  "ev": {
+    "hook_label": {
+      "kind": "type",
+      "t": 0.3,
+      "text": "TOP SECRET",
+      "cps": 18,
+      "ding": true
+    },
+    "sub_label": {
+      "kind": "type",
+      "t": 4.2,
+      "text": "BLUE MOUNTAIN",
+      "cps": 18
+    },
+    "mid_label": {
+      "kind": "type",
+      "t": 15.67,
+      "text": "STILL MISSING",
+      "cps": 18
+    },
+    "end_label": {
+      "kind": "type",
+      "t": 29.59,
+      "text": "PLUTONIUM-238",
+      "cps": 18,
+      "ding": true
+    },
+    "stamp1": {
+      "kind": "stamp",
+      "t": 23.93
+    },
+    "stamp2": {
+      "kind": "stamp",
+      "t": 36.99
+    }
+  },
+  "sfx": [
+    {
+      "name": "drone",
+      "t": 0.0,
+      "gain": -28,
+      "loop": true
+    },
+    {
+      "name": "subhit",
+      "t": 0.05,
+      "gain": -10
+    },
+    {
+      "name": "redaction",
+      "t": 4.2,
+      "gain": -11
+    },
+    {
+      "name": "shutter",
+      "t": 8.7,
+      "gain": -12
+    },
+    {
+      "name": "whoosh_deep",
+      "t": 9.57,
+      "gain": -11
+    },
+    {
+      "name": "paper",
+      "t": 15.67,
+      "gain": -14
+    },
+    {
+      "name": "marker",
+      "t": 21.24,
+      "gain": -12
+    },
+    {
+      "name": "shutter",
+      "t": 22.63,
+      "gain": -12
+    },
+    {
+      "name": "riser",
+      "t": 22.33,
+      "gain": -13
+    },
+    {
+      "name": "stamp",
+      "t": 23.93,
+      "gain": -8
+    },
+    {
+      "name": "string",
+      "t": 23.93,
+      "gain": -14
+    },
+    {
+      "name": "tick",
+      "t": 26.98,
+      "gain": -13
+    },
+    {
+      "name": "whip",
+      "t": 31.33,
+      "gain": -12
+    },
+    {
+      "name": "subhit",
+      "t": 36.99,
+      "gain": -9
+    }
+  ],
+  "silences": [
+    {
+      "t": 23.68,
+      "dur": 0.22
+    }
+  ]
+}

@@ -3,13 +3,16 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import { T } from "./tokens";
 
+
 export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export const useSec = () => { const f = useCurrentFrame(); const { fps } = useVideoConfig(); return { f, fps, s: f / fps, fr: (t: number) => Math.round(t * fps) }; };
 export const ease = Easing.bezier(0.22, 1, 0.36, 1); // out-expo-ish, measured feel of slide settles
 export const easeInOut = Easing.bezier(0.65, 0, 0.35, 1);
 
+
 /** progress 0..1 between t and t+dur (seconds) */
 export const useProg = (t: number, dur: number, e = ease) => { const { s } = useSec(); return interpolate(s, [t, t + dur], [0, 1], { ...clamp, easing: e }); };
+
 
 // ---------- background ----------
 export const Desk: React.FC<{ drift?: number }> = ({ drift = 0 }) => {
@@ -18,6 +21,7 @@ export const Desk: React.FC<{ drift?: number }> = ({ drift = 0 }) => {
     <Img src={staticFile("desk.jpg")} style={{ width: "110%", height: "110%", position: "absolute", left: "-5%", top: "-5%", transform: `translate(${Math.sin(f / 90 + drift) * 12}px, ${Math.cos(f / 110 + drift) * 8}px)` }} />
   </AbsoluteFill>;
 };
+
 
 // ---------- film layer: grain, vignette, flicker, weave, dust ----------
 export const FilmLayer: React.FC<{ vignette?: number }> = ({ vignette = 0.85 }) => {
@@ -37,6 +41,7 @@ export const FilmLayer: React.FC<{ vignette?: number }> = ({ vignette = 0.85 }) 
   </AbsoluteFill>;
 };
 
+
 /** gate weave + optional shake impulses; wrap whole frame content */
 export const Gate: React.FC<{ shakes?: number[]; children: React.ReactNode }> = ({ shakes = [], children }) => {
   const { f, s } = useSec();
@@ -44,6 +49,7 @@ export const Gate: React.FC<{ shakes?: number[]; children: React.ReactNode }> = 
   for (const t of shakes) { const k = interpolate(s, [t, t + 0.45], [1, 0], clamp); if (s >= t && k > 0) { dx += Math.sin(f * 2.1) * 14 * k * k; dy += Math.cos(f * 2.7) * 10 * k * k; } }
   return <AbsoluteFill style={{ transform: `translate(${dx}px, ${dy}px)` }}>{children}</AbsoluteFill>;
 };
+
 
 /** camera rig: push/pan between keyframes (seconds) */
 export const Cam: React.FC<{ keys: { t: number; x: number; y: number; z: number; r?: number }[]; children: React.ReactNode }> = ({ keys, children }) => {
@@ -53,6 +59,7 @@ export const Cam: React.FC<{ keys: { t: number; x: number; y: number; z: number;
     <div style={{ position: "absolute", left: 0, top: 0 }}>{children}</div>
   </AbsoluteFill>;
 };
+
 
 // ---------- scene shell: visible only in [a,b) with an entrance/exit transform ----------
 export type Tr = "slideUp" | "whipLeft" | "flash" | "shutter" | "none";
@@ -73,6 +80,7 @@ export const BurnFlash: React.FC<{ t: number; dur?: number; color?: string }> = 
 };
 export const Shutter: React.FC<{ t: number }> = ({ t }) => { const { s } = useSec(); return s >= t - 0.07 && s < t + 0.03 ? <AbsoluteFill style={{ background: "#000" }} /> : null; };
 
+
 // ---------- archival print ----------
 export const Print: React.FC<{ src: string; x: number; y: number; w: number; rot: number; t: number; from?: [number, number, number]; pin?: boolean; children?: React.ReactNode; aspect: number }> =
   ({ src, x, y, w, rot, t, from = [0, 900, 14], pin = true, aspect, children }) => {
@@ -91,15 +99,17 @@ export const Print: React.FC<{ src: string; x: number; y: number; w: number; rot
   };
 export const Pin: React.FC<{ x: number; y: number }> = ({ x, y }) => <div style={{ position: "absolute", left: x - T.shape.pin, top: y - T.shape.pin, width: T.shape.pin * 2, height: T.shape.pin * 2, borderRadius: "50%", background: `radial-gradient(circle at 35% 35%, #e0605a, ${T.color.red} 55%, #5a0f12)`, boxShadow: "2px 4px 5px rgba(0,0,0,0.55)" }} />;
 
+
 // ---------- typewriter label (redaction tape) ----------
 export const TypeLabel: React.FC<{ text: string; t: number; cps: number; size?: number; style?: React.CSSProperties; bar?: boolean }> = ({ text, t, cps, size = 26, style, bar = true }) => {
   const { s } = useSec(); if (s < t) return null;
   const n = Math.min(text.length, Math.floor((s - t) * cps) + 1); const done = n >= text.length;
-  const cur = !done || (s - t - text.length / cps) < 0.6 ? (Math.floor(s * 4) % 2 === 0 || !done ? "_" : " ") : "";
+  const cur = !done || (s - t - text.length / cps) < 0.6 ? (Math.floor(s * 4) % 2 === 0 || !done ? "_" : " ") : "";
   return <div style={{ position: "absolute", fontFamily: T.font.mono, fontWeight: 700, fontSize: size, letterSpacing: "0.08em", color: bar ? T.color.tapeText : T.color.ink, background: bar ? T.color.tape : "transparent", padding: bar ? `${size * 0.18}px ${size * 0.45}px` : 0, whiteSpace: "pre", lineHeight: 1.15, boxShadow: bar ? "0 2px 6px rgba(0,0,0,0.5)" : undefined, ...style }}>
     {text.slice(0, n)}<span>{cur}</span>
   </div>;
 };
+
 
 // ---------- rolling number (ticker) ----------
 export const Roll: React.FC<{ from: number; to: number; t: number; t2: number }> = ({ from, to, t, t2 }) => {
@@ -107,6 +117,7 @@ export const Roll: React.FC<{ from: number; to: number; t: number; t2: number }>
   const land = interpolate(s, [t2, t2 + 0.25], [1.08, 1], clamp);
   return <span style={{ display: "inline-block", transform: `scale(${s >= t2 ? land : 1})` }}>{v}</span>;
 };
+
 
 // ---------- red pen: wobbly ellipse, strike, arrow, border trace ----------
 export const wobblyEllipse = (cx: number, cy: number, rx: number, ry: number, seed = 1) => {
@@ -133,6 +144,7 @@ export const Arrow: React.FC<{ a: [number, number]; c: [number, number]; b: [num
   </g>;
 };
 
+
 // ---------- string between two pins (sagging thread) ----------
 export const StringLine: React.FC<{ a: [number, number]; b: [number, number]; t: number; dur: number; sag?: number }> = ({ a, b, t, dur, sag = 70 }) => {
   const p = useProg(t, dur, Easing.out(Easing.cubic)); const { s } = useSec(); if (p <= 0) return null;
@@ -143,6 +155,7 @@ export const StringLine: React.FC<{ a: [number, number]; b: [number, number]; t:
     <path d={d} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - p} fill="none" stroke={T.color.red} strokeWidth={3.2} /></g>;
 };
 
+
 // ---------- rubber stamp ----------
 export const Stamp: React.FC<{ text: string; t: number; x: number; y: number; rot?: number; size?: number }> = ({ text, t, x, y, rot = -9, size = 64 }) => {
   const { f, fr, fps } = useSec(); if (f < fr(t)) return null;
@@ -150,6 +163,7 @@ export const Stamp: React.FC<{ text: string; t: number; x: number; y: number; ro
   const sc = interpolate(p, [0, 1], [2.2, 1]); const op = interpolate(p, [0, 0.4], [0, 0.92], clamp);
   return <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${sc})`, opacity: op, border: `6px solid ${T.color.red}`, outline: `2px solid ${T.color.red}`, outlineOffset: 5, color: T.color.red, fontFamily: T.font.mono, fontWeight: 700, fontSize: size, letterSpacing: "0.12em", padding: "6px 22px", whiteSpace: "nowrap", mixBlendMode: "multiply", maskImage: "radial-gradient(circle at 30% 40%, #000 55%, rgba(0,0,0,0.75) 70%, #000 85%)" }}>{text}</div>;
 };
+
 
 // ================= ONE-WORLD SYSTEM (continuous desk, camera glides) =================
 export type K = { t: number; x: number; y: number; s?: number; r?: number; z?: number; vx?: number; vy?: number; vz?: number };
@@ -174,6 +188,7 @@ export const WorldCam: React.FC<{ keys: K[]; children: React.ReactNode; maxBlur?
 /** desk surface covering the whole world */
 export const WorldDesk: React.FC<{ w: number; h: number; deskSrc?: string }> = ({ w, h, deskSrc = "desk.jpg" }) => <div style={{ position: "absolute", left: -1800, top: -1800, width: w + 3600, height: h + 3600, background: T.color.desk }}>
   <Img src={staticFile(deskSrc)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /></div>;
+
 
 export type WordCue = { word: string; start: number; end: number };
 const POWER_WORD_RE = /^(\$?\d[\d,.]*[kmb%]?|\d+|nuke|nuclear|no|yes|secret|dead|stolen|vanished|missiles?|zero|never|five|seven|abandoned|fooled|poisoned|vetoed)$/i;
@@ -212,6 +227,7 @@ export const DossierCaptionStrip: React.FC<{ words: WordCue[] }> = ({ words }) =
   </div>;
 };
 
+
 /** 2.5D depth-parallax archival card: subtle dual-plane zoom/pan + DoF blur when inactive */
 export const ParallaxCard: React.FC<{ src: string; aspect: number; w: number; keys: K[]; t0: number; activeUntil?: number; from?: [number, number, number]; children?: React.ReactNode }> = ({ src, aspect, w, keys, t0, activeUntil, from = [0, -80, 7], children }) => {
   const { f, s, fr, fps } = useSec(); if (f < fr(t0)) return null;
@@ -233,11 +249,13 @@ export const ParallaxCard: React.FC<{ src: string; aspect: number; w: number; ke
   </div>;
 };
 
+
 /** Johnny-Harris-style archival newspaper clipping with animated highlighter marker sweep */
 export const NewspaperClip: React.FC<{ headline: string; subhead?: string; date: string; highlight: string; x: number; y: number; w?: number; rot?: number; t0: number }> = ({ headline, subhead, date, highlight, x, y, w = 720, rot = -1.6, t0 }) => {
-  const { f, fr, fps } = useSec(); if (f < fr(t0)) return null;
-  const p = spring({ frame: f - fr(t0), fps, config: T.motion.printIn });
+  const { f, fr, fps } = useSec();
   const sweep = useProg(t0 + 0.35, 0.55);
+  if (f < fr(t0)) return null;
+  const p = spring({ frame: f - fr(t0), fps, config: T.motion.printIn });
   return <div style={{ position: "absolute", left: x - w / 2, top: y - 160, width: w, transform: `rotate(${rot}deg) scale(${0.92 + 0.08 * p})`, opacity: Math.min(1, p * 2.4), background: "#e8dfc8", color: "#191510", padding: "24px 28px", boxShadow: "0 20px 50px rgba(0,0,0,0.65)", borderTop: "6px solid #191510" }}>
     <div style={{ fontFamily: T.font.mono, fontSize: 16, letterSpacing: "0.14em", borderBottom: "2px solid rgba(25,21,16,0.35)", paddingBottom: 6, marginBottom: 12, display: "flex", justifyContent: "space-between" }}>
       <span>THE ARCHIVE DISPATCH</span><span>{date}</span>
@@ -250,6 +268,7 @@ export const NewspaperClip: React.FC<{ headline: string; subhead?: string; date:
     {subhead ? <div style={{ fontFamily: T.font.serif, fontSize: 19, opacity: 0.78, marginTop: 10 }}>{subhead}</div> : null}
   </div>;
 };
+
 
 export const printBox = (w: number, aspect: number) => { const b = w * T.shape.printBorder; return { b, W: w + 2 * b, H: w / aspect + 2.3 * b }; };
 /** print in world space: keys = center x,y + scale s + rot r; drops onto the desk at t0 */
@@ -272,6 +291,7 @@ export const pinAt = (w: number, aspect: number, keys: K[], s: number): [number,
   const { b, H } = printBox(w, aspect); const sc = kf(keys, s, "s", 1), r = kf(keys, s, "r") * Math.PI / 180;
   const ox = 0, oy = (-H / 2 + b * 0.5) * sc; return [kf(keys, s, "x") + ox * Math.cos(r) - oy * Math.sin(r), kf(keys, s, "y") + ox * Math.sin(r) + oy * Math.cos(r)];
 };
+
 
 // ================= MAP STORY LAYER: country focus + cartoon war icons (draw inside a map <svg>) =================
 export const NATION = { aggressor: "168,44,40", defender: "58,108,168", ally: "64,138,84", neutral: "196,160,70" }; // fill/glow tints
@@ -338,6 +358,7 @@ export const ShipIcon: React.FC<{ x: number; y: number; t: number; size?: number
     <rect x={-8} y={-30} width={10} height={16} fill={INK} /><rect x={6} y={-26} width={10} height={12} fill={INK} /><rect x={-60} y={-6} width={30} height={5} fill={INK} transform="rotate(-8)" />
   </g>;
 };
+
 
 // ================= GENERIC MAP BASE (any era/region; data from tools/make_map.py) =================
 export type MapData = { w: number; h: number; proj: { lon0: number; latTop: number; c: number; k: number }; shapes: Record<string, string> };
