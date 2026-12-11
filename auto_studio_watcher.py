@@ -139,6 +139,14 @@ def process_batch(
                 "--slot-index", str(slot_idx),
                 "--publish-mode", publish_mode,
             ], cwd=repo_root)
+            ig_uploader = repo_root / "instagram_auto_uploader.py"
+            if ig_uploader.exists() and (repo_root / "instagram_token.json").exists():
+                run_cmd([
+                    sys.executable, str(ig_uploader),
+                    "--video", str(mp4s[0]),
+                    "--batch-json", str(work_json),
+                    "--slug", slug,
+                ], cwd=repo_root)
             for fname in (mp4s[0].name, f"{slug}_thumb.jpg"):
                 q_item = queue_dir / fname
                 if q_item.exists():

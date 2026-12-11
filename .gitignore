@@ -1,6 +1,7 @@
 # OAuth & API secrets (NEVER commit)
 client_secret.json
 youtube_token.json
+instagram_token.json
 *.env
 .env*
 
