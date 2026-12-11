@@ -111,7 +111,20 @@ def _load_real_credits(ep_dir: Path, slug: str) -> list[str]:
 
 def build_metadata(batch_json: Path, slug: str, ep_dir: Path, slot_index: int = 0) -> tuple[str, str, list[str]]:
     title = slug.replace("-", " ").title() + " #Shorts"
-    tags = ["Shorts", "Declassified", "History", "UntoldHistory", "Documentary", "Mystery", "RedactedDossier"]
+    tags = [
+        "Shorts",
+        "Declassified",
+        "History",
+        "UntoldHistory",
+        "Documentary",
+        "Mystery",
+        "RedactedDossier",
+        "TrueStory",
+        "ColdWar",
+        "HistoryFacts",
+        "MiniDocumentary",
+        "RealStory",
+    ]
     ep: dict = {}
 
     if batch_json.exists():
@@ -127,7 +140,10 @@ def build_metadata(batch_json: Path, slug: str, ep_dir: Path, slot_index: int = 
                 else:
                     title = clean_title[:58].rstrip()
                 if ep.get("tags"):
-                    tags = list(dict.fromkeys(ep["tags"] + ["Shorts", "RedactedDossier"]))[:15]
+                    tags = list(dict.fromkeys(ep["tags"] + tags))[:15]
+                else:
+                    kw = [w for w in re.findall(r"[A-Za-z0-9]+", raw_title) if len(w) > 3][:4]
+                    tags = list(dict.fromkeys(kw + tags))[:15]
                 break
 
     raw_script = re.sub(r"\[(?:VOICE|SFX):[^\]]+\]\s*", "", str(ep.get("script", ""))).strip()
@@ -225,6 +241,7 @@ def main() -> None:
             "tags": tags,
             "categoryId": "27",  # Education / Documentary
             "defaultLanguage": "en",
+            "defaultAudioLanguage": "en",
         },
         "status": status_block,
     }
