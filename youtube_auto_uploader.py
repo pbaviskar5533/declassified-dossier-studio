@@ -28,7 +28,10 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+]
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 DAILY_IST_SLOTS = [(11, 0), (14, 0), (17, 0), (20, 0), (22, 30)]
 
@@ -51,8 +54,13 @@ def get_youtube_client(client_secret: Path, token_file: Path):
     return build("youtube", "v3", credentials=creds)
 
 
-def compute_publish_at_iso(slot_index: int) -> str:
+def compute_publish_at_iso(slot_index: int, offset_hours: float | None = None) -> str:
     now_ist = dt.datetime.now(IST)
+    if offset_hours is not None and offset_hours > 0:
+        target = (now_ist + dt.timedelta(hours=offset_hours)).replace(minute=0, second=0, microsecond=0)
+        if target <= now_ist + dt.timedelta(minutes=20):
+            target += dt.timedelta(hours=1)
+        return target.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     hour, minute = DAILY_IST_SLOTS[slot_index % len(DAILY_IST_SLOTS)]
     target = now_ist.replace(hour=hour, minute=minute, second=0, microsecond=0)
     # If today's slot is less than 20 minutes away or already passed, schedule for tomorrow
@@ -186,6 +194,7 @@ def main() -> None:
     parser.add_argument("--batch-json", default="")
     parser.add_argument("--slug", default="")
     parser.add_argument("--slot-index", type=int, default=0)
+    parser.add_argument("--offset-hours", type=float, default=None, help="Schedule N hours from now (hourly stagger)")
     parser.add_argument("--publish-mode", choices=["private", "unlisted", "scheduled", "public"], default="scheduled")
     args = parser.parse_args()
 
@@ -200,7 +209,7 @@ def main() -> None:
     status_block: dict = {"selfDeclaredMadeForKids": False}
     if args.publish_mode == "scheduled":
         status_block["privacyStatus"] = "private"
-        status_block["publishAt"] = compute_publish_at_iso(args.slot_index)
+        status_block["publishAt"] = compute_publish_at_iso(args.slot_index, args.offset_hours)
     else:
         status_block["privacyStatus"] = args.publish_mode
     validate_pre_upload(video_path, description, status_block)
