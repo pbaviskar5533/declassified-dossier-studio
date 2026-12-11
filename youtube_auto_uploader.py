@@ -121,7 +121,11 @@ def build_metadata(batch_json: Path, slug: str, ep_dir: Path, slot_index: int = 
                 ep = item
                 slot_index = idx
                 raw_title = ep.get("title") or ep.get("youtube_title") or title
-                title = (raw_title[:88] + " #Shorts") if "#Shorts" not in raw_title else raw_title[:100]
+                clean_title = re.sub(r"\s*\(\d{4}\)", "", raw_title).strip()
+                if "#Shorts" not in clean_title:
+                    title = clean_title[:48].rstrip() + " #Shorts"
+                else:
+                    title = clean_title[:58].rstrip()
                 if ep.get("tags"):
                     tags = list(dict.fromkeys(ep["tags"] + ["Shorts", "RedactedDossier"]))[:15]
                 break
@@ -254,6 +258,25 @@ def main() -> None:
             print(f"[OK] Custom thumbnail attached: {thumbs[0].name}")
         except Exception as e:
             print(f"[WARN] Thumbnail upload skipped (channel verification may be required): {e}")
+
+    # Post engagement seed comment to boost comment velocity & watch-time loops
+    try:
+        youtube.commentThreads().insert(
+            part="snippet",
+            body={
+                "snippet": {
+                    "videoId": video_id,
+                    "topLevelComment": {
+                        "snippet": {
+                            "textOriginal": "Do you think this operation was brilliant or reckless? Drop your verdict below — and comment which declassified file we should cover next!"
+                        }
+                    },
+                }
+            },
+        ).execute()
+        print("[OK] Engagement seed comment posted.")
+    except Exception as e:
+        print(f"[WARN] Seed comment skipped: {e}")
 
 
 if __name__ == "__main__":

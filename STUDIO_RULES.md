@@ -19,8 +19,9 @@
 
 ## 2. Hard Quality & Anti-Factory Rules
 1. **Native Full HD Floor:** Always render `1080x1920`, 30fps, `--scale 1 --crf 18 --image-format=jpeg --jpeg-quality=95` (never < 30 MB).
-2. **Anti-Factory Cap:** Maximum **3–5 Shorts/day** on a single channel; combine top Part 1/2/3 Shorts into 1 weekly 8–10 min long-form documentary.
+2. **Anti-Factory Cap:** Maximum **1 Short/day** at `7:30 PM IST` while under 1,000 subs (dedicated 24h Shorts seed window); combine top Part 1/2/3 Shorts into 1 weekly 8–10 min long-form documentary.
 3. **Zero `"cached"` or `[VOICE:` Leaks:** Descriptions must always carry real Wikimedia Commons PD/CC-BY attributions and clean prose; captions must contain zero bracket tags.
+4. **Viral Shorts Hook & Title Law:** Titles must be **<= 58 characters**, free of Wikipedia-style `(YYYY)` dates, end with `#Shorts`, and scripts should target **28–38 seconds** with a seamless loop ending.
 4. **Anti-Saminess Rotation:** Never reuse >50% of `(cut_grammar, hook_move, palette_name, thumb_archetype)` within the last 3 episodes (`.style_history.json`).
 5. **5–7 Episode Habit Retirement:** Every 5–7 episodes, retire the most repetitive visual habit in favor of a fresh graphic/transition mechanic.
 

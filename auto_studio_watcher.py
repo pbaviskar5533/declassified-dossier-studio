@@ -54,9 +54,9 @@ def process_batch(
     # 1. Copy batch locally, enforce anti-factory cap (max 5/day), and apply v2.5 + v3.0 styles
     work_json = repo_root / "00-setup" / batch_json.name
     raw_eps = json.loads(batch_json.read_text(encoding="utf-8"))
-    if isinstance(raw_eps, list) and len(raw_eps) > 2:
-        print(f"[ANTI-FACTORY CAP] Trimming {len(raw_eps)} episodes -> 2/day max for new-channel Shorts seed reach.")
-        raw_eps = raw_eps[:2]
+    if isinstance(raw_eps, list) and len(raw_eps) > 1:
+        print(f"[ANTI-FACTORY CAP] Trimming {len(raw_eps)} episodes -> 1/day max (7:30 PM IST peak) for max Shorts seed reach.")
+        raw_eps = raw_eps[:1]
     work_json.write_text(json.dumps(raw_eps, indent=2, ensure_ascii=False), encoding="utf-8")
 
     variation_script = repo_root / "00-setup" / "director_variation_v25.py"
