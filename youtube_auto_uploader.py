@@ -33,7 +33,7 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-DAILY_IST_SLOTS = [(11, 0), (14, 0), (17, 0), (20, 0), (22, 30)]
+DAILY_IST_SLOTS = [(19, 30), (11, 30), (19, 30), (11, 30), (19, 30)]
 
 
 def get_youtube_client(client_secret: Path, token_file: Path):
